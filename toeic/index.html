@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+</head>
+<body style="margin:0">
+<title>多益衝刺練習本</title>
+<meta name="claude:search" content="多益 TOEIC 練習網頁。可做 Part 5 文法單字選擇題、高頻單字測驗、複習錯題、查看常見考點。手機版中文介面。">
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* layout: single column, tabs on top, one question at a time */
+:root{--bg:#f3f6f8;--card:#fff;--fg:#17242e;--mut:#5b6b78;--acc:#0b6e75;--onacc:#fff;--line:#d5dee4;--ok:#1f7a3f;--okbg:#e3f3e8;--no:#b3352b;--nobg:#fbe8e6}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10181e;--card:#18232b;--fg:#e5edf2;--mut:#98a9b5;--acc:#57c2c6;--onacc:#06262a;--line:#2d3b46;--ok:#7fd49b;--okbg:#17352a;--no:#ff9a8f;--nobg:#3d2222;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#10181e;--card:#18232b;--fg:#e5edf2;--mut:#98a9b5;--acc:#57c2c6;--onacc:#06262a;--line:#2d3b46;--ok:#7fd49b;--okbg:#17352a;--no:#ff9a8f;--nobg:#3d2222;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:16px/1.7 system-ui,"Noto Sans TC",sans-serif}
+main{max-width:40rem;margin:auto;padding-block:16px 40px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1{font-size:1.4rem;margin:0 0 12px}h2{font-size:1.05rem;margin:0 0 6px}
+nav{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:14px}
+button,select{font:inherit;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:9px 10px;cursor:pointer}
+button:focus-visible,select:focus-visible{outline:3px solid var(--acc)}
+button.pri,nav button[aria-current="true"]{background:var(--acc);color:var(--onacc);border-color:var(--acc)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:12px}
+.q{font-size:1.15rem;margin:8px 0 14px}.mut{color:var(--mut);font-size:.9rem}
+.opts{display:grid;gap:8px}.opts button{text-align:left;min-height:46px}
+.opts button:disabled{cursor:default;color:var(--fg)}
+.opts .ok{background:var(--okbg);border-color:var(--ok);color:var(--ok);font-weight:700}
+.opts .no{background:var(--nobg);border-color:var(--no);color:var(--no)}
+.why{margin-top:14px;border-top:1px solid var(--line);padding-top:10px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+</style>
+<main>
+<h1>多益衝刺練習本</h1>
+<nav id="nav"></nav>
+<div id="view" aria-live="polite">題目載入中…</div>
+</main>
+<script>
+const $=s=>document.querySelector(s),view=$('#view');
+let Q=[],W=[],S={wrong:{},done:0,right:0},tab='grammar';
+try{S=Object.assign(S,JSON.parse(localStorage.getItem('toeic')||'{}'))}catch(e){}
+const save=()=>{try{localStorage.setItem('toeic',JSON.stringify(S))}catch(e){}};
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const el=(t,props={},...kids)=>{const e=Object.assign(document.createElement(t),props);e.append(...kids);return e};
+const speak=t=>{if(!window.speechSynthesis)return;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=.9;speechSynthesis.speak(u)};
+const TABS={grammar:'文法題',words:'單字',wrong:'錯題本',tips:'考點'};
+function go(t){tab=t;$('#nav').replaceChildren(...Object.entries(TABS).map(([k,v])=>{const b=el('button',{textContent:v+(k==='wrong'?` ${Object.keys(S.wrong).length}`:''),onclick:()=>go(k)});b.setAttribute('aria-current',k===tab);return b}));
+({grammar:setup,words:wordSetup,wrong:wrongPage,tips})[t]()}
+
+function select(opts){return el('select',{},...opts.map(([v,t])=>el('option',{value:v,textContent:t})))}
+function setup(){
+  const cat=select([['','全部考點'],...[...new Set(Q.map(q=>q.cat))].map(c=>[c,c])]);
+  const lv=select([['','全部難度'],[1,'基礎'],[2,'中級'],[3,'進階']]);
+  const n=select([[10,'10 題'],[20,'20 題'],[999,'全部']]);
+  view.replaceChildren(el('div',{className:'card'},el('h2',{textContent:'Part 5 單句填空'}),
+    el('p',{className:'mut',textContent:`題庫 ${Q.length} 題。建議先做基礎，答對八成再往上。累計作答 ${S.done} 題，答對率 ${S.done?Math.round(S.right/S.done*100):0}%。`}),
+    el('div',{className:'row'},cat,lv,n,el('button',{className:'pri',textContent:'開始練習',onclick:()=>{
+      const list=shuffle(Q.filter(q=>(!cat.value||q.cat===cat.value)&&(!lv.value||q.level==lv.value))).slice(0,+n.value);
+      if(!list.length){alertBox.textContent='這個組合目前沒有題目，請換一個考點或難度。';return}
+      run(list.map(grammarItem),setup)}}))),alertBox);
+  alertBox.textContent='';
+}
+const alertBox=el('p',{className:'mut'});
+const grammarItem=q=>({key:q.id,tag:q.cat,text:q.q,answer:q.correct,options:shuffle([q.correct,...q.wrong]),
+  explain:()=>[el('div',{textContent:q.why}),el('div',{className:'mut',textContent:q.zh}),el('button',{textContent:'🔊 聽整句',onclick:()=>speak(q.q.replace('___',q.correct))})]});
+
+function wordItem(w,mode){
+  const toZh=mode!=='zh';
+  const others=shuffle(W.filter(x=>x.w!==w.w&&x.zh!==w.zh)).slice(0,3);
+  return {key:'w:'+w.w,tag:mode==='listen'?'聽音選義':toZh?'英選中':'中選英',
+    text:mode==='listen'?'按播放，選出聽到的單字意思':toZh?w.w:w.zh,say:mode==='listen'?w.w:null,
+    answer:toZh?w.zh:w.w,options:shuffle([w,...others].map(x=>toZh?x.zh:x.w)),
+    explain:()=>[el('div',{textContent:`${w.w}（${w.pos}）${w.zh}`}),el('div',{className:'mut',textContent:w.ex}),el('button',{textContent:'🔊 聽例句',onclick:()=>speak(w.ex)})]};
+}
+function wordSetup(){
+  const mode=select([['en','看英文選中文'],['zh','看中文選英文'],['listen','聽音選中文']]);
+  view.replaceChildren(el('div',{className:'card'},el('h2',{textContent:'商務高頻單字'}),
+    el('p',{className:'mut',textContent:`共 ${W.length} 個字，每回 10 題。`}),
+    el('div',{className:'row'},mode,el('button',{className:'pri',textContent:'開始測驗',onclick:()=>run(shuffle(W).slice(0,10).map(w=>wordItem(w,mode.value)),wordSetup)}))));
+}
+function wrongItems(){return Object.keys(S.wrong).map(k=>{if(k.startsWith('w:')){const w=W.find(x=>'w:'+x.w===k);return w&&wordItem(w,'en')}const q=Q.find(x=>x.id===k);return q&&grammarItem(q)}).filter(Boolean)}
+function wrongPage(){
+  const items=wrongItems();
+  view.replaceChildren(el('div',{className:'card'},el('h2',{textContent:'錯題本'}),
+    el('p',{className:'mut',textContent:items.length?`有 ${items.length} 題待複習。同一題連續答對 2 次就會移出。`:'目前沒有錯題。練習時答錯的題目會自動收進來。'}),
+    ...(items.length?[el('button',{className:'pri',textContent:'開始複習',onclick:()=>run(shuffle(items),wrongPage)})]:[])));
+}
+function run(items,back){
+  let i=0,score=0;
+  const show=()=>{
+    if(i>=items.length){view.replaceChildren(el('div',{className:'card'},el('h2',{textContent:`完成！答對 ${score} / ${items.length}`}),el('button',{className:'pri',textContent:'再練一回',onclick:()=>go(tab)})));return}
+    const it=items[i],opts=el('div',{className:'opts'}),card=el('div',{className:'card'},
+      el('div',{className:'mut',textContent:`第 ${i+1} / ${items.length} 題　${it.tag}`}),el('p',{className:'q',textContent:it.text}));
+    if(it.say)card.append(el('p',{},el('button',{textContent:'🔊 播放',onclick:()=>speak(it.say)})));
+    it.options.forEach(o=>opts.append(el('button',{textContent:o,onclick:e=>{
+      const good=o===it.answer;S.done++;
+      if(good){score++;S.right++;if(it.key in S.wrong&&++S.wrong[it.key]>=2)delete S.wrong[it.key]}else S.wrong[it.key]=0;
+      save();
+      [...opts.children].forEach(b=>{b.disabled=true;if(b.textContent===it.answer){b.className='ok';b.append(' ✓')}});
+      if(!good){e.target.className='no';e.target.append(' ✗')}
+      card.append(el('div',{className:'why'},el('b',{textContent:good?'答對了':'答錯了'}),...it.explain(),el('p',{},el('button',{className:'pri',textContent:i+1<items.length?'下一題':'看結果',onclick:()=>{i++;show();scrollTo(0,0)}}))));
+    }})));
+    card.append(opts);view.replaceChildren(card,el('button',{textContent:'結束本回',onclick:back}));
+  };
+  show();
+}
+const TIPS=[
+['先看空格前後，再看選項','四個選項是同一字根（success / succeed / successful）就是詞性題，通常不用讀完整句。'],
+['詞性位置','冠詞或所有格後接名詞；名詞前接形容詞；修飾動詞、形容詞用副詞。'],
+['時態看時間詞','yesterday、last 用過去式；since、for 常配完成式；every 用現在式；tomorrow、next 用未來式。'],
+['連接詞和介系詞','because、although、while 接子句；because of、despite、during 接名詞。'],
+['主詞動詞一致','先劃掉 of 開頭的修飾語找真正主詞。each、every 用單數。'],
+['備考順序（300–400 到 650）','先穩住基礎文法和高頻單字，再練 Part 2、5，接著 Part 3、4、7。聽力占一半分數，建議每天聽一點英文。']];
+function tips(){view.replaceChildren(...TIPS.map(([h,p])=>el('div',{className:'card'},el('h2',{textContent:h}),el('div',{textContent:p}))))}
+
+Promise.all(['questions.json','words.json'].map(f=>fetch(f).then(r=>{if(!r.ok)throw 0;return r.json()})))
+ .then(([q,w])=>{Q=q;W=w;go('grammar')}).catch(()=>view.textContent='題庫載入失敗，請重新整理頁面。');
+</script>
+</body>
+</html>

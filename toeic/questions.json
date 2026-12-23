@@ -1,0 +1,422 @@
+[
+ {
+  "id": "q001",
+  "cat": "詞性",
+  "level": 1,
+  "q": "The new manager is very ___ with customers.",
+  "correct": "patient",
+  "wrong": [
+   "patience",
+   "patiently",
+   "patients"
+  ],
+  "why": "be 動詞加 very 後面要接形容詞。patient（有耐心的）。patience 是名詞，patiently 是副詞。",
+  "zh": "新經理對客人很有耐心。"
+ },
+ {
+  "id": "q002",
+  "cat": "詞性",
+  "level": 1,
+  "q": "Please read the instructions ___ before using the machine.",
+  "correct": "carefully",
+  "wrong": [
+   "careful",
+   "care",
+   "caring"
+  ],
+  "why": "修飾動詞 read 要用副詞。",
+  "zh": "使用機器前請仔細閱讀說明。"
+ },
+ {
+  "id": "q003",
+  "cat": "詞性",
+  "level": 1,
+  "q": "We received your ___ for the sales position.",
+  "correct": "application",
+  "wrong": [
+   "apply",
+   "applicable",
+   "applied"
+  ],
+  "why": "所有格 your 後面接名詞。application（申請書）。",
+  "zh": "我們收到了你應徵業務職位的申請。"
+ },
+ {
+  "id": "q004",
+  "cat": "詞性",
+  "level": 2,
+  "q": "The hotel offers a ___ location near the airport.",
+  "correct": "convenient",
+  "wrong": [
+   "convenience",
+   "conveniently",
+   "conveniences"
+  ],
+  "why": "冠詞 a 和名詞 location 中間要放形容詞。",
+  "zh": "這間飯店地點便利，靠近機場。"
+ },
+ {
+  "id": "q005",
+  "cat": "詞性",
+  "level": 2,
+  "q": "Sales have increased ___ since last spring.",
+  "correct": "significantly",
+  "wrong": [
+   "significant",
+   "significance",
+   "signify"
+  ],
+  "why": "increase 是動詞，用副詞修飾：significantly（顯著地）。",
+  "zh": "自去年春天起，銷售額大幅成長。"
+ },
+ {
+  "id": "q006",
+  "cat": "詞性",
+  "level": 2,
+  "q": "Employee ___ is important to the company.",
+  "correct": "satisfaction",
+  "wrong": [
+   "satisfy",
+   "satisfied",
+   "satisfactory"
+  ],
+  "why": "這裡缺主詞，和 Employee 組成複合名詞「員工滿意度」。",
+  "zh": "員工滿意度對公司很重要。"
+ },
+ {
+  "id": "q007",
+  "cat": "時態",
+  "level": 1,
+  "q": "Ms. Lin ___ to Tokyo last week.",
+  "correct": "traveled",
+  "wrong": [
+   "travels",
+   "will travel",
+   "has traveled"
+  ],
+  "why": "last week 是明確的過去時間，用過去式。",
+  "zh": "林女士上週去了東京。"
+ },
+ {
+  "id": "q008",
+  "cat": "時態",
+  "level": 1,
+  "q": "The store ___ at 9 a.m. every day.",
+  "correct": "opens",
+  "wrong": [
+   "opening",
+   "open",
+   "opened"
+  ],
+  "why": "every day 表示習慣，用現在式；主詞 The store 是第三人稱單數，動詞加 s。",
+  "zh": "這家店每天早上九點開門。"
+ },
+ {
+  "id": "q009",
+  "cat": "時態",
+  "level": 2,
+  "q": "Mr. Chen ___ for this company since 2015.",
+  "correct": "has worked",
+  "wrong": [
+   "works",
+   "worked",
+   "is working"
+  ],
+  "why": "since 加過去時間點，用現在完成式。",
+  "zh": "陳先生從 2015 年起就在這家公司工作。"
+ },
+ {
+  "id": "q010",
+  "cat": "時態",
+  "level": 2,
+  "q": "If it ___ tomorrow, the picnic will be canceled.",
+  "correct": "rains",
+  "wrong": [
+   "will rain",
+   "rained",
+   "raining"
+  ],
+  "why": "if 條件句指未來時，if 子句用現在式，主要子句用 will。",
+  "zh": "如果明天下雨，野餐將取消。"
+ },
+ {
+  "id": "q011",
+  "cat": "時態",
+  "level": 3,
+  "q": "By the time the director arrived, the meeting ___.",
+  "correct": "had started",
+  "wrong": [
+   "has started",
+   "starts",
+   "will start"
+  ],
+  "why": "「主管到達」是過去，會議開始更早，用過去完成式。",
+  "zh": "主管到的時候，會議已經開始了。"
+ },
+ {
+  "id": "q012",
+  "cat": "主詞動詞一致",
+  "level": 1,
+  "q": "Each of the rooms ___ a window.",
+  "correct": "has",
+  "wrong": [
+   "have",
+   "having",
+   "to have"
+  ],
+  "why": "each of + 複數名詞，動詞用單數。",
+  "zh": "每個房間都有一扇窗。"
+ },
+ {
+  "id": "q013",
+  "cat": "主詞動詞一致",
+  "level": 2,
+  "q": "The list of new employees ___ on the desk.",
+  "correct": "is",
+  "wrong": [
+   "are",
+   "be",
+   "being"
+  ],
+  "why": "真正的主詞是 The list（單數），of new employees 只是修飾。",
+  "zh": "新進員工名單在桌上。"
+ },
+ {
+  "id": "q014",
+  "cat": "主詞動詞一致",
+  "level": 2,
+  "q": "A number of customers ___ about the new policy.",
+  "correct": "have complained",
+  "wrong": [
+   "has complained",
+   "complaining",
+   "is complaining"
+  ],
+  "why": "a number of（許多）接複數動詞；the number of（…的數量）才接單數。",
+  "zh": "許多客人對新政策提出抱怨。"
+ },
+ {
+  "id": "q015",
+  "cat": "介系詞",
+  "level": 1,
+  "q": "The meeting will be held ___ Monday.",
+  "correct": "on",
+  "wrong": [
+   "in",
+   "at",
+   "to"
+  ],
+  "why": "星期和日期前用 on。",
+  "zh": "會議將在星期一舉行。"
+ },
+ {
+  "id": "q016",
+  "cat": "介系詞",
+  "level": 1,
+  "q": "Please submit the report ___ Friday.",
+  "correct": "by",
+  "wrong": [
+   "at",
+   "in",
+   "until"
+  ],
+  "why": "by 表示「在期限之前完成」。until 是「持續到」，和一次性動作 submit 不合。",
+  "zh": "請在星期五前交報告。"
+ },
+ {
+  "id": "q017",
+  "cat": "介系詞",
+  "level": 2,
+  "q": "The office will be closed ___ the holiday.",
+  "correct": "during",
+  "wrong": [
+   "while",
+   "when",
+   "among"
+  ],
+  "why": "during + 名詞；while 後面要接子句。",
+  "zh": "假期期間辦公室不開放。"
+ },
+ {
+  "id": "q018",
+  "cat": "介系詞",
+  "level": 2,
+  "q": "Ms. Wu is responsible ___ training new staff.",
+  "correct": "for",
+  "wrong": [
+   "of",
+   "to",
+   "with"
+  ],
+  "why": "固定搭配 be responsible for（負責）。",
+  "zh": "吳女士負責訓練新人。"
+ },
+ {
+  "id": "q019",
+  "cat": "連接詞",
+  "level": 1,
+  "q": "The flight was delayed ___ the weather was bad.",
+  "correct": "because",
+  "wrong": [
+   "because of",
+   "so",
+   "despite"
+  ],
+  "why": "後面是完整子句，用 because；because of 接名詞。",
+  "zh": "因為天氣不好，班機延誤了。"
+ },
+ {
+  "id": "q020",
+  "cat": "連接詞",
+  "level": 2,
+  "q": "___ the heavy traffic, we arrived on time.",
+  "correct": "Despite",
+  "wrong": [
+   "Although",
+   "Because",
+   "However"
+  ],
+  "why": "後面是名詞片語，用 Despite（儘管）；Although 要接子句。",
+  "zh": "儘管塞車嚴重，我們仍準時抵達。"
+ },
+ {
+  "id": "q021",
+  "cat": "連接詞",
+  "level": 2,
+  "q": "You cannot enter the building ___ you have an ID card.",
+  "correct": "unless",
+  "wrong": [
+   "if",
+   "so",
+   "and"
+  ],
+  "why": "unless 等於 if...not（除非）。",
+  "zh": "除非有識別證，否則不能進入大樓。"
+ },
+ {
+  "id": "q022",
+  "cat": "連接詞",
+  "level": 3,
+  "q": "The product is popular; ___, it is quite expensive.",
+  "correct": "however",
+  "wrong": [
+   "although",
+   "but",
+   "despite"
+  ],
+  "why": "分號後、逗號前要用轉折副詞 however。",
+  "zh": "這產品很受歡迎，不過相當貴。"
+ },
+ {
+  "id": "q023",
+  "cat": "代名詞",
+  "level": 1,
+  "q": "Mr. Brown left ___ umbrella in the lobby.",
+  "correct": "his",
+  "wrong": [
+   "he",
+   "him",
+   "himself"
+  ],
+  "why": "名詞前用所有格。",
+  "zh": "布朗先生把雨傘忘在大廳。"
+ },
+ {
+  "id": "q024",
+  "cat": "代名詞",
+  "level": 2,
+  "q": "Ms. Sato prepared the entire presentation ___.",
+  "correct": "herself",
+  "wrong": [
+   "her",
+   "hers",
+   "she"
+  ],
+  "why": "句子已完整，用反身代名詞表示「她自己（獨力）」。",
+  "zh": "佐藤女士獨自準備了整份簡報。"
+ },
+ {
+  "id": "q025",
+  "cat": "關係代名詞",
+  "level": 2,
+  "q": "The woman ___ called this morning is our new client.",
+  "correct": "who",
+  "wrong": [
+   "which",
+   "whose",
+   "whom"
+  ],
+  "why": "先行詞是人，關係代名詞在子句中當主詞，用 who。",
+  "zh": "今早打電話的女士是我們的新客戶。"
+ },
+ {
+  "id": "q026",
+  "cat": "關係代名詞",
+  "level": 3,
+  "q": "We hired a designer ___ work has won several awards.",
+  "correct": "whose",
+  "wrong": [
+   "who",
+   "which",
+   "that"
+  ],
+  "why": "後面接名詞 work，表示「他的作品」，用所有格 whose。",
+  "zh": "我們聘了一位作品得過數個獎項的設計師。"
+ },
+ {
+  "id": "q027",
+  "cat": "被動語態",
+  "level": 2,
+  "q": "All orders ___ within two business days.",
+  "correct": "are shipped",
+  "wrong": [
+   "ship",
+   "are shipping",
+   "shipped"
+  ],
+  "why": "訂單是「被寄出」，用 be + 過去分詞。",
+  "zh": "所有訂單在兩個工作天內寄出。"
+ },
+ {
+  "id": "q028",
+  "cat": "被動語態",
+  "level": 3,
+  "q": "The new bridge is expected to ___ next year.",
+  "correct": "be completed",
+  "wrong": [
+   "complete",
+   "be completing",
+   "completed"
+  ],
+  "why": "橋是「被完成」：to be + 過去分詞。",
+  "zh": "新橋預計明年完工。"
+ },
+ {
+  "id": "q029",
+  "cat": "動名詞與不定詞",
+  "level": 2,
+  "q": "We look forward to ___ from you.",
+  "correct": "hearing",
+  "wrong": [
+   "hear",
+   "heard",
+   "be heard"
+  ],
+  "why": "look forward to 的 to 是介系詞，後面接 V-ing。",
+  "zh": "期待收到您的回覆。"
+ },
+ {
+  "id": "q030",
+  "cat": "動名詞與不定詞",
+  "level": 2,
+  "q": "The company decided ___ a new branch in Taichung.",
+  "correct": "to open",
+  "wrong": [
+   "opening",
+   "open",
+   "opened"
+  ],
+  "why": "decide 後面接不定詞 to V。",
+  "zh": "公司決定在台中開新分店。"
+ }
+]

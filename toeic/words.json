@@ -1,0 +1,338 @@
+[
+ {
+  "w": "schedule",
+  "pos": "n./v.",
+  "zh": "行程表；安排",
+  "ex": "The meeting is scheduled for Monday."
+ },
+ {
+  "w": "appointment",
+  "pos": "n.",
+  "zh": "預約",
+  "ex": "I have an appointment at three."
+ },
+ {
+  "w": "available",
+  "pos": "adj.",
+  "zh": "有空的；可取得的",
+  "ex": "Is the room available today?"
+ },
+ {
+  "w": "deadline",
+  "pos": "n.",
+  "zh": "截止期限",
+  "ex": "The deadline is this Friday."
+ },
+ {
+  "w": "delay",
+  "pos": "n./v.",
+  "zh": "延誤",
+  "ex": "The train was delayed."
+ },
+ {
+  "w": "cancel",
+  "pos": "v.",
+  "zh": "取消",
+  "ex": "They canceled the order."
+ },
+ {
+  "w": "confirm",
+  "pos": "v.",
+  "zh": "確認",
+  "ex": "Please confirm your reservation."
+ },
+ {
+  "w": "reservation",
+  "pos": "n.",
+  "zh": "預訂",
+  "ex": "I made a hotel reservation."
+ },
+ {
+  "w": "invoice",
+  "pos": "n.",
+  "zh": "發票；請款單",
+  "ex": "We sent the invoice yesterday."
+ },
+ {
+  "w": "receipt",
+  "pos": "n.",
+  "zh": "收據",
+  "ex": "Keep your receipt."
+ },
+ {
+  "w": "refund",
+  "pos": "n./v.",
+  "zh": "退款",
+  "ex": "You can ask for a refund."
+ },
+ {
+  "w": "purchase",
+  "pos": "n./v.",
+  "zh": "購買",
+  "ex": "Thank you for your purchase."
+ },
+ {
+  "w": "discount",
+  "pos": "n.",
+  "zh": "折扣",
+  "ex": "Members get a discount."
+ },
+ {
+  "w": "delivery",
+  "pos": "n.",
+  "zh": "運送",
+  "ex": "Delivery takes two days."
+ },
+ {
+  "w": "shipment",
+  "pos": "n.",
+  "zh": "出貨的貨物",
+  "ex": "The shipment arrived early."
+ },
+ {
+  "w": "order",
+  "pos": "n./v.",
+  "zh": "訂單；訂購",
+  "ex": "I would like to place an order."
+ },
+ {
+  "w": "inventory",
+  "pos": "n.",
+  "zh": "庫存",
+  "ex": "We check the inventory monthly."
+ },
+ {
+  "w": "supplier",
+  "pos": "n.",
+  "zh": "供應商",
+  "ex": "We changed our supplier."
+ },
+ {
+  "w": "client",
+  "pos": "n.",
+  "zh": "客戶",
+  "ex": "She is meeting a client."
+ },
+ {
+  "w": "employee",
+  "pos": "n.",
+  "zh": "員工",
+  "ex": "The company has 50 employees."
+ },
+ {
+  "w": "employer",
+  "pos": "n.",
+  "zh": "雇主",
+  "ex": "Ask your employer."
+ },
+ {
+  "w": "applicant",
+  "pos": "n.",
+  "zh": "應徵者",
+  "ex": "Three applicants were interviewed."
+ },
+ {
+  "w": "position",
+  "pos": "n.",
+  "zh": "職位",
+  "ex": "He applied for the position."
+ },
+ {
+  "w": "resume",
+  "pos": "n.",
+  "zh": "履歷",
+  "ex": "Send us your resume."
+ },
+ {
+  "w": "interview",
+  "pos": "n./v.",
+  "zh": "面試",
+  "ex": "My interview went well."
+ },
+ {
+  "w": "hire",
+  "pos": "v.",
+  "zh": "僱用",
+  "ex": "We will hire two clerks."
+ },
+ {
+  "w": "promote",
+  "pos": "v.",
+  "zh": "升遷；促銷",
+  "ex": "She was promoted to manager."
+ },
+ {
+  "w": "retire",
+  "pos": "v.",
+  "zh": "退休",
+  "ex": "He will retire next year."
+ },
+ {
+  "w": "salary",
+  "pos": "n.",
+  "zh": "薪水",
+  "ex": "The salary is competitive."
+ },
+ {
+  "w": "benefit",
+  "pos": "n.",
+  "zh": "福利；好處",
+  "ex": "The job offers good benefits."
+ },
+ {
+  "w": "department",
+  "pos": "n.",
+  "zh": "部門",
+  "ex": "She works in the sales department."
+ },
+ {
+  "w": "branch",
+  "pos": "n.",
+  "zh": "分公司",
+  "ex": "We opened a new branch."
+ },
+ {
+  "w": "headquarters",
+  "pos": "n.",
+  "zh": "總部",
+  "ex": "The headquarters is in Taipei."
+ },
+ {
+  "w": "conference",
+  "pos": "n.",
+  "zh": "研討會；會議",
+  "ex": "He attended a conference."
+ },
+ {
+  "w": "agenda",
+  "pos": "n.",
+  "zh": "議程",
+  "ex": "What is on the agenda?"
+ },
+ {
+  "w": "proposal",
+  "pos": "n.",
+  "zh": "提案",
+  "ex": "The proposal was accepted."
+ },
+ {
+  "w": "budget",
+  "pos": "n.",
+  "zh": "預算",
+  "ex": "We have a small budget."
+ },
+ {
+  "w": "revenue",
+  "pos": "n.",
+  "zh": "營收",
+  "ex": "Revenue rose this year."
+ },
+ {
+  "w": "profit",
+  "pos": "n.",
+  "zh": "利潤",
+  "ex": "The store made a profit."
+ },
+ {
+  "w": "contract",
+  "pos": "n.",
+  "zh": "合約",
+  "ex": "Please sign the contract."
+ },
+ {
+  "w": "negotiate",
+  "pos": "v.",
+  "zh": "協商",
+  "ex": "We negotiated the price."
+ },
+ {
+  "w": "approve",
+  "pos": "v.",
+  "zh": "核准",
+  "ex": "The boss approved the plan."
+ },
+ {
+  "w": "require",
+  "pos": "v.",
+  "zh": "要求；需要",
+  "ex": "The job requires experience."
+ },
+ {
+  "w": "provide",
+  "pos": "v.",
+  "zh": "提供",
+  "ex": "We provide free parking."
+ },
+ {
+  "w": "attend",
+  "pos": "v.",
+  "zh": "出席",
+  "ex": "Will you attend the meeting?"
+ },
+ {
+  "w": "submit",
+  "pos": "v.",
+  "zh": "提交",
+  "ex": "Submit the form online."
+ },
+ {
+  "w": "postpone",
+  "pos": "v.",
+  "zh": "延期",
+  "ex": "The event was postponed."
+ },
+ {
+  "w": "renovation",
+  "pos": "n.",
+  "zh": "整修",
+  "ex": "The lobby is under renovation."
+ },
+ {
+  "w": "maintenance",
+  "pos": "n.",
+  "zh": "維修保養",
+  "ex": "The elevator needs maintenance."
+ },
+ {
+  "w": "equipment",
+  "pos": "n.",
+  "zh": "設備",
+  "ex": "The equipment is new."
+ },
+ {
+  "w": "warranty",
+  "pos": "n.",
+  "zh": "保固",
+  "ex": "It has a one-year warranty."
+ },
+ {
+  "w": "complaint",
+  "pos": "n.",
+  "zh": "抱怨；投訴",
+  "ex": "We received a complaint."
+ },
+ {
+  "w": "survey",
+  "pos": "n.",
+  "zh": "問卷調查",
+  "ex": "Please complete the survey."
+ },
+ {
+  "w": "itinerary",
+  "pos": "n.",
+  "zh": "旅行行程",
+  "ex": "Here is your itinerary."
+ },
+ {
+  "w": "departure",
+  "pos": "n.",
+  "zh": "出發",
+  "ex": "Check the departure time."
+ },
+ {
+  "w": "accommodation",
+  "pos": "n.",
+  "zh": "住宿",
+  "ex": "The fee includes accommodation."
+ }
+]
