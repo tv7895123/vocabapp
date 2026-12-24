@@ -670,5 +670,365 @@
   "pos": "v./n.",
   "zh": "通勤",
   "ex": "I commute by train."
+ },
+ {
+  "w": "achieve",
+  "pos": "v.",
+  "zh": "達成",
+  "ex": "We achieved our sales goal."
+ },
+ {
+  "w": "goal",
+  "pos": "n.",
+  "zh": "目標",
+  "ex": "Our goal is to grow."
+ },
+ {
+  "w": "strategy",
+  "pos": "n.",
+  "zh": "策略",
+  "ex": "We need a new strategy."
+ },
+ {
+  "w": "analyze",
+  "pos": "v.",
+  "zh": "分析",
+  "ex": "Please analyze the data."
+ },
+ {
+  "w": "research",
+  "pos": "n./v.",
+  "zh": "研究",
+  "ex": "The research took a year."
+ },
+ {
+  "w": "develop",
+  "pos": "v.",
+  "zh": "開發",
+  "ex": "They develop new software."
+ },
+ {
+  "w": "improve",
+  "pos": "v.",
+  "zh": "改善",
+  "ex": "We must improve our service."
+ },
+ {
+  "w": "increase",
+  "pos": "v./n.",
+  "zh": "增加",
+  "ex": "Prices increased last year."
+ },
+ {
+  "w": "decrease",
+  "pos": "v./n.",
+  "zh": "減少",
+  "ex": "Costs decreased this month."
+ },
+ {
+  "w": "reduce",
+  "pos": "v.",
+  "zh": "降低",
+  "ex": "We reduced waste."
+ },
+ {
+  "w": "efficient",
+  "pos": "adj.",
+  "zh": "有效率的",
+  "ex": "The new system is efficient."
+ },
+ {
+  "w": "effective",
+  "pos": "adj.",
+  "zh": "有效的；生效的",
+  "ex": "The rule is effective today."
+ },
+ {
+  "w": "responsible",
+  "pos": "adj.",
+  "zh": "負責的",
+  "ex": "He is responsible for sales."
+ },
+ {
+  "w": "eligible",
+  "pos": "adj.",
+  "zh": "符合資格的",
+  "ex": "Members are eligible for discounts."
+ },
+ {
+  "w": "mandatory",
+  "pos": "adj.",
+  "zh": "強制的",
+  "ex": "The training is mandatory."
+ },
+ {
+  "w": "optional",
+  "pos": "adj.",
+  "zh": "非必須的",
+  "ex": "The tour is optional."
+ },
+ {
+  "w": "complimentary",
+  "pos": "adj.",
+  "zh": "免費贈送的",
+  "ex": "Breakfast is complimentary."
+ },
+ {
+  "w": "additional",
+  "pos": "adj.",
+  "zh": "額外的",
+  "ex": "There is an additional fee."
+ },
+ {
+  "w": "previous",
+  "pos": "adj.",
+  "zh": "先前的",
+  "ex": "I worked at my previous job for two years."
+ },
+ {
+  "w": "current",
+  "pos": "adj.",
+  "zh": "目前的",
+  "ex": "What is your current address?"
+ },
+ {
+  "w": "upcoming",
+  "pos": "adj.",
+  "zh": "即將到來的",
+  "ex": "Join our upcoming event."
+ },
+ {
+  "w": "prior",
+  "pos": "adj.",
+  "zh": "事先的",
+  "ex": "No prior experience is needed."
+ },
+ {
+  "w": "recently",
+  "pos": "adv.",
+  "zh": "最近",
+  "ex": "She recently moved."
+ },
+ {
+  "w": "approximately",
+  "pos": "adv.",
+  "zh": "大約",
+  "ex": "The trip takes approximately two hours."
+ },
+ {
+  "w": "promptly",
+  "pos": "adv.",
+  "zh": "準時地；迅速地",
+  "ex": "The meeting starts promptly at nine."
+ },
+ {
+  "w": "temporarily",
+  "pos": "adv.",
+  "zh": "暫時地",
+  "ex": "The road is temporarily closed."
+ },
+ {
+  "w": "policy",
+  "pos": "n.",
+  "zh": "政策；規定",
+  "ex": "Read the return policy."
+ },
+ {
+  "w": "procedure",
+  "pos": "n.",
+  "zh": "程序",
+  "ex": "Follow the safety procedure."
+ },
+ {
+  "w": "regulation",
+  "pos": "n.",
+  "zh": "法規",
+  "ex": "New regulations take effect soon."
+ },
+ {
+  "w": "permit",
+  "pos": "n./v.",
+  "zh": "許可證；允許",
+  "ex": "You need a parking permit."
+ },
+ {
+  "w": "authorize",
+  "pos": "v.",
+  "zh": "授權",
+  "ex": "The manager authorized the purchase."
+ },
+ {
+  "w": "announce",
+  "pos": "v.",
+  "zh": "宣布",
+  "ex": "They announced a new plan."
+ },
+ {
+  "w": "announcement",
+  "pos": "n.",
+  "zh": "公告",
+  "ex": "Listen to the announcement."
+ },
+ {
+  "w": "brochure",
+  "pos": "n.",
+  "zh": "手冊",
+  "ex": "Take a free brochure."
+ },
+ {
+  "w": "catalog",
+  "pos": "n.",
+  "zh": "目錄",
+  "ex": "Our catalog is online."
+ },
+ {
+  "w": "subscription",
+  "pos": "n.",
+  "zh": "訂閱",
+  "ex": "My subscription ends in June."
+ },
+ {
+  "w": "renew",
+  "pos": "v.",
+  "zh": "續約；更新",
+  "ex": "I need to renew my license."
+ },
+ {
+  "w": "expire",
+  "pos": "v.",
+  "zh": "到期",
+  "ex": "The coupon expires today."
+ },
+ {
+  "w": "valid",
+  "pos": "adj.",
+  "zh": "有效的",
+  "ex": "The ticket is valid for one day."
+ },
+ {
+  "w": "fare",
+  "pos": "n.",
+  "zh": "車資",
+  "ex": "The bus fare is low."
+ },
+ {
+  "w": "boarding",
+  "pos": "n.",
+  "zh": "登機",
+  "ex": "Boarding begins at noon."
+ },
+ {
+  "w": "baggage",
+  "pos": "n.",
+  "zh": "行李",
+  "ex": "Where is the baggage claim?"
+ },
+ {
+  "w": "passenger",
+  "pos": "n.",
+  "zh": "乘客",
+  "ex": "Passengers must wear seat belts."
+ },
+ {
+  "w": "destination",
+  "pos": "n.",
+  "zh": "目的地",
+  "ex": "We reached our destination."
+ },
+ {
+  "w": "vehicle",
+  "pos": "n.",
+  "zh": "車輛",
+  "ex": "Move your vehicle."
+ },
+ {
+  "w": "warehouse",
+  "pos": "n.",
+  "zh": "倉庫",
+  "ex": "The goods are in the warehouse."
+ },
+ {
+  "w": "freight",
+  "pos": "n.",
+  "zh": "貨運",
+  "ex": "Freight costs went up."
+ },
+ {
+  "w": "assemble",
+  "pos": "v.",
+  "zh": "組裝",
+  "ex": "We assemble the parts here."
+ },
+ {
+  "w": "inspect",
+  "pos": "v.",
+  "zh": "檢查",
+  "ex": "They inspect every item."
+ },
+ {
+  "w": "defective",
+  "pos": "adj.",
+  "zh": "有瑕疵的",
+  "ex": "Return any defective product."
+ },
+ {
+  "w": "tenant",
+  "pos": "n.",
+  "zh": "房客",
+  "ex": "The tenant pays the rent."
+ },
+ {
+  "w": "landlord",
+  "pos": "n.",
+  "zh": "房東",
+  "ex": "Call the landlord."
+ },
+ {
+  "w": "lease",
+  "pos": "n./v.",
+  "zh": "租約；租賃",
+  "ex": "We signed a two-year lease."
+ },
+ {
+  "w": "property",
+  "pos": "n.",
+  "zh": "房地產；財產",
+  "ex": "The property is for sale."
+ },
+ {
+  "w": "utility",
+  "pos": "n.",
+  "zh": "水電等公共服務",
+  "ex": "The rent includes utilities."
+ },
+ {
+  "w": "pharmacy",
+  "pos": "n.",
+  "zh": "藥局",
+  "ex": "The pharmacy is open late."
+ },
+ {
+  "w": "prescription",
+  "pos": "n.",
+  "zh": "處方箋",
+  "ex": "Bring your prescription."
+ },
+ {
+  "w": "insurance",
+  "pos": "n.",
+  "zh": "保險",
+  "ex": "The job includes health insurance."
+ },
+ {
+  "w": "investment",
+  "pos": "n.",
+  "zh": "投資",
+  "ex": "It was a good investment."
+ },
+ {
+  "w": "loan",
+  "pos": "n.",
+  "zh": "貸款",
+  "ex": "They applied for a loan."
  }
 ]
