@@ -1566,5 +1566,715 @@
   ],
   "why": "in accordance with（依照）。",
   "zh": "依公司規定禁止吸菸。"
+ },
+ {
+  "id": "q113",
+  "cat": "詞彙辨義",
+  "level": 4,
+  "q": "Because the supplier could not guarantee delivery by March, the purchasing team decided to seek ___ sources for the components.",
+  "correct": "alternative",
+  "wrong": [
+   "alternate",
+   "alternatively",
+   "alternation"
+  ],
+  "why": "alternative 表「可替代的」；alternate 是「輪流的、間隔的」。",
+  "zh": "因供應商無法保證三月交貨，採購團隊決定尋找替代零件來源。"
+ },
+ {
+  "id": "q114",
+  "cat": "詞性",
+  "level": 4,
+  "q": "Applicants are asked to submit a ___ description of their previous responsibilities along with two references.",
+  "correct": "detailed",
+  "wrong": [
+   "detail",
+   "detailing",
+   "details"
+  ],
+  "why": "名詞 description 前用 detailed（詳細的）。",
+  "zh": "應徵者須附上過往職責的詳細說明及兩位推薦人。"
+ },
+ {
+  "id": "q115",
+  "cat": "詞彙辨義",
+  "level": 4,
+  "q": "The finance director will not authorize any purchase over $5,000 without a ___ estimate from at least two vendors.",
+  "correct": "written",
+  "wrong": [
+   "writing",
+   "write",
+   "writes"
+  ],
+  "why": "written estimate（書面估價單），過去分詞表「被寫下的」。",
+  "zh": "沒有至少兩家廠商的書面估價，財務長不核准超過五千美元的採購。"
+ },
+ {
+  "id": "q116",
+  "cat": "介系詞",
+  "level": 4,
+  "q": "___ the unexpected rise in shipping costs, Harmon Foods has managed to keep its retail prices unchanged.",
+  "correct": "Notwithstanding",
+  "wrong": [
+   "Moreover",
+   "Whereas",
+   "Unless"
+  ],
+  "why": "後接名詞片語且語意轉折；notwithstanding（儘管）是介系詞。",
+  "zh": "儘管運費意外上漲，Harmon Foods 仍維持零售價不變。"
+ },
+ {
+  "id": "q117",
+  "cat": "連接詞",
+  "level": 4,
+  "q": "The warranty remains valid ___ the product is installed by a certified technician.",
+  "correct": "provided that",
+  "wrong": [
+   "in spite of",
+   "so as to",
+   "due to"
+  ],
+  "why": "後接子句表條件：provided that（只要）。",
+  "zh": "只要由認證技師安裝，保固就持續有效。"
+ },
+ {
+  "id": "q118",
+  "cat": "詞性",
+  "level": 4,
+  "q": "Ms. Ortega has been ___ involved in the planning of the trade fair since its earliest stages.",
+  "correct": "closely",
+  "wrong": [
+   "close",
+   "closer",
+   "closeness"
+  ],
+  "why": "be closely involved in（密切參與）。",
+  "zh": "Ortega 女士從最初階段就密切參與商展籌備。"
+ },
+ {
+  "id": "q119",
+  "cat": "詞彙辨義",
+  "level": 4,
+  "q": "Employees who wish to ___ in the retirement savings plan must complete the form by November 30.",
+  "correct": "enroll",
+  "wrong": [
+   "register for",
+   "join",
+   "attend"
+  ],
+  "why": "enroll in（加入方案）。join 不接 in，attend 是出席。",
+  "zh": "想加入退休儲蓄計畫的員工須在11月30日前填表。"
+ },
+ {
+  "id": "q120",
+  "cat": "代名詞",
+  "level": 4,
+  "q": "The survey found that customers value prompt service more than ___ else.",
+  "correct": "anything",
+  "wrong": [
+   "nothing",
+   "something",
+   "other"
+  ],
+  "why": "more than anything else（勝過其他一切）。",
+  "zh": "調查發現顧客最重視快速服務。"
+ },
+ {
+  "id": "q121",
+  "cat": "詞性",
+  "level": 4,
+  "q": "The newly appointed manager is expected to bring a fresh ___ to the marketing department.",
+  "correct": "perspective",
+  "wrong": [
+   "perspectively",
+   "perspectives of",
+   "perceive"
+  ],
+  "why": "a fresh perspective（新觀點）。",
+  "zh": "新任經理可望為行銷部帶來新觀點。"
+ },
+ {
+  "id": "q122",
+  "cat": "時態",
+  "level": 4,
+  "q": "By the time the auditors arrive next Monday, the accounting team ___ all of the quarterly records.",
+  "correct": "will have organized",
+  "wrong": [
+   "has organized",
+   "organized",
+   "had organized"
+  ],
+  "why": "By the time + 現在式表未來，主句用未來完成式。",
+  "zh": "下週一稽核員抵達時，會計團隊應已整理好所有季度紀錄。"
+ },
+ {
+  "id": "q123",
+  "cat": "被動語態",
+  "level": 4,
+  "q": "All visitors to the laboratory ___ to wear protective eyewear at all times.",
+  "correct": "are required",
+  "wrong": [
+   "require",
+   "are requiring",
+   "have required"
+  ],
+  "why": "be required to V（被要求）。",
+  "zh": "所有訪客須全程配戴護目鏡。"
+ },
+ {
+  "id": "q124",
+  "cat": "詞彙辨義",
+  "level": 4,
+  "q": "The board postponed its vote ___ further information about the merger becomes available.",
+  "correct": "until",
+  "wrong": [
+   "during",
+   "by",
+   "within"
+  ],
+  "why": "postpone ... until + 子句（延到…為止）。",
+  "zh": "董事會將表決延到取得更多併購資訊為止。"
+ },
+ {
+  "id": "q125",
+  "cat": "詞性",
+  "level": 4,
+  "q": "Sales of the compact model have been ___ strong in overseas markets.",
+  "correct": "exceptionally",
+  "wrong": [
+   "exceptional",
+   "exception",
+   "excepting"
+  ],
+  "why": "副詞修飾形容詞 strong。",
+  "zh": "小型機種在海外市場銷售格外強勁。"
+ },
+ {
+  "id": "q126",
+  "cat": "詞彙辨義",
+  "level": 4,
+  "q": "Please keep your boarding pass ___ until you have collected your luggage.",
+  "correct": "accessible",
+  "wrong": [
+   "access",
+   "accessibly",
+   "accessing"
+  ],
+  "why": "keep + 受詞 + 形容詞（保持隨手可取）。",
+  "zh": "領到行李前請將登機證放在容易取得處。"
+ },
+ {
+  "id": "q127",
+  "cat": "介系詞",
+  "level": 4,
+  "q": "The consulting firm has offices ___ Asia, Europe, and South America.",
+  "correct": "throughout",
+  "wrong": [
+   "between",
+   "among",
+   "onto"
+  ],
+  "why": "throughout（遍及）。",
+  "zh": "該顧問公司辦公室遍及亞、歐、南美。"
+ },
+ {
+  "id": "q128",
+  "cat": "關係代名詞",
+  "level": 4,
+  "q": "Ms. Ahmed, ___ team developed the new billing system, will lead the training session.",
+  "correct": "whose",
+  "wrong": [
+   "who",
+   "whom",
+   "which"
+  ],
+  "why": "後接名詞 team，表所有，用 whose。",
+  "zh": "開發新帳務系統團隊的主管 Ahmed 女士將主持訓練。"
+ },
+ {
+  "id": "q129",
+  "cat": "詞彙辨義",
+  "level": 4,
+  "q": "The city council approved the project on the ___ that construction noise be limited to daytime hours.",
+  "correct": "condition",
+  "wrong": [
+   "situation",
+   "circumstance",
+   "requirement"
+  ],
+  "why": "on the condition that（以…為條件）。",
+  "zh": "市議會核准案子的條件是施工噪音限於白天。"
+ },
+ {
+  "id": "q130",
+  "cat": "動名詞與不定詞",
+  "level": 4,
+  "q": "Rather than ___ the entire system, the technicians recommended upgrading a few key components.",
+  "correct": "replacing",
+  "wrong": [
+   "replaced",
+   "replaces",
+   "being replaced"
+  ],
+  "why": "Rather than 後接 V-ing，與 upgrading 對應。",
+  "zh": "技師建議升級幾個關鍵零件，而非更換整套系統。"
+ },
+ {
+  "id": "q131",
+  "cat": "主詞動詞一致",
+  "level": 4,
+  "q": "A thorough review of the applications ___ that few candidates meet all the requirements.",
+  "correct": "has revealed",
+  "wrong": [
+   "have revealed",
+   "revealing",
+   "are revealing"
+  ],
+  "why": "主詞是 A thorough review（單數）。",
+  "zh": "仔細審查申請書後發現，很少人符合所有條件。"
+ },
+ {
+  "id": "q132",
+  "cat": "詞性",
+  "level": 4,
+  "q": "The two departments must work ___ to complete the product launch on schedule.",
+  "correct": "collaboratively",
+  "wrong": [
+   "collaborative",
+   "collaboration",
+   "collaborate"
+  ],
+  "why": "work + 副詞。",
+  "zh": "兩部門必須合作，才能如期推出產品。"
+ },
+ {
+  "id": "q133",
+  "cat": "詞彙辨義",
+  "level": 4,
+  "q": "Due to a scheduling ___, the keynote speaker will address the audience in the afternoon instead.",
+  "correct": "conflict",
+  "wrong": [
+   "contrast",
+   "objection",
+   "dispute"
+  ],
+  "why": "scheduling conflict（行程衝突）。",
+  "zh": "因行程衝突，主講人改在下午演講。"
+ },
+ {
+  "id": "q134",
+  "cat": "連接詞",
+  "level": 4,
+  "q": "___ the renovation is complete, the café on the ground floor will reopen with extended hours.",
+  "correct": "Once",
+  "wrong": [
+   "Despite",
+   "During",
+   "Even"
+  ],
+  "why": "Once + 子句（一旦）。",
+  "zh": "整修完成後，一樓咖啡廳將重開並延長營業。"
+ },
+ {
+  "id": "q135",
+  "cat": "詞性",
+  "level": 4,
+  "q": "Residents expressed ___ about the proposed increase in parking fees.",
+  "correct": "concern",
+  "wrong": [
+   "concerned",
+   "concerning",
+   "concerns us"
+  ],
+  "why": "express concern about（表示憂慮）。",
+  "zh": "居民對停車費調漲表示憂慮。"
+ },
+ {
+  "id": "q136",
+  "cat": "詞彙辨義",
+  "level": 4,
+  "q": "The airline will ___ passengers for meals purchased during delays of more than three hours.",
+  "correct": "reimburse",
+  "wrong": [
+   "refund to",
+   "repay for",
+   "compensate to"
+  ],
+  "why": "reimburse 人 for 事。其他寫法的介系詞結構不對。",
+  "zh": "延誤逾三小時的餐費，航空公司會償還旅客。"
+ },
+ {
+  "id": "q137",
+  "cat": "比較級",
+  "level": 4,
+  "q": "This year's conference attracted considerably ___ participants than organizers had anticipated.",
+  "correct": "more",
+  "wrong": [
+   "most",
+   "much",
+   "many"
+  ],
+  "why": "有 than 用比較級；considerably 加強語氣。",
+  "zh": "今年研討會人數遠超主辦單位預期。"
+ },
+ {
+  "id": "q138",
+  "cat": "詞性",
+  "level": 4,
+  "q": "The instruction manual is ___ to users who have no technical background.",
+  "correct": "understandable",
+  "wrong": [
+   "understand",
+   "understanding",
+   "understandably"
+  ],
+  "why": "be 動詞後接形容詞：易懂的。",
+  "zh": "沒有技術背景的人也看得懂說明書。"
+ },
+ {
+  "id": "q139",
+  "cat": "代名詞",
+  "level": 4,
+  "q": "Managers should encourage their staff members to express ideas of ___ own.",
+  "correct": "their",
+  "wrong": [
+   "them",
+   "theirs",
+   "themselves"
+  ],
+  "why": "of one's own（自己的）。",
+  "zh": "主管應鼓勵員工表達自己的想法。"
+ },
+ {
+  "id": "q140",
+  "cat": "詞彙辨義",
+  "level": 4,
+  "q": "The company's profits rose sharply, ___ reflecting strong demand for its new line of appliances.",
+  "correct": "largely",
+  "wrong": [
+   "largeness",
+   "enlarged",
+   "larger"
+  ],
+  "why": "largely（主要地）修飾分詞 reflecting。",
+  "zh": "公司獲利大增，主要反映新家電系列需求強勁。"
+ },
+ {
+  "id": "q141",
+  "cat": "介系詞",
+  "level": 4,
+  "q": "Orders placed ___ 3 p.m. will be processed on the following business day.",
+  "correct": "after",
+  "wrong": [
+   "until",
+   "since",
+   "by"
+  ],
+  "why": "「三點之後」下的訂單隔天處理。",
+  "zh": "下午三點後的訂單於下個營業日處理。"
+ },
+ {
+  "id": "q142",
+  "cat": "時態",
+  "level": 4,
+  "q": "Since the new software was installed, processing errors ___ by nearly forty percent.",
+  "correct": "have declined",
+  "wrong": [
+   "decline",
+   "declined to",
+   "are declining"
+  ],
+  "why": "Since + 過去，主句用現在完成式。",
+  "zh": "安裝新軟體後，處理錯誤減少近四成。"
+ },
+ {
+  "id": "q143",
+  "cat": "詞彙辨義",
+  "level": 4,
+  "q": "Mr. Tanaka's experience in logistics makes him ___ suited for the position of operations manager.",
+  "correct": "ideally",
+  "wrong": [
+   "idealistic",
+   "ideal",
+   "ideals"
+  ],
+  "why": "ideally suited for（非常適合）。",
+  "zh": "Tanaka 先生的物流經驗使他非常適合營運經理一職。"
+ },
+ {
+  "id": "q144",
+  "cat": "被動語態",
+  "level": 4,
+  "q": "The annual report, ___ last week, highlights the firm's expansion into Southeast Asia.",
+  "correct": "released",
+  "wrong": [
+   "releasing",
+   "releases",
+   "was released"
+  ],
+  "why": "分詞片語修飾主詞：(which was) released。",
+  "zh": "上週發布的年報強調公司拓展東南亞。"
+ },
+ {
+  "id": "q145",
+  "cat": "詞性",
+  "level": 4,
+  "q": "To ensure ___, all survey responses will be reported only as group totals.",
+  "correct": "confidentiality",
+  "wrong": [
+   "confidential",
+   "confidentially",
+   "confide"
+  ],
+  "why": "ensure 後接名詞受詞。",
+  "zh": "為確保保密，問卷結果只以總數呈現。"
+ },
+ {
+  "id": "q146",
+  "cat": "詞彙辨義",
+  "level": 4,
+  "q": "The museum offers ___ admission to children under twelve accompanied by an adult.",
+  "correct": "complimentary",
+  "wrong": [
+   "complementary",
+   "compliant",
+   "complete"
+  ],
+  "why": "complimentary 免費的；complementary 是互補的。",
+  "zh": "十二歲以下兒童由成人陪同可免費入場。"
+ },
+ {
+  "id": "q147",
+  "cat": "連接詞",
+  "level": 4,
+  "q": "Neither the printed brochure ___ the website mentions the additional service charge.",
+  "correct": "nor",
+  "wrong": [
+   "or",
+   "and",
+   "but"
+  ],
+  "why": "neither A nor B。",
+  "zh": "手冊和網站都沒提到額外服務費。"
+ },
+ {
+  "id": "q148",
+  "cat": "常考搭配",
+  "level": 4,
+  "q": "The new safety guidelines will take ___ on the first day of next month.",
+  "correct": "effect",
+  "wrong": [
+   "affect",
+   "effective",
+   "effectiveness"
+  ],
+  "why": "take effect（生效）。",
+  "zh": "新安全準則下月一日生效。"
+ },
+ {
+  "id": "q149",
+  "cat": "常考搭配",
+  "level": 4,
+  "q": "Staff are reminded to refrain ___ discussing client information in public areas.",
+  "correct": "from",
+  "wrong": [
+   "of",
+   "to",
+   "with"
+  ],
+  "why": "refrain from V-ing（避免）。",
+  "zh": "提醒員工勿在公共場所談論客戶資料。"
+ },
+ {
+  "id": "q150",
+  "cat": "詞性",
+  "level": 4,
+  "q": "The research team is seeking volunteers who are ___ to participate in a two-week trial.",
+  "correct": "willing",
+  "wrong": [
+   "will",
+   "willingly",
+   "willingness"
+  ],
+  "why": "be willing to V（願意）。",
+  "zh": "研究團隊徵求願意參加兩週試驗的志願者。"
+ },
+ {
+  "id": "q151",
+  "cat": "詞彙辨義",
+  "level": 4,
+  "q": "Ridgeway Hotel guests may request a late checkout, subject to ___.",
+  "correct": "availability",
+  "wrong": [
+   "available",
+   "avail",
+   "availably"
+  ],
+  "why": "subject to + 名詞：視空房狀況。",
+  "zh": "房客可申請延遲退房，視房況而定。"
+ },
+ {
+  "id": "q152",
+  "cat": "動名詞與不定詞",
+  "level": 4,
+  "q": "The director is committed to ___ a workplace where every employee feels respected.",
+  "correct": "creating",
+  "wrong": [
+   "create",
+   "created",
+   "creation of being"
+  ],
+  "why": "be committed to + V-ing（致力於）。",
+  "zh": "主管致力打造讓每位員工受尊重的職場。"
+ },
+ {
+  "id": "q153",
+  "cat": "Part 7 閱讀",
+  "level": 4,
+  "q": "Why has the conference date changed?",
+  "correct": "A room will be unavailable.",
+  "wrong": [
+   "A speaker requested it.",
+   "Attendance was too low.",
+   "The hotel raised its price."
+  ],
+  "why": "main hall will be closed for urgent electrical repairs。",
+  "zh": "",
+  "passage": "From: Nadia Flores, Events Coordinator\nTo: All Department Heads\nDate: March 3\nSubject: Annual staff conference\n\nThis year's staff conference, originally planned for April 18 at the Bayview Hotel, will now be held on April 25. The hotel informed us yesterday that its main hall will be closed for urgent electrical repairs during our original week. Rather than move to a smaller room, we have chosen to keep the hall and change the date.\n\nThe program remains largely the same. However, Dr. Imran Shah is unable to attend on the new date, so the morning address will be given by Ms. Carol Jennings of our Singapore office.\n\nPlease confirm the number of attendees from your department by March 14. Anyone with dietary requirements should be noted in your reply, as the hotel needs this information two weeks before the event."
+ },
+ {
+  "id": "q154",
+  "cat": "Part 7 閱讀",
+  "level": 4,
+  "q": "What is indicated about Dr. Shah?",
+  "correct": "He cannot come on April 25.",
+  "wrong": [
+   "He works in Singapore.",
+   "He will speak in the afternoon.",
+   "He is organizing the event."
+  ],
+  "why": "unable to attend on the new date。",
+  "zh": "",
+  "passage": "From: Nadia Flores, Events Coordinator\nTo: All Department Heads\nDate: March 3\nSubject: Annual staff conference\n\nThis year's staff conference, originally planned for April 18 at the Bayview Hotel, will now be held on April 25. The hotel informed us yesterday that its main hall will be closed for urgent electrical repairs during our original week. Rather than move to a smaller room, we have chosen to keep the hall and change the date.\n\nThe program remains largely the same. However, Dr. Imran Shah is unable to attend on the new date, so the morning address will be given by Ms. Carol Jennings of our Singapore office.\n\nPlease confirm the number of attendees from your department by March 14. Anyone with dietary requirements should be noted in your reply, as the hotel needs this information two weeks before the event."
+ },
+ {
+  "id": "q155",
+  "cat": "Part 7 閱讀",
+  "level": 4,
+  "q": "What are department heads asked to do by March 14?",
+  "correct": "Report how many people will attend",
+  "wrong": [
+   "Choose a hotel",
+   "Pay a registration fee",
+   "Contact Ms. Jennings"
+  ],
+  "why": "confirm the number of attendees。",
+  "zh": "",
+  "passage": "From: Nadia Flores, Events Coordinator\nTo: All Department Heads\nDate: March 3\nSubject: Annual staff conference\n\nThis year's staff conference, originally planned for April 18 at the Bayview Hotel, will now be held on April 25. The hotel informed us yesterday that its main hall will be closed for urgent electrical repairs during our original week. Rather than move to a smaller room, we have chosen to keep the hall and change the date.\n\nThe program remains largely the same. However, Dr. Imran Shah is unable to attend on the new date, so the morning address will be given by Ms. Carol Jennings of our Singapore office.\n\nPlease confirm the number of attendees from your department by March 14. Anyone with dietary requirements should be noted in your reply, as the hotel needs this information two weeks before the event."
+ },
+ {
+  "id": "q156",
+  "cat": "Part 7 閱讀",
+  "level": 4,
+  "q": "In paragraph 2, the word \"largely\" is closest in meaning to",
+  "correct": "mostly",
+  "wrong": [
+   "widely",
+   "generously",
+   "hugely"
+  ],
+  "why": "largely the same = 大致相同。",
+  "zh": "",
+  "passage": "From: Nadia Flores, Events Coordinator\nTo: All Department Heads\nDate: March 3\nSubject: Annual staff conference\n\nThis year's staff conference, originally planned for April 18 at the Bayview Hotel, will now be held on April 25. The hotel informed us yesterday that its main hall will be closed for urgent electrical repairs during our original week. Rather than move to a smaller room, we have chosen to keep the hall and change the date.\n\nThe program remains largely the same. However, Dr. Imran Shah is unable to attend on the new date, so the morning address will be given by Ms. Carol Jennings of our Singapore office.\n\nPlease confirm the number of attendees from your department by March 14. Anyone with dietary requirements should be noted in your reply, as the hotel needs this information two weeks before the event."
+ },
+ {
+  "id": "q157",
+  "cat": "Part 7 閱讀",
+  "level": 4,
+  "q": "What is the purpose of the notice?",
+  "correct": "To announce a change in parking access",
+  "wrong": [
+   "To advertise office space",
+   "To report garage repairs",
+   "To raise parking rates for visitors"
+  ],
+  "why": "紙本停車證改為電子卡。",
+  "zh": "",
+  "passage": "NOTICE TO TENANTS — Westgate Business Center\n\nBeginning June 1, the underground parking garage will switch from paper permits to electronic access cards. Each company will receive cards equal to the number of permits it currently holds. Cards may be picked up at the management office between May 15 and May 29. A representative must present a company identification badge and sign for all cards.\n\nThere is no charge for the first set of cards. A $20 fee applies to each replacement card. Paper permits will not be accepted after May 31. Visitors may continue to park in the surface lot, where the first hour is free."
+ },
+ {
+  "id": "q158",
+  "cat": "Part 7 閱讀",
+  "level": 4,
+  "q": "What must a representative do to get the cards?",
+  "correct": "Show a company ID badge",
+  "wrong": [
+   "Pay $20",
+   "Return the visitors' passes",
+   "Apply online"
+  ],
+  "why": "present a company identification badge。",
+  "zh": "",
+  "passage": "NOTICE TO TENANTS — Westgate Business Center\n\nBeginning June 1, the underground parking garage will switch from paper permits to electronic access cards. Each company will receive cards equal to the number of permits it currently holds. Cards may be picked up at the management office between May 15 and May 29. A representative must present a company identification badge and sign for all cards.\n\nThere is no charge for the first set of cards. A $20 fee applies to each replacement card. Paper permits will not be accepted after May 31. Visitors may continue to park in the surface lot, where the first hour is free."
+ },
+ {
+  "id": "q159",
+  "cat": "Part 7 閱讀",
+  "level": 4,
+  "q": "What is suggested about visitors?",
+  "correct": "They can park free for a short time.",
+  "wrong": [
+   "They need an access card.",
+   "They must use the garage.",
+   "They cannot park after May 31."
+  ],
+  "why": "first hour is free。",
+  "zh": "",
+  "passage": "NOTICE TO TENANTS — Westgate Business Center\n\nBeginning June 1, the underground parking garage will switch from paper permits to electronic access cards. Each company will receive cards equal to the number of permits it currently holds. Cards may be picked up at the management office between May 15 and May 29. A representative must present a company identification badge and sign for all cards.\n\nThere is no charge for the first set of cards. A $20 fee applies to each replacement card. Paper permits will not be accepted after May 31. Visitors may continue to park in the surface lot, where the first hour is free."
+ },
+ {
+  "id": "q160",
+  "cat": "Part 7 閱讀",
+  "level": 4,
+  "q": "What problem did R. Mbeki have?",
+  "correct": "Some items arrived damaged.",
+  "wrong": [
+   "An order was late.",
+   "The wrong items were sent.",
+   "A charge was incorrect."
+  ],
+  "why": "two of the five desk lamps cracked。",
+  "zh": "",
+  "passage": "Online Review — Torres Office Supply\n\nI have ordered from Torres for three years and usually have no complaints. My latest order, however, arrived with two of the five desk lamps cracked. I phoned customer service the same afternoon, and the representative, Kevin, arranged for new lamps to be sent without asking me to return the broken ones. They arrived two days later.\n\nMy only suggestion is that the company use thicker packing material. The box my lamps came in had almost no padding.\n— R. Mbeki"
+ },
+ {
+  "id": "q161",
+  "cat": "Part 7 閱讀",
+  "level": 4,
+  "q": "What is indicated about the broken lamps?",
+  "correct": "They did not need to be returned.",
+  "wrong": [
+   "They were repaired.",
+   "They were refunded.",
+   "They were picked up by Kevin."
+  ],
+  "why": "without asking me to return the broken ones。",
+  "zh": "",
+  "passage": "Online Review — Torres Office Supply\n\nI have ordered from Torres for three years and usually have no complaints. My latest order, however, arrived with two of the five desk lamps cracked. I phoned customer service the same afternoon, and the representative, Kevin, arranged for new lamps to be sent without asking me to return the broken ones. They arrived two days later.\n\nMy only suggestion is that the company use thicker packing material. The box my lamps came in had almost no padding.\n— R. Mbeki"
+ },
+ {
+  "id": "q162",
+  "cat": "Part 7 閱讀",
+  "level": 4,
+  "q": "What does R. Mbeki recommend?",
+  "correct": "Improving the packaging",
+  "wrong": [
+   "Hiring more staff",
+   "Lowering prices",
+   "Offering faster delivery"
+  ],
+  "why": "use thicker packing material。",
+  "zh": "",
+  "passage": "Online Review — Torres Office Supply\n\nI have ordered from Torres for three years and usually have no complaints. My latest order, however, arrived with two of the five desk lamps cracked. I phoned customer service the same afternoon, and the representative, Kevin, arranged for new lamps to be sent without asking me to return the broken ones. They arrived two days later.\n\nMy only suggestion is that the company use thicker packing material. The box my lamps came in had almost no padding.\n— R. Mbeki"
  }
 ]

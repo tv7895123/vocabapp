@@ -51,19 +51,19 @@ function go(t){clearInterval(timer);tab=t;$('#nav').replaceChildren(...Object.en
 function select(opts){return el('select',{},...opts.map(([v,t])=>el('option',{value:v,textContent:t})))}
 function setup(){
   const cat=select([['','全部考點'],...[...new Set(Q.map(q=>q.cat))].map(c=>[c,c])]);
-  const lv=select([['','全部難度'],[1,'基礎'],[2,'中級'],[3,'進階']]);
+  const lv=select([['','全部難度'],[1,'基礎'],[2,'中級'],[3,'進階'],[4,'實戰']]);
   const n=select([[10,'10 題'],[20,'20 題'],[999,'全部']]);
-  view.replaceChildren(el('div',{className:'card'},el('h2',{textContent:'Part 5 單句填空'}),
-    el('p',{className:'mut',textContent:`題庫 ${Q.length} 題。建議先做基礎，答對八成再往上。累計作答 ${S.done} 題，答對率 ${S.done?Math.round(S.right/S.done*100):0}%。`}),
+  view.replaceChildren(el('div',{className:'card'},el('h2',{textContent:'Part 5 填空／Part 7 閱讀'}),
+    el('p',{className:'mut',textContent:`題庫 ${Q.length} 題。「實戰」最接近考試難度；閱讀題請在考點選 Part 7。累計作答 ${S.done} 題，答對率 ${S.done?Math.round(S.right/S.done*100):0}%。`}),
     el('div',{className:'row'},cat,lv,n,el('button',{className:'pri',textContent:'開始練習',onclick:()=>{
-      const list=shuffle(Q.filter(q=>(!cat.value||q.cat===cat.value)&&(!lv.value||q.level==lv.value))).slice(0,+n.value);
+      const list=(cat.value==='Part 7 閱讀'?a=>a:shuffle)(Q.filter(q=>(!cat.value||q.cat===cat.value)&&(!lv.value||q.level==lv.value))).slice(0,cat.value==='Part 7 閱讀'?999:+n.value);
       if(!list.length){alertBox.textContent='這個組合目前沒有題目，請換一個考點或難度。';return}
-      run(list.map(grammarItem),setup)}}))),alertBox);
+      if(cat.value==='Part 7 閱讀')list.sort((a,b)=>a.id.localeCompare(b.id,'en',{numeric:true}));run(list.map(grammarItem),setup)}}))),alertBox);
   alertBox.textContent='';
 }
 const alertBox=el('p',{className:'mut'});
-const grammarItem=q=>({key:q.id,tag:q.cat,text:q.q,answer:q.correct,options:shuffle([q.correct,...q.wrong]),
-  explain:()=>[el('div',{textContent:q.why}),el('div',{className:'mut',textContent:q.zh}),el('button',{textContent:'🔊 聽整句',onclick:()=>speak(q.q.replace('___',q.correct))})]});
+const grammarItem=q=>({key:q.id,passage:q.passage,tag:q.cat,text:q.q,answer:q.correct,options:shuffle([q.correct,...q.wrong]),
+  explain:()=>[el('div',{textContent:q.why}),el('div',{className:'mut',textContent:q.zh}),el('button',{textContent:q.passage?'🔊 聽文章':'🔊 聽整句',onclick:()=>speak(q.passage||q.q.replace('___',q.correct))})]});
 
 function wordItem(w,mode){
   const toZh=mode!=='zh';
@@ -91,7 +91,7 @@ function run(items,back){
   const show=()=>{
     if(i>=items.length){view.replaceChildren(el('div',{className:'card'},el('h2',{textContent:`完成！答對 ${score} / ${items.length}`}),el('button',{className:'pri',textContent:'再練一回',onclick:()=>go(tab)})));return}
     const it=items[i],opts=el('div',{className:'opts'}),card=el('div',{className:'card'},
-      el('div',{className:'mut',textContent:`第 ${i+1} / ${items.length} 題　${it.tag}`}),el('p',{className:'q',textContent:it.text}));
+      el('div',{className:'mut',textContent:`第 ${i+1} / ${items.length} 題　${it.tag}`}),...(it.passage?[el('p',{className:'pass',textContent:it.passage})]:[]),el('p',{className:'q',textContent:it.text}));
     if(it.say)card.append(el('p',{},el('button',{textContent:'🔊 播放',onclick:()=>speak(it.say)})));
     it.options.forEach(o=>opts.append(el('button',{textContent:o,onclick:e=>{
       const good=o===it.answer;S.done++;
