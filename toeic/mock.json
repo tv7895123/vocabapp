@@ -1,0 +1,517 @@
+[
+ {
+  "part": "Part 2 聽力應答",
+  "q": "聽問句與三個回應，選最適合的一個",
+  "correct": "At ten o'clock.",
+  "why": "When 問時間。",
+  "passage": null,
+  "say": "When does the meeting start?",
+  "title": null,
+  "options": [
+   "Yes, I met him.",
+   "At ten o'clock.",
+   "In Room 3."
+  ]
+ },
+ {
+  "part": "Part 2 聽力應答",
+  "q": "聽問句與三個回應，選最適合的一個",
+  "correct": "Next to the front desk.",
+  "why": "Where 問地點。",
+  "passage": null,
+  "say": "Where is the copy machine?",
+  "title": null,
+  "options": [
+   "It's a new one.",
+   "Next to the front desk.",
+   "Twenty copies, please."
+  ]
+ },
+ {
+  "part": "Part 2 聽力應答",
+  "q": "聽問句與三個回應，選最適合的一個",
+  "correct": "Ms. Lee will.",
+  "why": "Who 問人。",
+  "passage": null,
+  "say": "Who is going to pick up the client?",
+  "title": null,
+  "options": [
+   "At the airport.",
+   "Yes, he is.",
+   "Ms. Lee will."
+  ]
+ },
+ {
+  "part": "Part 2 聽力應答",
+  "q": "聽問句與三個回應，選最適合的一個",
+  "correct": "Because of the storm.",
+  "why": "Why 問原因。",
+  "passage": null,
+  "say": "Why was the flight delayed?",
+  "title": null,
+  "options": [
+   "Gate twelve.",
+   "Because of the storm.",
+   "Around five hours."
+  ]
+ },
+ {
+  "part": "Part 2 聽力應答",
+  "q": "聽問句與三個回應，選最適合的一個",
+  "correct": "No, thanks. I just had some.",
+  "why": "邀請或提供，回答接受或婉拒。",
+  "passage": null,
+  "say": "Would you like some coffee?",
+  "title": null,
+  "options": [
+   "It's a coffee shop.",
+   "No, thanks. I just had some.",
+   "I like your office."
+  ]
+ },
+ {
+  "part": "Part 2 聽力應答",
+  "q": "聽問句與三個回應，選最適合的一個",
+  "correct": "I'll do it this afternoon.",
+  "why": "沒有直接回答 yes/no，而是說下午會寄。",
+  "passage": null,
+  "say": "Did you send the invoice?",
+  "title": null,
+  "options": [
+   "It's very expensive.",
+   "Send my regards.",
+   "I'll do it this afternoon."
+  ]
+ },
+ {
+  "part": "Part 2 聽力應答",
+  "q": "聽問句與三個回應，選最適合的一個",
+  "correct": "For about three years.",
+  "why": "How long 問多久。",
+  "passage": null,
+  "say": "How long have you worked here?",
+  "title": null,
+  "options": [
+   "For about three years.",
+   "By bus, usually.",
+   "It's very long."
+  ]
+ },
+ {
+  "part": "Part 2 聽力應答",
+  "q": "聽問句與三個回應，選最適合的一個",
+  "correct": "Let's walk. It's close.",
+  "why": "A or B 問句不用 yes/no 回答。",
+  "passage": null,
+  "say": "Should we take a taxi or walk?",
+  "title": null,
+  "options": [
+   "Yes, we should.",
+   "I took it yesterday.",
+   "Let's walk. It's close."
+  ]
+ },
+ {
+  "part": "Part 2 聽力應答",
+  "q": "聽問句與三個回應，選最適合的一個",
+  "correct": "There's more in the cabinet.",
+  "why": "間接回應：櫃子裡還有紙。",
+  "passage": null,
+  "say": "The printer is out of paper, isn't it?",
+  "title": null,
+  "options": [
+   "She's out of town.",
+   "I read it in the paper.",
+   "There's more in the cabinet."
+  ]
+ },
+ {
+  "part": "Part 2 聽力應答",
+  "q": "聽問句與三個回應，選最適合的一個",
+  "correct": "The schedule hasn't been posted yet.",
+  "why": "「還不知道」類的回答常是正解。",
+  "passage": null,
+  "say": "Who's presenting at the conference?",
+  "title": null,
+  "options": [
+   "It was a nice present.",
+   "In the main hall.",
+   "The schedule hasn't been posted yet."
+  ]
+ },
+ {
+  "part": "Part 5 單句填空",
+  "q": "Our office ___ from Monday to Friday.",
+  "correct": "is open",
+  "why": "主詞單數，be open 表示營業中。",
+  "passage": null,
+  "say": null,
+  "title": null,
+  "options": [
+   "opens to",
+   "is open",
+   "opening",
+   "open"
+  ]
+ },
+ {
+  "part": "Part 5 單句填空",
+  "q": "Please send the file to ___ by noon.",
+  "correct": "me",
+  "why": "介系詞後用受格。",
+  "passage": null,
+  "say": null,
+  "title": null,
+  "options": [
+   "I",
+   "my",
+   "me",
+   "mine"
+  ]
+ },
+ {
+  "part": "Part 5 單句填空",
+  "q": "Mr. Wang is a very ___ worker.",
+  "correct": "hard",
+  "why": "名詞前用形容詞；hardly 是「幾乎不」。",
+  "passage": null,
+  "say": null,
+  "title": null,
+  "options": [
+   "hardly",
+   "harden",
+   "hardness",
+   "hard"
+  ]
+ },
+ {
+  "part": "Part 5 單句填空",
+  "q": "We ___ a training session yesterday.",
+  "correct": "held",
+  "why": "yesterday 用過去式。",
+  "passage": null,
+  "say": null,
+  "title": null,
+  "options": [
+   "will hold",
+   "held",
+   "hold",
+   "holding"
+  ]
+ },
+ {
+  "part": "Part 5 單句填空",
+  "q": "The restaurant is famous ___ its seafood.",
+  "correct": "for",
+  "why": "be famous for。",
+  "passage": null,
+  "say": null,
+  "title": null,
+  "options": [
+   "with",
+   "of",
+   "at",
+   "for"
+  ]
+ },
+ {
+  "part": "Part 5 單句填空",
+  "q": "The manager asked us to work more ___.",
+  "correct": "efficiently",
+  "why": "修飾動詞 work 用副詞。",
+  "passage": null,
+  "say": null,
+  "title": null,
+  "options": [
+   "efficiencies",
+   "efficiency",
+   "efficiently",
+   "efficient"
+  ]
+ },
+ {
+  "part": "Part 5 單句填空",
+  "q": "Ms. Ho will call you as soon as she ___.",
+  "correct": "arrives",
+  "why": "時間子句用現在式表示未來。",
+  "passage": null,
+  "say": null,
+  "title": null,
+  "options": [
+   "will arrive",
+   "arriving",
+   "arrives",
+   "arrived"
+  ]
+ },
+ {
+  "part": "Part 5 單句填空",
+  "q": "___ she was tired, she finished the report.",
+  "correct": "Although",
+  "why": "後接子句且語意相反。",
+  "passage": null,
+  "say": null,
+  "title": null,
+  "options": [
+   "Despite",
+   "However",
+   "Because of",
+   "Although"
+  ]
+ },
+ {
+  "part": "Part 5 單句填空",
+  "q": "All visitors must ___ at the reception desk.",
+  "correct": "register",
+  "why": "助動詞後接原形。",
+  "passage": null,
+  "say": null,
+  "title": null,
+  "options": [
+   "register",
+   "registration",
+   "registered",
+   "registering"
+  ]
+ },
+ {
+  "part": "Part 5 單句填空",
+  "q": "The new software is much ___ than the old one.",
+  "correct": "easier",
+  "why": "than 前用比較級。",
+  "passage": null,
+  "say": null,
+  "title": null,
+  "options": [
+   "easier",
+   "more easy",
+   "easy",
+   "easiest"
+  ]
+ },
+ {
+  "part": "Part 5 單句填空",
+  "q": "Staff who ___ in the workshop will receive a certificate.",
+  "correct": "participate",
+  "why": "關係子句動詞與先行詞 Staff（複數意義）一致。",
+  "passage": null,
+  "say": null,
+  "title": null,
+  "options": [
+   "participation",
+   "participate",
+   "participates",
+   "participating"
+  ]
+ },
+ {
+  "part": "Part 5 單句填空",
+  "q": "The prices are subject to change without prior ___.",
+  "correct": "notice",
+  "why": "固定用法 without prior notice（恕不另行通知）。",
+  "passage": null,
+  "say": null,
+  "title": null,
+  "options": [
+   "noticeable",
+   "notice",
+   "noticed",
+   "notify"
+  ]
+ },
+ {
+  "part": "Part 5 單句填空",
+  "q": "Had we known about the traffic, we ___ earlier.",
+  "correct": "would have left",
+  "why": "與過去事實相反的假設。",
+  "passage": null,
+  "say": null,
+  "title": null,
+  "options": [
+   "had left",
+   "will leave",
+   "would leave",
+   "would have left"
+  ]
+ },
+ {
+  "part": "Part 5 單句填空",
+  "q": "The committee recommended that the budget ___ reviewed.",
+  "correct": "be",
+  "why": "recommend that 子句用原形動詞。",
+  "passage": null,
+  "say": null,
+  "title": null,
+  "options": [
+   "be",
+   "was",
+   "is",
+   "being"
+  ]
+ },
+ {
+  "part": "Part 5 單句填空",
+  "q": "Not until the audit was complete ___ the results announced.",
+  "correct": "were",
+  "why": "Not until 置句首要倒裝，results 是被公布。",
+  "passage": null,
+  "say": null,
+  "title": null,
+  "options": [
+   "are",
+   "were",
+   "did",
+   "had"
+  ]
+ },
+ {
+  "part": "Part 6 段落填空",
+  "q": "空格 (1)",
+  "correct": "unavailable",
+  "why": "電梯「無法使用」用 unavailable。",
+  "passage": "To: All Staff\nFrom: Facilities Team\n\nThe elevator in the east building will be (1) ___ next Tuesday for its annual inspection. The work is expected to take about four hours. (2) ___ this time, please use the stairs or the elevator in the west building.\n\nIf you need to move heavy items, please (3) ___ us in advance. (4) ___\n",
+  "say": null,
+  "title": null,
+  "options": [
+   "undone",
+   "unable",
+   "impossible",
+   "unavailable"
+  ]
+ },
+ {
+  "part": "Part 6 段落填空",
+  "q": "空格 (2)",
+  "correct": "During",
+  "why": "during + 名詞。",
+  "passage": "To: All Staff\nFrom: Facilities Team\n\nThe elevator in the east building will be (1) ___ next Tuesday for its annual inspection. The work is expected to take about four hours. (2) ___ this time, please use the stairs or the elevator in the west building.\n\nIf you need to move heavy items, please (3) ___ us in advance. (4) ___\n",
+  "say": null,
+  "title": null,
+  "options": [
+   "Since",
+   "During",
+   "Between",
+   "While"
+  ]
+ },
+ {
+  "part": "Part 6 段落填空",
+  "q": "空格 (3)",
+  "correct": "contact",
+  "why": "please 後接原形。",
+  "passage": "To: All Staff\nFrom: Facilities Team\n\nThe elevator in the east building will be (1) ___ next Tuesday for its annual inspection. The work is expected to take about four hours. (2) ___ this time, please use the stairs or the elevator in the west building.\n\nIf you need to move heavy items, please (3) ___ us in advance. (4) ___\n",
+  "say": null,
+  "title": null,
+  "options": [
+   "contacting",
+   "contact",
+   "contacts",
+   "contacted"
+  ]
+ },
+ {
+  "part": "Part 6 段落填空",
+  "q": "空格 (4)",
+  "correct": "We will be happy to help you make arrangements.",
+  "why": "前句請大家事先聯絡，接「樂意協助安排」最通順。",
+  "passage": "To: All Staff\nFrom: Facilities Team\n\nThe elevator in the east building will be (1) ___ next Tuesday for its annual inspection. The work is expected to take about four hours. (2) ___ this time, please use the stairs or the elevator in the west building.\n\nIf you need to move heavy items, please (3) ___ us in advance. (4) ___\n",
+  "say": null,
+  "title": null,
+  "options": [
+   "Stairs are usually made of concrete.",
+   "The inspection was canceled last year.",
+   "Our cafeteria has a new menu.",
+   "We will be happy to help you make arrangements."
+  ]
+ },
+ {
+  "part": "Part 7 閱讀理解",
+  "q": "What can people get if they join before January 31?",
+  "correct": "No registration fee",
+  "why": "pay no registration fee。",
+  "passage": "GreenLeaf Fitness — New Member Offer\n\nJoin before January 31 and pay no registration fee. Monthly membership is $40. Members may attend any group class at no extra cost. Personal training must be booked at least two days ahead. The center is open daily from 6 a.m. to 10 p.m.",
+  "say": null,
+  "title": null,
+  "options": [
+   "No registration fee",
+   "A free month",
+   "A lower monthly fee",
+   "Free personal training"
+  ]
+ },
+ {
+  "part": "Part 7 閱讀理解",
+  "q": "What is included in the membership?",
+  "correct": "Group classes",
+  "why": "group class at no extra cost。",
+  "passage": "GreenLeaf Fitness — New Member Offer\n\nJoin before January 31 and pay no registration fee. Monthly membership is $40. Members may attend any group class at no extra cost. Personal training must be booked at least two days ahead. The center is open daily from 6 a.m. to 10 p.m.",
+  "say": null,
+  "title": null,
+  "options": [
+   "Group classes",
+   "Personal training",
+   "Meals",
+   "Parking"
+  ]
+ },
+ {
+  "part": "Part 7 閱讀理解",
+  "q": "What is indicated about personal training?",
+  "correct": "It needs to be booked in advance.",
+  "why": "at least two days ahead。",
+  "passage": "GreenLeaf Fitness — New Member Offer\n\nJoin before January 31 and pay no registration fee. Monthly membership is $40. Members may attend any group class at no extra cost. Personal training must be booked at least two days ahead. The center is open daily from 6 a.m. to 10 p.m.",
+  "say": null,
+  "title": null,
+  "options": [
+   "It is offered only in the morning.",
+   "It is free for new members.",
+   "It lasts two days.",
+   "It needs to be booked in advance."
+  ]
+ },
+ {
+  "part": "Part 7 閱讀理解",
+  "q": "Why was the visit time changed?",
+  "correct": "The train schedule changed.",
+  "why": "because their train schedule changed。",
+  "passage": "From: Dana Cruz\nTo: Paul Reed\nSubject: Thursday's client visit\n\nPaul, the visitors from Norton Co. will now arrive at 2 p.m. instead of 11 a.m. because their train schedule changed. Could you move our room booking to the afternoon? Lunch is no longer needed, so please cancel the order with the caterer. I will still prepare the product samples.",
+  "say": null,
+  "title": null,
+  "options": [
+   "The room was not available.",
+   "The train schedule changed.",
+   "Dana has another meeting.",
+   "The samples were late."
+  ]
+ },
+ {
+  "part": "Part 7 閱讀理解",
+  "q": "What is Paul asked to do?",
+  "correct": "Cancel a lunch order",
+  "why": "please cancel the order。",
+  "passage": "From: Dana Cruz\nTo: Paul Reed\nSubject: Thursday's client visit\n\nPaul, the visitors from Norton Co. will now arrive at 2 p.m. instead of 11 a.m. because their train schedule changed. Could you move our room booking to the afternoon? Lunch is no longer needed, so please cancel the order with the caterer. I will still prepare the product samples.",
+  "say": null,
+  "title": null,
+  "options": [
+   "Call Norton Co.",
+   "Prepare samples",
+   "Meet the train",
+   "Cancel a lunch order"
+  ]
+ },
+ {
+  "part": "Part 7 閱讀理解",
+  "q": "What will Dana do?",
+  "correct": "Prepare product samples",
+  "why": "I will still prepare the product samples。",
+  "passage": "From: Dana Cruz\nTo: Paul Reed\nSubject: Thursday's client visit\n\nPaul, the visitors from Norton Co. will now arrive at 2 p.m. instead of 11 a.m. because their train schedule changed. Could you move our room booking to the afternoon? Lunch is no longer needed, so please cancel the order with the caterer. I will still prepare the product samples.",
+  "say": null,
+  "title": null,
+  "options": [
+   "Prepare product samples",
+   "Order food",
+   "Book a room",
+   "Change a train ticket"
+  ]
+ }
+]

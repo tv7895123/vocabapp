@@ -334,5 +334,341 @@
   "pos": "n.",
   "zh": "住宿",
   "ex": "The fee includes accommodation."
+ },
+ {
+  "w": "annual",
+  "pos": "adj.",
+  "zh": "每年的",
+  "ex": "The annual meeting is in May."
+ },
+ {
+  "w": "monthly",
+  "pos": "adj.",
+  "zh": "每月的",
+  "ex": "We pay a monthly fee."
+ },
+ {
+  "w": "estimate",
+  "pos": "n./v.",
+  "zh": "估價；估計",
+  "ex": "Can you give me an estimate?"
+ },
+ {
+  "w": "expense",
+  "pos": "n.",
+  "zh": "費用",
+  "ex": "Travel expenses are paid."
+ },
+ {
+  "w": "reimburse",
+  "pos": "v.",
+  "zh": "報銷；償還",
+  "ex": "We will reimburse you."
+ },
+ {
+  "w": "payment",
+  "pos": "n.",
+  "zh": "付款",
+  "ex": "Payment is due today."
+ },
+ {
+  "w": "due",
+  "pos": "adj.",
+  "zh": "到期的",
+  "ex": "The bill is due Friday."
+ },
+ {
+  "w": "overdue",
+  "pos": "adj.",
+  "zh": "逾期的",
+  "ex": "The payment is overdue."
+ },
+ {
+  "w": "account",
+  "pos": "n.",
+  "zh": "帳戶",
+  "ex": "I opened an account."
+ },
+ {
+  "w": "transaction",
+  "pos": "n.",
+  "zh": "交易",
+  "ex": "The transaction is complete."
+ },
+ {
+  "w": "quote",
+  "pos": "n.",
+  "zh": "報價",
+  "ex": "Please send us a quote."
+ },
+ {
+  "w": "charge",
+  "pos": "n./v.",
+  "zh": "收費",
+  "ex": "There is no extra charge."
+ },
+ {
+  "w": "deposit",
+  "pos": "n.",
+  "zh": "訂金；存款",
+  "ex": "We need a deposit."
+ },
+ {
+  "w": "catering",
+  "pos": "n.",
+  "zh": "外燴",
+  "ex": "We booked a catering service."
+ },
+ {
+  "w": "venue",
+  "pos": "n.",
+  "zh": "場地",
+  "ex": "The venue is near the station."
+ },
+ {
+  "w": "reception",
+  "pos": "n.",
+  "zh": "接待處；招待會",
+  "ex": "Wait at the reception desk."
+ },
+ {
+  "w": "banquet",
+  "pos": "n.",
+  "zh": "宴會",
+  "ex": "The banquet starts at six."
+ },
+ {
+  "w": "registration",
+  "pos": "n.",
+  "zh": "報名；登記",
+  "ex": "Registration closes today."
+ },
+ {
+  "w": "participant",
+  "pos": "n.",
+  "zh": "參加者",
+  "ex": "Each participant gets a badge."
+ },
+ {
+  "w": "seminar",
+  "pos": "n.",
+  "zh": "研討會",
+  "ex": "I joined a marketing seminar."
+ },
+ {
+  "w": "presentation",
+  "pos": "n.",
+  "zh": "簡報",
+  "ex": "Her presentation was clear."
+ },
+ {
+  "w": "colleague",
+  "pos": "n.",
+  "zh": "同事",
+  "ex": "I asked a colleague."
+ },
+ {
+  "w": "supervisor",
+  "pos": "n.",
+  "zh": "主管",
+  "ex": "Talk to your supervisor."
+ },
+ {
+  "w": "personnel",
+  "pos": "n.",
+  "zh": "人事；全體人員",
+  "ex": "Contact the personnel office."
+ },
+ {
+  "w": "candidate",
+  "pos": "n.",
+  "zh": "候選人；應徵者",
+  "ex": "He is a strong candidate."
+ },
+ {
+  "w": "qualification",
+  "pos": "n.",
+  "zh": "資格",
+  "ex": "She has good qualifications."
+ },
+ {
+  "w": "experienced",
+  "pos": "adj.",
+  "zh": "有經驗的",
+  "ex": "We need an experienced cook."
+ },
+ {
+  "w": "temporary",
+  "pos": "adj.",
+  "zh": "暫時的",
+  "ex": "This is a temporary job."
+ },
+ {
+  "w": "permanent",
+  "pos": "adj.",
+  "zh": "永久的",
+  "ex": "He got a permanent position."
+ },
+ {
+  "w": "resign",
+  "pos": "v.",
+  "zh": "辭職",
+  "ex": "She resigned last month."
+ },
+ {
+  "w": "overtime",
+  "pos": "n.",
+  "zh": "加班",
+  "ex": "I worked overtime."
+ },
+ {
+  "w": "vacant",
+  "pos": "adj.",
+  "zh": "空缺的",
+  "ex": "The position is vacant."
+ },
+ {
+  "w": "manufacture",
+  "pos": "v.",
+  "zh": "製造",
+  "ex": "They manufacture furniture."
+ },
+ {
+  "w": "factory",
+  "pos": "n.",
+  "zh": "工廠",
+  "ex": "The factory is closed today."
+ },
+ {
+  "w": "merchandise",
+  "pos": "n.",
+  "zh": "商品",
+  "ex": "The merchandise is on sale."
+ },
+ {
+  "w": "retail",
+  "pos": "n.",
+  "zh": "零售",
+  "ex": "She works in retail."
+ },
+ {
+  "w": "wholesale",
+  "pos": "n.",
+  "zh": "批發",
+  "ex": "They buy at wholesale prices."
+ },
+ {
+  "w": "advertisement",
+  "pos": "n.",
+  "zh": "廣告",
+  "ex": "I saw your advertisement."
+ },
+ {
+  "w": "campaign",
+  "pos": "n.",
+  "zh": "宣傳活動",
+  "ex": "The campaign was successful."
+ },
+ {
+  "w": "launch",
+  "pos": "v.",
+  "zh": "推出",
+  "ex": "We will launch a new product."
+ },
+ {
+  "w": "demand",
+  "pos": "n.",
+  "zh": "需求",
+  "ex": "Demand is high."
+ },
+ {
+  "w": "exchange",
+  "pos": "v.",
+  "zh": "換貨；交換",
+  "ex": "Can I exchange this shirt?"
+ },
+ {
+  "w": "damaged",
+  "pos": "adj.",
+  "zh": "受損的",
+  "ex": "The box was damaged."
+ },
+ {
+  "w": "replacement",
+  "pos": "n.",
+  "zh": "替換品",
+  "ex": "We will send a replacement."
+ },
+ {
+  "w": "repair",
+  "pos": "v.",
+  "zh": "修理",
+  "ex": "They repaired the machine."
+ },
+ {
+  "w": "install",
+  "pos": "v.",
+  "zh": "安裝",
+  "ex": "We will install the software."
+ },
+ {
+  "w": "access",
+  "pos": "n./v.",
+  "zh": "使用權；進入",
+  "ex": "You need a password to access it."
+ },
+ {
+  "w": "notify",
+  "pos": "v.",
+  "zh": "通知",
+  "ex": "We will notify you by email."
+ },
+ {
+  "w": "inquire",
+  "pos": "v.",
+  "zh": "詢問",
+  "ex": "I am calling to inquire about the job."
+ },
+ {
+  "w": "respond",
+  "pos": "v.",
+  "zh": "回覆",
+  "ex": "Please respond by Friday."
+ },
+ {
+  "w": "enclose",
+  "pos": "v.",
+  "zh": "隨函附上",
+  "ex": "I enclose a copy of my resume."
+ },
+ {
+  "w": "attach",
+  "pos": "v.",
+  "zh": "附加",
+  "ex": "Please see the attached file."
+ },
+ {
+  "w": "extend",
+  "pos": "v.",
+  "zh": "延長",
+  "ex": "We extended the deadline."
+ },
+ {
+  "w": "expand",
+  "pos": "v.",
+  "zh": "擴展",
+  "ex": "The company will expand overseas."
+ },
+ {
+  "w": "merge",
+  "pos": "v.",
+  "zh": "合併",
+  "ex": "The two firms will merge."
+ },
+ {
+  "w": "commute",
+  "pos": "v./n.",
+  "zh": "通勤",
+  "ex": "I commute by train."
  }
 ]

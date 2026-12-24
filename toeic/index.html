@@ -16,8 +16,8 @@
 body{background:var(--bg);color:var(--fg);font:16px/1.7 system-ui,"Noto Sans TC",sans-serif}
 main{max-width:40rem;margin:auto;padding-block:16px 40px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 h1{font-size:1.4rem;margin:0 0 12px}h2{font-size:1.05rem;margin:0 0 6px}
-nav{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:14px}
-button,select{font:inherit;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:9px 10px;cursor:pointer}
+nav{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-bottom:14px}
+button,select{font:inherit;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:9px 6px;cursor:pointer}
 button:focus-visible,select:focus-visible{outline:3px solid var(--acc)}
 button.pri,nav button[aria-current="true"]{background:var(--acc);color:var(--onacc);border-color:var(--acc)}
 .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:12px}
@@ -27,6 +27,8 @@ button.pri,nav button[aria-current="true"]{background:var(--acc);color:var(--ona
 .opts .ok{background:var(--okbg);border-color:var(--ok);color:var(--ok);font-weight:700}
 .opts .no{background:var(--nobg);border-color:var(--no);color:var(--no)}
 .why{margin-top:14px;border-top:1px solid var(--line);padding-top:10px}
+.pass{white-space:pre-wrap;border-left:3px solid var(--acc);padding-left:12px}
+.opts .sel{border-color:var(--acc);border-width:2px;font-weight:700}
 .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 </style>
 <main>
@@ -36,15 +38,15 @@ button.pri,nav button[aria-current="true"]{background:var(--acc);color:var(--ona
 </main>
 <script>
 const $=s=>document.querySelector(s),view=$('#view');
-let Q=[],W=[],S={wrong:{},done:0,right:0},tab='grammar';
+let Q=[],W=[],S={wrong:{},done:0,right:0},tab='mock',M=[],timer=0;
 try{S=Object.assign(S,JSON.parse(localStorage.getItem('toeic')||'{}'))}catch(e){}
 const save=()=>{try{localStorage.setItem('toeic',JSON.stringify(S))}catch(e){}};
 const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
 const el=(t,props={},...kids)=>{const e=Object.assign(document.createElement(t),props);e.append(...kids);return e};
 const speak=t=>{if(!window.speechSynthesis)return;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=.9;speechSynthesis.speak(u)};
-const TABS={grammar:'文法題',words:'單字',wrong:'錯題本',tips:'考點'};
-function go(t){tab=t;$('#nav').replaceChildren(...Object.entries(TABS).map(([k,v])=>{const b=el('button',{textContent:v+(k==='wrong'?` ${Object.keys(S.wrong).length}`:''),onclick:()=>go(k)});b.setAttribute('aria-current',k===tab);return b}));
-({grammar:setup,words:wordSetup,wrong:wrongPage,tips})[t]()}
+const TABS={mock:'模擬考',grammar:'文法題',words:'單字',wrong:'錯題本',tips:'考點'};
+function go(t){clearInterval(timer);tab=t;$('#nav').replaceChildren(...Object.entries(TABS).map(([k,v])=>{const b=el('button',{textContent:v+(k==='wrong'?` ${Object.keys(S.wrong).length}`:''),onclick:()=>go(k)});b.setAttribute('aria-current',k===tab);return b}));
+({mock:mockPage,grammar:setup,words:wordSetup,wrong:wrongPage,tips})[t]()}
 
 function select(opts){return el('select',{},...opts.map(([v,t])=>el('option',{value:v,textContent:t})))}
 function setup(){
@@ -77,7 +79,7 @@ function wordSetup(){
     el('p',{className:'mut',textContent:`共 ${W.length} 個字，每回 10 題。`}),
     el('div',{className:'row'},mode,el('button',{className:'pri',textContent:'開始測驗',onclick:()=>run(shuffle(W).slice(0,10).map(w=>wordItem(w,mode.value)),wordSetup)}))));
 }
-function wrongItems(){return Object.keys(S.wrong).map(k=>{if(k.startsWith('w:')){const w=W.find(x=>'w:'+x.w===k);return w&&wordItem(w,'en')}const q=Q.find(x=>x.id===k);return q&&grammarItem(q)}).filter(Boolean)}
+function wrongItems(){return Object.keys(S.wrong).map(k=>{if(k.startsWith('w:')){const w=W.find(x=>'w:'+x.w===k);return w&&wordItem(w,'en')}if(k.startsWith('m:')){const m=M[k.slice(2)];return m&&{key:k,tag:'模擬考錯題',text:m.q,answer:m.correct,options:shuffle(m.options),explain:()=>[el('div',{textContent:m.why})]}}const q=Q.find(x=>x.id===k);return q&&grammarItem(q)}).filter(Boolean)}
 function wrongPage(){
   const items=wrongItems();
   view.replaceChildren(el('div',{className:'card'},el('h2',{textContent:'錯題本'}),
@@ -103,6 +105,55 @@ function run(items,back){
   };
   show();
 }
+function mockPage(){
+  const past=(S.mocks||[]).slice(-5).reverse().map(r=>el('div',{textContent:`${r.date}　聽力 ${r.l}　閱讀 ${r.r}　估計 ${r.band}`}));
+  view.replaceChildren(el('div',{className:'card'},el('h2',{textContent:'程度模擬考（迷你版）'}),
+    el('p',{textContent:`共 ${M.length} 題，限時 25 分鐘：聽力應答 10 題、閱讀 25 題。交卷後才看得到答案和估計分數。`}),
+    el('p',{className:'mut',textContent:'聽力使用裝置的語音朗讀，請開聲音，每題最多播 2 次。不要查字典，不會的用猜的，結果才準。'}),
+    el('button',{className:'pri',textContent:'開始考試',onclick:mockRun})),
+    ...(past.length?[el('div',{className:'card'},el('h2',{textContent:'過去成績'}),...past)]:[]));
+}
+function mockRun(){
+  clearInterval(timer);
+  const ans=Array(M.length).fill(null),plays=Array(M.length).fill(0),end=Date.now()+25*60000,clock=el('div',{className:'mut'}),box=el('div');
+  let i=0,armed=false;
+  const tick=()=>{const s=Math.max(0,Math.round((end-Date.now())/1000));clock.textContent=`剩餘時間 ${s/60|0}:${String(s%60).padStart(2,'0')}`;if(!s)finish()};
+  const finish=()=>{clearInterval(timer);window.speechSynthesis&&speechSynthesis.cancel();mockResult(ans)};
+  const show=()=>{
+    const it=M[i],card=el('div',{className:'card'},el('div',{className:'mut',textContent:`第 ${i+1} / ${M.length} 題　${it.part}`}));
+    if(it.passage)card.append(el('p',{className:'pass',textContent:it.passage}));
+    card.append(el('p',{className:'q',textContent:it.q}));
+    if(it.say){const b=el('button',{textContent:`🔊 播放（剩 ${2-plays[i]} 次）`,disabled:plays[i]>=2,onclick:()=>{
+      if(!window.speechSynthesis){b.textContent='這個瀏覽器無法播放語音，請改用 Chrome 或 Safari';return}
+      plays[i]++;b.textContent=`🔊 播放（剩 ${2-plays[i]} 次）`;b.disabled=plays[i]>=2;
+      speak(`${it.say} ... ${it.options.map((o,k)=>'ABC'[k]+'. '+o).join(' ... ')}`)}});card.append(el('p',{},b))}
+    const opts=el('div',{className:'opts'});
+    it.options.forEach((o,k)=>opts.append(el('button',{textContent:it.say?'ABC'[k]:o,className:ans[i]===o?'sel':'',onclick:()=>{ans[i]=o;show()}})));
+    const move=d=>{i+=d;armed=false;window.speechSynthesis&&speechSynthesis.cancel();show();scrollTo(0,0)};
+    const left=ans.filter(a=>a===null).length;
+    card.append(opts,el('div',{className:'row why'},
+      el('button',{textContent:'上一題',disabled:!i,onclick:()=>move(-1)}),
+      el('button',{textContent:'下一題',disabled:i===M.length-1,onclick:()=>move(1)}),
+      el('button',{className:'pri',textContent:armed?`還有 ${left} 題沒答，再按一次交卷`:'交卷',onclick:()=>{if(left&&!armed){armed=true;show()}else finish()}})));
+    box.replaceChildren(card);
+  };
+  view.replaceChildren(clock,box);show();timer=setInterval(tick,1000);tick();
+}
+function mockResult(ans){
+  const ok=M.map((q,k)=>ans[k]===q.correct),count=f=>{const a=M.map((q,k)=>k).filter(k=>f(M[k]));return[a.filter(k=>ok[k]).length,a.length]};
+  const l=count(q=>q.say),r=count(q=>!q.say),pct=(l[0]/l[1]+r[0]/r[1])/2*100;
+  const band=pct<35?'300 分以下':pct<50?'300–450':pct<65?'450–600':pct<78?'600–730':pct<90?'730–850':'850 以上';
+  const res={date:new Date().toLocaleDateString('zh-TW'),l:l.join('/'),r:r.join('/'),band};
+  S.mocks=[...(S.mocks||[]),res];
+  M.forEach((q,k)=>{if(!ok[k]&&!q.say&&!q.passage)S.wrong['m:'+k]=0});save();
+  const parts=[...new Set(M.map(q=>q.part))].map(p=>{const c=count(q=>q.part===p);return el('div',{textContent:`${p}：${c[0]} / ${c[1]}`})});
+  view.replaceChildren(el('div',{className:'card'},el('h2',{textContent:`估計程度：${band}`}),...parts,
+    el('p',{className:'mut',textContent:'這是依答對率做的粗略估計，不是官方換算。題數比正式考試（200 題、約 2 小時）少很多，聽力也只考應答題，實際分數可能差 100 分以上。'})),
+    ...M.map((q,k)=>el('div',{className:'card'},el('div',{className:'mut',textContent:`${ok[k]?'✓ 答對':'✗ 答錯'}　第 ${k+1} 題　${q.part}`}),
+      ...(q.passage?[el('details',{},el('summary',{textContent:'看文章'}),el('p',{className:'pass',textContent:q.passage}))]:[]),
+      el('p',{textContent:q.say||q.q}),el('div',{textContent:`你的答案：${ans[k]??'未作答'}`}),el('div',{textContent:`正確答案：${q.correct}`}),el('div',{className:'mut',textContent:q.why}))));
+  scrollTo(0,0);
+}
 const TIPS=[
 ['先看空格前後，再看選項','四個選項是同一字根（success / succeed / successful）就是詞性題，通常不用讀完整句。'],
 ['詞性位置','冠詞或所有格後接名詞；名詞前接形容詞；修飾動詞、形容詞用副詞。'],
@@ -112,8 +163,8 @@ const TIPS=[
 ['備考順序（300–400 到 650）','先穩住基礎文法和高頻單字，再練 Part 2、5，接著 Part 3、4、7。聽力占一半分數，建議每天聽一點英文。']];
 function tips(){view.replaceChildren(...TIPS.map(([h,p])=>el('div',{className:'card'},el('h2',{textContent:h}),el('div',{textContent:p}))))}
 
-Promise.all(['questions.json','words.json'].map(f=>fetch(f).then(r=>{if(!r.ok)throw 0;return r.json()})))
- .then(([q,w])=>{Q=q;W=w;go('grammar')}).catch(()=>view.textContent='題庫載入失敗，請重新整理頁面。');
+Promise.all(['questions.json','words.json','mock.json'].map(f=>fetch(f).then(r=>{if(!r.ok)throw 0;return r.json()})))
+ .then(([q,w,m])=>{Q=q;W=w;M=m;go('mock')}).catch(()=>view.textContent='題庫載入失敗，請重新整理頁面。');
 </script>
 </body>
 </html>

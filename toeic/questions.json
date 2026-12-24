@@ -418,5 +418,593 @@
   ],
   "why": "decide 後面接不定詞 to V。",
   "zh": "公司決定在台中開新分店。"
+ },
+ {
+  "id": "q031",
+  "cat": "詞性",
+  "level": 1,
+  "q": "The staff members are very ___.",
+  "correct": "helpful",
+  "wrong": [
+   "help",
+   "helpfully",
+   "helps"
+  ],
+  "why": "be very 後接形容詞。",
+  "zh": "員工們很樂於幫忙。"
+ },
+ {
+  "id": "q032",
+  "cat": "詞性",
+  "level": 1,
+  "q": "She speaks English ___.",
+  "correct": "fluently",
+  "wrong": [
+   "fluent",
+   "fluency",
+   "more fluent"
+  ],
+  "why": "修飾動詞用副詞。",
+  "zh": "她英文說得很流利。"
+ },
+ {
+  "id": "q033",
+  "cat": "詞性",
+  "level": 1,
+  "q": "The ___ of the store is very nice.",
+  "correct": "design",
+  "wrong": [
+   "designed",
+   "designs to",
+   "designing to"
+  ],
+  "why": "The 和 of 中間放名詞。",
+  "zh": "這家店的設計很棒。"
+ },
+ {
+  "id": "q034",
+  "cat": "詞性",
+  "level": 2,
+  "q": "The board will make a final ___ on Friday.",
+  "correct": "decision",
+  "wrong": [
+   "decide",
+   "decisive",
+   "decisively"
+  ],
+  "why": "make a decision（做決定）。",
+  "zh": "董事會週五做最後決定。"
+ },
+ {
+  "id": "q035",
+  "cat": "詞性",
+  "level": 2,
+  "q": "Our technicians are highly ___.",
+  "correct": "skilled",
+  "wrong": [
+   "skill",
+   "skillfully",
+   "skills"
+  ],
+  "why": "highly 修飾形容詞 skilled（熟練的）。",
+  "zh": "我們的技師技術純熟。"
+ },
+ {
+  "id": "q036",
+  "cat": "詞性",
+  "level": 2,
+  "q": "The report was ___ written.",
+  "correct": "clearly",
+  "wrong": [
+   "clear",
+   "clarity",
+   "clearness"
+  ],
+  "why": "副詞修飾過去分詞 written。",
+  "zh": "報告寫得很清楚。"
+ },
+ {
+  "id": "q037",
+  "cat": "詞性",
+  "level": 3,
+  "q": "Please keep all receipts for ___ purposes.",
+  "correct": "reimbursement",
+  "wrong": [
+   "reimburse",
+   "reimbursed",
+   "reimburses"
+  ],
+  "why": "reimbursement purposes（報帳用途），名詞當修飾語。",
+  "zh": "請保留收據以便報帳。"
+ },
+ {
+  "id": "q038",
+  "cat": "時態",
+  "level": 1,
+  "q": "We ___ lunch when the phone rang.",
+  "correct": "were having",
+  "wrong": [
+   "have",
+   "will have",
+   "are having"
+  ],
+  "why": "過去某時正在進行，用過去進行式。",
+  "zh": "電話響時我們正在吃午餐。"
+ },
+ {
+  "id": "q039",
+  "cat": "時態",
+  "level": 1,
+  "q": "The new shop ___ next month.",
+  "correct": "will open",
+  "wrong": [
+   "opened",
+   "has opened",
+   "was opening"
+  ],
+  "why": "next month 用未來式。",
+  "zh": "新店下個月開幕。"
+ },
+ {
+  "id": "q040",
+  "cat": "時態",
+  "level": 2,
+  "q": "I ___ the file yet.",
+  "correct": "have not received",
+  "wrong": [
+   "did not receiving",
+   "am not receive",
+   "not receive"
+  ],
+  "why": "yet 常和現在完成式否定句連用。",
+  "zh": "我還沒收到檔案。"
+ },
+ {
+  "id": "q041",
+  "cat": "時態",
+  "level": 2,
+  "q": "She ___ on the phone right now.",
+  "correct": "is talking",
+  "wrong": [
+   "talks",
+   "talked",
+   "has talk"
+  ],
+  "why": "right now 用現在進行式。",
+  "zh": "她現在正在講電話。"
+ },
+ {
+  "id": "q042",
+  "cat": "時態",
+  "level": 3,
+  "q": "By next June, Mr. Ho ___ here for ten years.",
+  "correct": "will have worked",
+  "wrong": [
+   "works",
+   "has worked",
+   "worked"
+  ],
+  "why": "By + 未來時間，用未來完成式。",
+  "zh": "到明年六月，何先生就在這裡工作滿十年了。"
+ },
+ {
+  "id": "q043",
+  "cat": "主詞動詞一致",
+  "level": 1,
+  "q": "Everyone in the office ___ a key.",
+  "correct": "has",
+  "wrong": [
+   "have",
+   "having",
+   "are having"
+  ],
+  "why": "everyone 是單數。",
+  "zh": "辦公室每個人都有鑰匙。"
+ },
+ {
+  "id": "q044",
+  "cat": "主詞動詞一致",
+  "level": 2,
+  "q": "Neither the manager nor the clerks ___ available.",
+  "correct": "are",
+  "wrong": [
+   "is",
+   "be",
+   "being"
+  ],
+  "why": "neither A nor B，動詞配合較近的 B。",
+  "zh": "經理和職員都沒空。"
+ },
+ {
+  "id": "q045",
+  "cat": "主詞動詞一致",
+  "level": 3,
+  "q": "The number of online orders ___ risen.",
+  "correct": "has",
+  "wrong": [
+   "have",
+   "are",
+   "were"
+  ],
+  "why": "the number of（數量）接單數。",
+  "zh": "網路訂單數量增加了。"
+ },
+ {
+  "id": "q046",
+  "cat": "介系詞",
+  "level": 1,
+  "q": "The store opens ___ 10 a.m.",
+  "correct": "at",
+  "wrong": [
+   "on",
+   "in",
+   "by to"
+  ],
+  "why": "時刻用 at。",
+  "zh": "商店早上十點開門。"
+ },
+ {
+  "id": "q047",
+  "cat": "介系詞",
+  "level": 1,
+  "q": "He was born ___ 1990.",
+  "correct": "in",
+  "wrong": [
+   "on",
+   "at",
+   "for"
+  ],
+  "why": "年份用 in。",
+  "zh": "他 1990 年出生。"
+ },
+ {
+  "id": "q048",
+  "cat": "介系詞",
+  "level": 2,
+  "q": "The bank is located ___ the post office and the library.",
+  "correct": "between",
+  "wrong": [
+   "among",
+   "during",
+   "through"
+  ],
+  "why": "between A and B。",
+  "zh": "銀行在郵局和圖書館之間。"
+ },
+ {
+  "id": "q049",
+  "cat": "介系詞",
+  "level": 2,
+  "q": "The sale will last ___ the end of May.",
+  "correct": "until",
+  "wrong": [
+   "by",
+   "at",
+   "on"
+  ],
+  "why": "last 表示持續，用 until。",
+  "zh": "特賣持續到五月底。"
+ },
+ {
+  "id": "q050",
+  "cat": "介系詞",
+  "level": 3,
+  "q": "___ to the survey, most customers are satisfied.",
+  "correct": "According",
+  "wrong": [
+   "Because",
+   "Depending",
+   "Regarding"
+  ],
+  "why": "according to（根據）。",
+  "zh": "根據調查，多數顧客滿意。"
+ },
+ {
+  "id": "q051",
+  "cat": "連接詞",
+  "level": 1,
+  "q": "I was tired, ___ I went to bed early.",
+  "correct": "so",
+  "wrong": [
+   "because",
+   "but",
+   "or"
+  ],
+  "why": "前因後果用 so。",
+  "zh": "我累了，所以早睡。"
+ },
+ {
+  "id": "q052",
+  "cat": "連接詞",
+  "level": 2,
+  "q": "Please call us ___ you have any questions.",
+  "correct": "if",
+  "wrong": [
+   "unless",
+   "during",
+   "despite"
+  ],
+  "why": "「如果有問題」用 if。",
+  "zh": "有任何問題請來電。"
+ },
+ {
+  "id": "q053",
+  "cat": "連接詞",
+  "level": 2,
+  "q": "The room is small ___ comfortable.",
+  "correct": "but",
+  "wrong": [
+   "so",
+   "because",
+   "nor"
+  ],
+  "why": "前後語意轉折。",
+  "zh": "房間小但舒適。"
+ },
+ {
+  "id": "q054",
+  "cat": "連接詞",
+  "level": 3,
+  "q": "___ you sign up today or tomorrow, the price is the same.",
+  "correct": "Whether",
+  "wrong": [
+   "Either",
+   "Neither",
+   "Unless"
+  ],
+  "why": "whether A or B（無論）。",
+  "zh": "今天或明天報名，價格都一樣。"
+ },
+ {
+  "id": "q055",
+  "cat": "代名詞",
+  "level": 1,
+  "q": "The manager gave ___ a new task.",
+  "correct": "us",
+  "wrong": [
+   "we",
+   "our",
+   "ours"
+  ],
+  "why": "動詞受詞用受格。",
+  "zh": "經理給我們新任務。"
+ },
+ {
+  "id": "q056",
+  "cat": "代名詞",
+  "level": 2,
+  "q": "This desk is mine, and that one is ___.",
+  "correct": "hers",
+  "wrong": [
+   "her",
+   "she",
+   "herself"
+  ],
+  "why": "所有代名詞 = her desk。",
+  "zh": "這張桌子是我的，那張是她的。"
+ },
+ {
+  "id": "q057",
+  "cat": "代名詞",
+  "level": 3,
+  "q": "___ who wish to attend should register online.",
+  "correct": "Those",
+  "wrong": [
+   "They",
+   "Them",
+   "That"
+  ],
+  "why": "Those who（凡是…的人）。",
+  "zh": "想參加者請上網報名。"
+ },
+ {
+  "id": "q058",
+  "cat": "關係代名詞",
+  "level": 2,
+  "q": "The laptop ___ I bought last week is very fast.",
+  "correct": "which",
+  "wrong": [
+   "who",
+   "whose",
+   "where"
+  ],
+  "why": "先行詞是物。",
+  "zh": "我上週買的筆電很快。"
+ },
+ {
+  "id": "q059",
+  "cat": "關係代名詞",
+  "level": 3,
+  "q": "This is the office ___ I first worked.",
+  "correct": "where",
+  "wrong": [
+   "which",
+   "what",
+   "whose"
+  ],
+  "why": "先行詞是地點，子句結構完整，用 where。",
+  "zh": "這是我第一次工作的辦公室。"
+ },
+ {
+  "id": "q060",
+  "cat": "被動語態",
+  "level": 2,
+  "q": "The parking lot ___ every night.",
+  "correct": "is cleaned",
+  "wrong": [
+   "cleans",
+   "is cleaning",
+   "clean"
+  ],
+  "why": "停車場是被打掃。",
+  "zh": "停車場每晚打掃。"
+ },
+ {
+  "id": "q061",
+  "cat": "被動語態",
+  "level": 2,
+  "q": "The package ___ yesterday.",
+  "correct": "was delivered",
+  "wrong": [
+   "delivered",
+   "was delivering",
+   "has deliver"
+  ],
+  "why": "包裹被送達，yesterday 用過去被動。",
+  "zh": "包裹昨天送到了。"
+ },
+ {
+  "id": "q062",
+  "cat": "被動語態",
+  "level": 3,
+  "q": "The proposal is currently being ___.",
+  "correct": "reviewed",
+  "wrong": [
+   "review",
+   "reviewing",
+   "reviews"
+  ],
+  "why": "進行式被動：is being + p.p.。",
+  "zh": "提案正在審核中。"
+ },
+ {
+  "id": "q063",
+  "cat": "動名詞與不定詞",
+  "level": 1,
+  "q": "I would like ___ a table for two.",
+  "correct": "to reserve",
+  "wrong": [
+   "reserving",
+   "reserve",
+   "reserved"
+  ],
+  "why": "would like to V。",
+  "zh": "我想訂兩人桌。"
+ },
+ {
+  "id": "q064",
+  "cat": "動名詞與不定詞",
+  "level": 2,
+  "q": "Would you mind ___ the window?",
+  "correct": "closing",
+  "wrong": [
+   "to close",
+   "close",
+   "closed"
+  ],
+  "why": "mind 後接 V-ing。",
+  "zh": "可以請你關窗嗎？"
+ },
+ {
+  "id": "q065",
+  "cat": "動名詞與不定詞",
+  "level": 2,
+  "q": "She suggested ___ the meeting.",
+  "correct": "postponing",
+  "wrong": [
+   "to postpone",
+   "postpone",
+   "postponed"
+  ],
+  "why": "suggest 後接 V-ing。",
+  "zh": "她建議把會議延期。"
+ },
+ {
+  "id": "q066",
+  "cat": "比較級",
+  "level": 1,
+  "q": "This model is ___ than that one.",
+  "correct": "cheaper",
+  "wrong": [
+   "cheap",
+   "cheapest",
+   "the cheap"
+  ],
+  "why": "than 用比較級。",
+  "zh": "這個型號比那個便宜。"
+ },
+ {
+  "id": "q067",
+  "cat": "比較級",
+  "level": 2,
+  "q": "Ms. Kim is the ___ experienced member of the team.",
+  "correct": "most",
+  "wrong": [
+   "more",
+   "much",
+   "very"
+  ],
+  "why": "the + most 最高級。",
+  "zh": "金小姐是團隊中最資深的。"
+ },
+ {
+  "id": "q068",
+  "cat": "比較級",
+  "level": 3,
+  "q": "The sooner we start, ___ we will finish.",
+  "correct": "the earlier",
+  "wrong": [
+   "earlier",
+   "the early",
+   "earliest"
+  ],
+  "why": "the 比較級, the 比較級。",
+  "zh": "越早開始就越早完成。"
+ },
+ {
+  "id": "q069",
+  "cat": "常考搭配",
+  "level": 2,
+  "q": "Please ___ attention to the safety rules.",
+  "correct": "pay",
+  "wrong": [
+   "take",
+   "give up",
+   "make"
+  ],
+  "why": "pay attention to（注意）。",
+  "zh": "請注意安全規定。"
+ },
+ {
+  "id": "q070",
+  "cat": "常考搭配",
+  "level": 2,
+  "q": "The company will ___ a survey next month.",
+  "correct": "conduct",
+  "wrong": [
+   "cause",
+   "perform on",
+   "commit"
+  ],
+  "why": "conduct a survey（做調查）。",
+  "zh": "公司下個月做調查。"
+ },
+ {
+  "id": "q071",
+  "cat": "常考搭配",
+  "level": 2,
+  "q": "All employees must ___ with the dress code.",
+  "correct": "comply",
+  "wrong": [
+   "obey",
+   "follow",
+   "observe"
+  ],
+  "why": "comply with；其他三個不接 with。",
+  "zh": "所有員工必須遵守服裝規定。"
+ },
+ {
+  "id": "q072",
+  "cat": "常考搭配",
+  "level": 3,
+  "q": "Tickets are available on a first-come, first-___ basis.",
+  "correct": "served",
+  "wrong": [
+   "serve",
+   "serving",
+   "service"
+  ],
+  "why": "first-come, first-served（先到先得）。",
+  "zh": "門票先到先得。"
  }
 ]
