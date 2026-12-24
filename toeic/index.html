@@ -50,13 +50,13 @@ function go(t){clearInterval(timer);tab=t;$('#nav').replaceChildren(...Object.en
 
 function select(opts){return el('select',{},...opts.map(([v,t])=>el('option',{value:v,textContent:t})))}
 function setup(){
-  const cat=select([['','全部考點'],...[...new Set(Q.map(q=>q.cat))].map(c=>[c,c])]);
+  const cat=select([['','Part 5 全部考點'],...[...new Set(Q.map(q=>q.cat))].map(c=>[c,c])]);
   const lv=select([['','全部難度'],[1,'基礎'],[2,'中級'],[3,'進階'],[4,'實戰']]);
   const n=select([[10,'10 題'],[20,'20 題'],[999,'全部']]);
   view.replaceChildren(el('div',{className:'card'},el('h2',{textContent:'Part 5 填空／Part 7 閱讀'}),
     el('p',{className:'mut',textContent:`題庫 ${Q.length} 題。「實戰」最接近考試難度；閱讀題請在考點選 Part 7。累計作答 ${S.done} 題，答對率 ${S.done?Math.round(S.right/S.done*100):0}%。`}),
     el('div',{className:'row'},cat,lv,n,el('button',{className:'pri',textContent:'開始練習',onclick:()=>{
-      const list=(cat.value==='Part 7 閱讀'?a=>a:shuffle)(Q.filter(q=>(!cat.value||q.cat===cat.value)&&(!lv.value||q.level==lv.value))).slice(0,cat.value==='Part 7 閱讀'?999:+n.value);
+      const list=(cat.value==='Part 7 閱讀'?a=>a:shuffle)(Q.filter(q=>(cat.value?q.cat===cat.value:!q.passage)&&(!lv.value||q.level==lv.value))).slice(0,cat.value==='Part 7 閱讀'?999:+n.value);
       if(!list.length){alertBox.textContent='這個組合目前沒有題目，請換一個考點或難度。';return}
       if(cat.value==='Part 7 閱讀')list.sort((a,b)=>a.id.localeCompare(b.id,'en',{numeric:true}));run(list.map(grammarItem),setup)}}))),alertBox);
   alertBox.textContent='';
@@ -163,7 +163,7 @@ const TIPS=[
 ['備考順序（300–400 到 650）','先穩住基礎文法和高頻單字，再練 Part 2、5，接著 Part 3、4、7。聽力占一半分數，建議每天聽一點英文。']];
 function tips(){view.replaceChildren(...TIPS.map(([h,p])=>el('div',{className:'card'},el('h2',{textContent:h}),el('div',{textContent:p}))))}
 
-Promise.all(['questions.json','words.json','mock.json'].map(f=>fetch(f).then(r=>{if(!r.ok)throw 0;return r.json()})))
+Promise.all(['questions.json','words.json','mock.json'].map(f=>fetch(f,{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()})))
  .then(([q,w,m])=>{Q=q;W=w;M=m;go('mock')}).catch(()=>view.textContent='題庫載入失敗，請重新整理頁面。');
 </script>
 </body>
