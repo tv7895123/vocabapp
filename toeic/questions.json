@@ -2702,5 +2702,1435 @@
   "why": "check the attached proof and approve it。",
   "zh": "",
   "passage": "[E-mail 1]\nFrom: Leo Grant\nTo: Bright Print Shop\nSubject: Order 4417\n\nHello, I ordered 500 brochures to be delivered on Wednesday, May 6, for our trade show on May 8. I have just noticed that the booth number on page 2 is wrong. It should be 36, not 63. Is it still possible to make the change?\n\n[E-mail 2]\nFrom: Bright Print Shop\nTo: Leo Grant\nSubject: Re: Order 4417\n\nDear Mr. Grant, you contacted us just in time, as printing was scheduled to begin this afternoon. We have corrected the booth number. Because the file had to be prepared again, delivery will be one day later than planned. There is no extra charge for this change. Please check the attached proof and approve it by 3 p.m. today."
+ },
+ {
+  "id": "q193",
+  "cat": "詞性",
+  "level": 4,
+  "q": "The clinic has earned an excellent ___ for patient care.",
+  "correct": "reputation",
+  "wrong": [
+   "reputable",
+   "reputably",
+   "reputed"
+  ],
+  "why": "an excellent 後接名詞。",
+  "zh": ""
+ },
+ {
+  "id": "q194",
+  "cat": "詞性",
+  "level": 4,
+  "q": "Our new filing system allows staff to retrieve documents more ___.",
+  "correct": "easily",
+  "wrong": [
+   "easy",
+   "ease",
+   "easiness"
+  ],
+  "why": "副詞修飾 retrieve。",
+  "zh": ""
+ },
+ {
+  "id": "q195",
+  "cat": "詞性",
+  "level": 4,
+  "q": "The keynote address was both informative and ___.",
+  "correct": "inspiring",
+  "wrong": [
+   "inspire",
+   "inspiration",
+   "inspiringly"
+  ],
+  "why": "both A and B 對稱，需形容詞。",
+  "zh": ""
+ },
+ {
+  "id": "q196",
+  "cat": "詞性",
+  "level": 4,
+  "q": "The store's ___ of winter clothing begins next week.",
+  "correct": "clearance",
+  "wrong": [
+   "clear",
+   "clearly",
+   "cleared"
+  ],
+  "why": "所有格後接名詞；clearance 出清。",
+  "zh": ""
+ },
+ {
+  "id": "q197",
+  "cat": "詞性",
+  "level": 4,
+  "q": "Mr. Sandoval is ___ qualified to lead the engineering team.",
+  "correct": "highly",
+  "wrong": [
+   "high",
+   "height",
+   "higher"
+  ],
+  "why": "highly qualified（非常勝任）。",
+  "zh": ""
+ },
+ {
+  "id": "q198",
+  "cat": "詞性",
+  "level": 4,
+  "q": "The merger will ___ the company to enter new markets.",
+  "correct": "enable",
+  "wrong": [
+   "ability",
+   "able",
+   "ably"
+  ],
+  "why": "will 後接原形動詞。",
+  "zh": ""
+ },
+ {
+  "id": "q199",
+  "cat": "詞性",
+  "level": 4,
+  "q": "Participation in the health screening is entirely ___.",
+  "correct": "voluntary",
+  "wrong": [
+   "volunteer",
+   "voluntarily",
+   "volunteering"
+  ],
+  "why": "be 動詞後接形容詞：自願的。",
+  "zh": ""
+ },
+ {
+  "id": "q200",
+  "cat": "詞性",
+  "level": 4,
+  "q": "The architect's drawings show the proposed ___ to the lobby.",
+  "correct": "modifications",
+  "wrong": [
+   "modify",
+   "modified",
+   "modifiable"
+  ],
+  "why": "the proposed 後接名詞。",
+  "zh": ""
+ },
+ {
+  "id": "q201",
+  "cat": "詞性",
+  "level": 4,
+  "q": "Demand for the product has remained ___ throughout the year.",
+  "correct": "steady",
+  "wrong": [
+   "steadily",
+   "steadiness",
+   "steadies"
+  ],
+  "why": "remain + 形容詞。",
+  "zh": ""
+ },
+ {
+  "id": "q202",
+  "cat": "詞性",
+  "level": 4,
+  "q": "The accounting software calculates payroll taxes ___.",
+  "correct": "automatically",
+  "wrong": [
+   "automatic",
+   "automate",
+   "automation"
+  ],
+  "why": "副詞修飾 calculates。",
+  "zh": ""
+ },
+ {
+  "id": "q203",
+  "cat": "詞性",
+  "level": 4,
+  "q": "Ms. Ibarra received an award in ___ of her years of service.",
+  "correct": "recognition",
+  "wrong": [
+   "recognize",
+   "recognizable",
+   "recognizing"
+  ],
+  "why": "in recognition of（表彰）。",
+  "zh": ""
+ },
+ {
+  "id": "q204",
+  "cat": "詞性",
+  "level": 4,
+  "q": "The company is committed to providing ___ customer service.",
+  "correct": "reliable",
+  "wrong": [
+   "reliably",
+   "rely",
+   "reliance"
+  ],
+  "why": "名詞 service 前用形容詞。",
+  "zh": ""
+ },
+ {
+  "id": "q205",
+  "cat": "詞彙辨義",
+  "level": 4,
+  "q": "The finance team will ___ the budget before it is sent to the board.",
+  "correct": "examine",
+  "wrong": [
+   "participate",
+   "arrive",
+   "respond"
+  ],
+  "why": "examine 審查；其他需介系詞或不能接此受詞。",
+  "zh": ""
+ },
+ {
+  "id": "q206",
+  "cat": "詞彙辨義",
+  "level": 4,
+  "q": "Construction of the new warehouse is ___ to begin in April.",
+  "correct": "scheduled",
+  "wrong": [
+   "occurred",
+   "happened",
+   "held"
+  ],
+  "why": "be scheduled to V（預定）。",
+  "zh": ""
+ },
+ {
+  "id": "q207",
+  "cat": "詞彙辨義",
+  "level": 4,
+  "q": "Due to limited ___, early registration is strongly recommended.",
+  "correct": "seating",
+  "wrong": [
+   "seat up",
+   "chairing",
+   "sitting down"
+  ],
+  "why": "limited seating（座位有限）。",
+  "zh": ""
+ },
+ {
+  "id": "q208",
+  "cat": "詞彙辨義",
+  "level": 4,
+  "q": "The manager praised the team for meeting the deadline ___ several setbacks.",
+  "correct": "despite",
+  "wrong": [
+   "although",
+   "even",
+   "whereas"
+  ],
+  "why": "後接名詞片語用 despite。",
+  "zh": ""
+ },
+ {
+  "id": "q209",
+  "cat": "詞彙辨義",
+  "level": 4,
+  "q": "All equipment must be returned in good ___.",
+  "correct": "condition",
+  "wrong": [
+   "situation",
+   "circumstance",
+   "position"
+  ],
+  "why": "in good condition（狀況良好）。",
+  "zh": ""
+ },
+ {
+  "id": "q210",
+  "cat": "詞彙辨義",
+  "level": 4,
+  "q": "The restaurant will ___ its hours during the holiday season.",
+  "correct": "extend",
+  "wrong": [
+   "grow up",
+   "spread out",
+   "raise"
+  ],
+  "why": "extend hours（延長營業時間）。",
+  "zh": ""
+ },
+ {
+  "id": "q211",
+  "cat": "詞彙辨義",
+  "level": 4,
+  "q": "Please ___ the enclosed envelope to return your signed contract.",
+  "correct": "use",
+  "wrong": [
+   "spend",
+   "wear",
+   "serve"
+  ],
+  "why": "use the envelope。",
+  "zh": ""
+ },
+ {
+  "id": "q212",
+  "cat": "詞彙辨義",
+  "level": 4,
+  "q": "Ms. Vance has been ___ to regional director.",
+  "correct": "promoted",
+  "wrong": [
+   "raised up",
+   "advanced up",
+   "lifted"
+  ],
+  "why": "be promoted to（晉升為）。",
+  "zh": ""
+ },
+ {
+  "id": "q213",
+  "cat": "詞彙辨義",
+  "level": 4,
+  "q": "The software update is available to current subscribers at no additional ___.",
+  "correct": "cost",
+  "wrong": [
+   "price of",
+   "value of",
+   "worth"
+  ],
+  "why": "at no additional cost（不另收費）。",
+  "zh": ""
+ },
+ {
+  "id": "q214",
+  "cat": "詞彙辨義",
+  "level": 4,
+  "q": "The museum's new exhibit has ___ thousands of visitors.",
+  "correct": "attracted",
+  "wrong": [
+   "appealed",
+   "interested in",
+   "arrived"
+  ],
+  "why": "attract 可直接接人；appeal 需接 to。",
+  "zh": ""
+ },
+ {
+  "id": "q215",
+  "cat": "詞彙辨義",
+  "level": 4,
+  "q": "Employees are ___ to attend the optional lunch seminar.",
+  "correct": "encouraged",
+  "wrong": [
+   "suggested",
+   "recommended of",
+   "hoped"
+  ],
+  "why": "be encouraged to V。",
+  "zh": ""
+ },
+ {
+  "id": "q216",
+  "cat": "詞彙辨義",
+  "level": 4,
+  "q": "The shipment was held at customs because some ___ was missing.",
+  "correct": "documentation",
+  "wrong": [
+   "documented",
+   "documentary film",
+   "documents"
+  ],
+  "why": "some ... was，需不可數名詞 documentation。",
+  "zh": ""
+ },
+ {
+  "id": "q217",
+  "cat": "詞彙辨義",
+  "level": 4,
+  "q": "Our technicians can usually ___ the problem over the phone.",
+  "correct": "resolve",
+  "wrong": [
+   "react",
+   "reply",
+   "recover from"
+  ],
+  "why": "resolve a problem（解決）。",
+  "zh": ""
+ },
+ {
+  "id": "q218",
+  "cat": "詞彙辨義",
+  "level": 4,
+  "q": "The two companies have a ___ beneficial relationship.",
+  "correct": "mutually",
+  "wrong": [
+   "commonly",
+   "jointly owned",
+   "equally of"
+  ],
+  "why": "mutually beneficial（互利的）。",
+  "zh": ""
+ },
+ {
+  "id": "q219",
+  "cat": "詞彙辨義",
+  "level": 4,
+  "q": "Visitors must be ___ by an employee while inside the plant.",
+  "correct": "accompanied",
+  "wrong": [
+   "followed up",
+   "joined to",
+   "attended in"
+  ],
+  "why": "be accompanied by（由…陪同）。",
+  "zh": ""
+ },
+ {
+  "id": "q220",
+  "cat": "介系詞",
+  "level": 4,
+  "q": "The proposal is currently ___ review by the legal department.",
+  "correct": "under",
+  "wrong": [
+   "below",
+   "beneath",
+   "down"
+  ],
+  "why": "under review（審查中）。",
+  "zh": ""
+ },
+ {
+  "id": "q221",
+  "cat": "介系詞",
+  "level": 4,
+  "q": "The seminar will take place ___ 1 p.m. and 3 p.m.",
+  "correct": "between",
+  "wrong": [
+   "from",
+   "during",
+   "among"
+  ],
+  "why": "between A and B。",
+  "zh": ""
+ },
+ {
+  "id": "q222",
+  "cat": "介系詞",
+  "level": 4,
+  "q": "___ addition to her regular duties, Ms. Ong trains new cashiers.",
+  "correct": "In",
+  "wrong": [
+   "On",
+   "At",
+   "With"
+  ],
+  "why": "in addition to。",
+  "zh": ""
+ },
+ {
+  "id": "q223",
+  "cat": "介系詞",
+  "level": 4,
+  "q": "The refund will be credited ___ your account within five days.",
+  "correct": "to",
+  "wrong": [
+   "at",
+   "of",
+   "by"
+  ],
+  "why": "credit to an account。",
+  "zh": ""
+ },
+ {
+  "id": "q224",
+  "cat": "介系詞",
+  "level": 4,
+  "q": "Mr. Weiss will be out of the office ___ Thursday.",
+  "correct": "until",
+  "wrong": [
+   "by the time",
+   "within",
+   "during of"
+  ],
+  "why": "until 表持續到。",
+  "zh": ""
+ },
+ {
+  "id": "q225",
+  "cat": "介系詞",
+  "level": 4,
+  "q": "The new policy applies ___ all full-time staff.",
+  "correct": "to",
+  "wrong": [
+   "for of",
+   "at",
+   "with"
+  ],
+  "why": "apply to（適用於）。",
+  "zh": ""
+ },
+ {
+  "id": "q226",
+  "cat": "介系詞",
+  "level": 4,
+  "q": "Sales figures are compared ___ those of the previous year.",
+  "correct": "with",
+  "wrong": [
+   "than",
+   "from",
+   "of"
+  ],
+  "why": "compare with。",
+  "zh": ""
+ },
+ {
+  "id": "q227",
+  "cat": "連接詞",
+  "level": 4,
+  "q": "The outdoor concert will proceed ___ it rains heavily.",
+  "correct": "unless",
+  "wrong": [
+   "except for",
+   "without",
+   "otherwise"
+  ],
+  "why": "unless + 子句（除非）。",
+  "zh": ""
+ },
+ {
+  "id": "q228",
+  "cat": "連接詞",
+  "level": 4,
+  "q": "___ the lease expires, we will decide whether to relocate.",
+  "correct": "Before",
+  "wrong": [
+   "Ahead of",
+   "Prior",
+   "Earlier than"
+  ],
+  "why": "後接子句用 Before。",
+  "zh": ""
+ },
+ {
+  "id": "q229",
+  "cat": "連接詞",
+  "level": 4,
+  "q": "The phone is popular ___ its battery lasts for two days.",
+  "correct": "because",
+  "wrong": [
+   "because of",
+   "due to",
+   "owing to"
+  ],
+  "why": "後接子句用 because。",
+  "zh": ""
+ },
+ {
+  "id": "q230",
+  "cat": "連接詞",
+  "level": 4,
+  "q": "Sales rose in Europe, ___ they declined slightly in Asia.",
+  "correct": "whereas",
+  "wrong": [
+   "despite",
+   "however",
+   "unlike"
+  ],
+  "why": "連接兩子句表對比。",
+  "zh": ""
+ },
+ {
+  "id": "q231",
+  "cat": "連接詞",
+  "level": 4,
+  "q": "___ you prefer email or telephone, our staff will be glad to help.",
+  "correct": "Whether",
+  "wrong": [
+   "Either",
+   "If only",
+   "Both"
+  ],
+  "why": "whether A or B。",
+  "zh": ""
+ },
+ {
+  "id": "q232",
+  "cat": "連接詞",
+  "level": 4,
+  "q": "The elevator was out of order; ___, the meeting was moved to the first floor.",
+  "correct": "therefore",
+  "wrong": [
+   "because",
+   "so that",
+   "although"
+  ],
+  "why": "分號後用轉折副詞。",
+  "zh": ""
+ },
+ {
+  "id": "q233",
+  "cat": "時態",
+  "level": 4,
+  "q": "Ms. Kato ___ as branch manager since 2022.",
+  "correct": "has served",
+  "wrong": [
+   "serves",
+   "is serving",
+   "served"
+  ],
+  "why": "since 用現在完成式。",
+  "zh": ""
+ },
+ {
+  "id": "q234",
+  "cat": "時態",
+  "level": 4,
+  "q": "When the inspector arrived, the workers ___ the machines.",
+  "correct": "were cleaning",
+  "wrong": [
+   "are cleaning",
+   "clean",
+   "will clean"
+  ],
+  "why": "過去進行中的動作。",
+  "zh": ""
+ },
+ {
+  "id": "q235",
+  "cat": "時態",
+  "level": 4,
+  "q": "The revised schedule ___ to all employees tomorrow morning.",
+  "correct": "will be sent",
+  "wrong": [
+   "was sent",
+   "has sent",
+   "sends"
+  ],
+  "why": "tomorrow 且被寄出。",
+  "zh": ""
+ },
+ {
+  "id": "q236",
+  "cat": "時態",
+  "level": 4,
+  "q": "If the supplier had shipped on time, we ___ the order.",
+  "correct": "would not have lost",
+  "wrong": [
+   "will not lose",
+   "do not lose",
+   "had not lost"
+  ],
+  "why": "第三類條件句。",
+  "zh": ""
+ },
+ {
+  "id": "q237",
+  "cat": "時態",
+  "level": 4,
+  "q": "The airline requires that every passenger ___ a photo ID.",
+  "correct": "present",
+  "wrong": [
+   "presents",
+   "presented",
+   "will present"
+  ],
+  "why": "require that + 原形。",
+  "zh": ""
+ },
+ {
+  "id": "q238",
+  "cat": "代名詞",
+  "level": 4,
+  "q": "Mr. Lund asked that the files be sent directly to ___.",
+  "correct": "him",
+  "wrong": [
+   "he",
+   "his",
+   "himself"
+  ],
+  "why": "介系詞後受格。",
+  "zh": ""
+ },
+ {
+  "id": "q239",
+  "cat": "代名詞",
+  "level": 4,
+  "q": "Our prices are lower than ___ of our competitors.",
+  "correct": "those",
+  "wrong": [
+   "that",
+   "them",
+   "these ones"
+  ],
+  "why": "those 代替 prices。",
+  "zh": ""
+ },
+ {
+  "id": "q240",
+  "cat": "代名詞",
+  "level": 4,
+  "q": "The interns organized the event by ___.",
+  "correct": "themselves",
+  "wrong": [
+   "their",
+   "them",
+   "theirs"
+  ],
+  "why": "by oneself（獨力）。",
+  "zh": ""
+ },
+ {
+  "id": "q241",
+  "cat": "代名詞",
+  "level": 4,
+  "q": "___ of the two conference rooms is available this afternoon.",
+  "correct": "Neither",
+  "wrong": [
+   "None",
+   "Both",
+   "All"
+  ],
+  "why": "動詞 is 且限兩者。",
+  "zh": ""
+ },
+ {
+  "id": "q242",
+  "cat": "關係代名詞",
+  "level": 4,
+  "q": "The report, ___ was published Monday, predicts slower growth.",
+  "correct": "which",
+  "wrong": [
+   "that",
+   "what",
+   "who"
+  ],
+  "why": "非限定用法不能用 that。",
+  "zh": ""
+ },
+ {
+  "id": "q243",
+  "cat": "關係代名詞",
+  "level": 4,
+  "q": "Customers ___ purchases exceed $100 receive free delivery.",
+  "correct": "whose",
+  "wrong": [
+   "who",
+   "whom",
+   "which"
+  ],
+  "why": "所有格。",
+  "zh": ""
+ },
+ {
+  "id": "q244",
+  "cat": "關係代名詞",
+  "level": 4,
+  "q": "___ impressed the judges most was the design's simplicity.",
+  "correct": "What",
+  "wrong": [
+   "That",
+   "Which",
+   "Who"
+  ],
+  "why": "what = the thing that。",
+  "zh": ""
+ },
+ {
+  "id": "q245",
+  "cat": "被動語態",
+  "level": 4,
+  "q": "The annual banquet ___ at the Orchid Hotel every December.",
+  "correct": "is held",
+  "wrong": [
+   "holds",
+   "is holding",
+   "held"
+  ],
+  "why": "活動被舉辦。",
+  "zh": ""
+ },
+ {
+  "id": "q246",
+  "cat": "被動語態",
+  "level": 4,
+  "q": "Applications ___ after the deadline will not be considered.",
+  "correct": "received",
+  "wrong": [
+   "receiving",
+   "receive",
+   "are received"
+  ],
+  "why": "過去分詞修飾 Applications。",
+  "zh": ""
+ },
+ {
+  "id": "q247",
+  "cat": "被動語態",
+  "level": 4,
+  "q": "Visitors are not ___ to take photographs inside the laboratory.",
+  "correct": "permitted",
+  "wrong": [
+   "permit",
+   "permitting",
+   "permission"
+  ],
+  "why": "be permitted to V。",
+  "zh": ""
+ },
+ {
+  "id": "q248",
+  "cat": "動名詞與不定詞",
+  "level": 4,
+  "q": "The firm is considering ___ its operations to Vietnam.",
+  "correct": "expanding",
+  "wrong": [
+   "to expand",
+   "expand",
+   "expansion of to"
+  ],
+  "why": "consider + V-ing。",
+  "zh": ""
+ },
+ {
+  "id": "q249",
+  "cat": "動名詞與不定詞",
+  "level": 4,
+  "q": "We cannot afford ___ this opportunity.",
+  "correct": "to miss",
+  "wrong": [
+   "missing",
+   "miss",
+   "missed"
+  ],
+  "why": "afford to V。",
+  "zh": ""
+ },
+ {
+  "id": "q250",
+  "cat": "動名詞與不定詞",
+  "level": 4,
+  "q": "Ms. Roy is in charge of ___ the company newsletter.",
+  "correct": "editing",
+  "wrong": [
+   "edit",
+   "edited",
+   "to edit"
+  ],
+  "why": "介系詞後 V-ing。",
+  "zh": ""
+ },
+ {
+  "id": "q251",
+  "cat": "動名詞與不定詞",
+  "level": 4,
+  "q": "The new scanner is easy ___.",
+  "correct": "to operate",
+  "wrong": [
+   "operating",
+   "operate",
+   "operated"
+  ],
+  "why": "easy to V。",
+  "zh": ""
+ },
+ {
+  "id": "q252",
+  "cat": "主詞動詞一致",
+  "level": 4,
+  "q": "The price of raw materials ___ sharply this year.",
+  "correct": "has risen",
+  "wrong": [
+   "have risen",
+   "are rising",
+   "rise"
+  ],
+  "why": "主詞 price 單數。",
+  "zh": ""
+ },
+ {
+  "id": "q253",
+  "cat": "主詞動詞一致",
+  "level": 4,
+  "q": "Several members of the committee ___ concerns about the plan.",
+  "correct": "have raised",
+  "wrong": [
+   "has raised",
+   "raises",
+   "is raising"
+  ],
+  "why": "主詞 members 複數。",
+  "zh": ""
+ },
+ {
+  "id": "q254",
+  "cat": "主詞動詞一致",
+  "level": 4,
+  "q": "Either the supervisors or the director ___ to sign the form.",
+  "correct": "needs",
+  "wrong": [
+   "need",
+   "are needing",
+   "have need"
+  ],
+  "why": "動詞配合較近的 director。",
+  "zh": ""
+ },
+ {
+  "id": "q255",
+  "cat": "比較級",
+  "level": 4,
+  "q": "The second draft is far ___ than the first.",
+  "correct": "clearer",
+  "wrong": [
+   "clear",
+   "clearest",
+   "most clear"
+  ],
+  "why": "far + 比較級 + than。",
+  "zh": ""
+ },
+ {
+  "id": "q256",
+  "cat": "比較級",
+  "level": 4,
+  "q": "We will reply as ___ as possible.",
+  "correct": "promptly",
+  "wrong": [
+   "prompt",
+   "more promptly",
+   "promptness"
+  ],
+  "why": "as + 副詞原級 + as。",
+  "zh": ""
+ },
+ {
+  "id": "q257",
+  "cat": "常考搭配",
+  "level": 4,
+  "q": "The success of the project depends ___ securing enough funding.",
+  "correct": "on",
+  "wrong": [
+   "of",
+   "at",
+   "to"
+  ],
+  "why": "depend on。",
+  "zh": ""
+ },
+ {
+  "id": "q258",
+  "cat": "常考搭配",
+  "level": 4,
+  "q": "The company takes great pride ___ its safety record.",
+  "correct": "in",
+  "wrong": [
+   "on",
+   "at",
+   "for"
+  ],
+  "why": "take pride in。",
+  "zh": ""
+ },
+ {
+  "id": "q259",
+  "cat": "常考搭配",
+  "level": 4,
+  "q": "New employees will ___ a two-week training program.",
+  "correct": "undergo",
+  "wrong": [
+   "undertake to",
+   "go on",
+   "participate"
+  ],
+  "why": "undergo training（接受訓練）。",
+  "zh": ""
+ },
+ {
+  "id": "q260",
+  "cat": "常考搭配",
+  "level": 4,
+  "q": "Please ___ in mind that the office closes early on Friday.",
+  "correct": "keep",
+  "wrong": [
+   "take",
+   "have it",
+   "put"
+  ],
+  "why": "keep in mind（記住）。",
+  "zh": ""
+ },
+ {
+  "id": "q261",
+  "cat": "常考搭配",
+  "level": 4,
+  "q": "The product meets all ___ safety standards.",
+  "correct": "applicable",
+  "wrong": [
+   "applying",
+   "application",
+   "applicant"
+  ],
+  "why": "applicable standards（適用標準）。",
+  "zh": ""
+ },
+ {
+  "id": "q262",
+  "cat": "常考搭配",
+  "level": 4,
+  "q": "Customers who are not satisfied are ___ to a full refund.",
+  "correct": "entitled",
+  "wrong": [
+   "deserved",
+   "qualified of",
+   "worthy"
+  ],
+  "why": "be entitled to。",
+  "zh": ""
+ },
+ {
+  "id": "q263",
+  "cat": "Part 7 閱讀",
+  "level": 4,
+  "q": "Why will the system be unavailable?",
+  "correct": "An upgrade will be installed.",
+  "wrong": [
+   "The office will move.",
+   "A server was stolen.",
+   "Staff will be trained."
+  ],
+  "why": "install a security upgrade。",
+  "zh": "",
+  "passage": "MEMO\nTo: All staff\nFrom: IT Department\n\nOn Friday, July 10, the e-mail system will be unavailable from 7 p.m. to 11 p.m. while we install a security upgrade. Please save any drafts before leaving for the day. When you sign in on Monday, you will be asked to create a new password."
+ },
+ {
+  "id": "q264",
+  "cat": "Part 7 閱讀",
+  "level": 4,
+  "q": "What should staff do before leaving on Friday?",
+  "correct": "Save their drafts",
+  "wrong": [
+   "Change their password",
+   "Shut down the server",
+   "Call the IT department"
+  ],
+  "why": "save any drafts。",
+  "zh": "",
+  "passage": "MEMO\nTo: All staff\nFrom: IT Department\n\nOn Friday, July 10, the e-mail system will be unavailable from 7 p.m. to 11 p.m. while we install a security upgrade. Please save any drafts before leaving for the day. When you sign in on Monday, you will be asked to create a new password."
+ },
+ {
+  "id": "q265",
+  "cat": "Part 7 閱讀",
+  "level": 4,
+  "q": "What will happen on Monday?",
+  "correct": "Users will set a new password.",
+  "wrong": [
+   "The office will be closed.",
+   "The upgrade will begin.",
+   "E-mail will stay offline."
+  ],
+  "why": "create a new password。",
+  "zh": "",
+  "passage": "MEMO\nTo: All staff\nFrom: IT Department\n\nOn Friday, July 10, the e-mail system will be unavailable from 7 p.m. to 11 p.m. while we install a security upgrade. Please save any drafts before leaving for the day. When you sign in on Monday, you will be asked to create a new password."
+ },
+ {
+  "id": "q266",
+  "cat": "Part 7 閱讀",
+  "level": 4,
+  "q": "How can a customer get free cookies?",
+  "correct": "By ordering by December 18",
+  "wrong": [
+   "By spending $80",
+   "By picking up in person",
+   "By ordering cookies first"
+  ],
+  "why": "Order by December 18。",
+  "zh": "",
+  "passage": "Sunrise Bakery — Now Taking Holiday Orders\n\nOrder your holiday cakes by December 18 and receive a free box of cookies. Cakes can be picked up at our Main Street shop or delivered within five kilometers for a $6 fee. Orders over $80 are delivered free."
+ },
+ {
+  "id": "q267",
+  "cat": "Part 7 閱讀",
+  "level": 4,
+  "q": "What is the delivery fee for a small nearby order?",
+  "correct": "$6",
+  "wrong": [
+   "$5",
+   "$18",
+   "$80"
+  ],
+  "why": "$6 fee。",
+  "zh": "",
+  "passage": "Sunrise Bakery — Now Taking Holiday Orders\n\nOrder your holiday cakes by December 18 and receive a free box of cookies. Cakes can be picked up at our Main Street shop or delivered within five kilometers for a $6 fee. Orders over $80 are delivered free."
+ },
+ {
+  "id": "q268",
+  "cat": "Part 7 閱讀",
+  "level": 4,
+  "q": "Who receives free delivery?",
+  "correct": "Customers spending more than $80",
+  "wrong": [
+   "All holiday customers",
+   "Customers on Main Street",
+   "Customers ordering early"
+  ],
+  "why": "Orders over $80。",
+  "zh": "",
+  "passage": "Sunrise Bakery — Now Taking Holiday Orders\n\nOrder your holiday cakes by December 18 and receive a free box of cookies. Cakes can be picked up at our Main Street shop or delivered within five kilometers for a $6 fee. Orders over $80 are delivered free."
+ },
+ {
+  "id": "q269",
+  "cat": "Part 7 閱讀",
+  "level": 4,
+  "q": "Why was the e-mail sent?",
+  "correct": "To invite an applicant to an interview",
+  "wrong": [
+   "To offer a job",
+   "To reject an application",
+   "To request a payment"
+  ],
+  "why": "invite you to an interview。",
+  "zh": "",
+  "passage": "From: Harriet Cole\nTo: Victor Nunez\nSubject: Your application\n\nDear Mr. Nunez, thank you for applying for the sales associate position. We would like to invite you to an interview on Tuesday, August 4, at 10 a.m. Please bring two references. If this time is not suitable, call my assistant, Mina, to arrange another."
+ },
+ {
+  "id": "q270",
+  "cat": "Part 7 閱讀",
+  "level": 4,
+  "q": "What should Mr. Nunez bring?",
+  "correct": "Two references",
+  "wrong": [
+   "A sales report",
+   "A photograph",
+   "A contract"
+  ],
+  "why": "bring two references。",
+  "zh": "",
+  "passage": "From: Harriet Cole\nTo: Victor Nunez\nSubject: Your application\n\nDear Mr. Nunez, thank you for applying for the sales associate position. We would like to invite you to an interview on Tuesday, August 4, at 10 a.m. Please bring two references. If this time is not suitable, call my assistant, Mina, to arrange another."
+ },
+ {
+  "id": "q271",
+  "cat": "Part 7 閱讀",
+  "level": 4,
+  "q": "What should he do if he cannot attend?",
+  "correct": "Call Mina",
+  "wrong": [
+   "E-mail Harriet's manager",
+   "Visit the store",
+   "Send a new application"
+  ],
+  "why": "call my assistant, Mina。",
+  "zh": "",
+  "passage": "From: Harriet Cole\nTo: Victor Nunez\nSubject: Your application\n\nDear Mr. Nunez, thank you for applying for the sales associate position. We would like to invite you to an interview on Tuesday, August 4, at 10 a.m. Please bring two references. If this time is not suitable, call my assistant, Mina, to arrange another."
+ },
+ {
+  "id": "q272",
+  "cat": "Part 7 閱讀",
+  "level": 4,
+  "q": "Which class meets on a weekend?",
+  "correct": "Yoga",
+  "wrong": [
+   "Photography",
+   "Cooking",
+   "None of them"
+  ],
+  "why": "Saturdays。",
+  "zh": "",
+  "passage": "Riverside Community Center — Autumn Classes\n\nPhotography: Mondays, 6-8 p.m., $90\nCooking: Wednesdays, 6-8 p.m., $120 (ingredients included)\nYoga: Saturdays, 9-10 a.m., $60\n\nResidents receive a 10 percent discount. Classes with fewer than eight participants will be canceled and fees returned."
+ },
+ {
+  "id": "q273",
+  "cat": "Part 7 閱讀",
+  "level": 4,
+  "q": "What is included in the cooking class fee?",
+  "correct": "Ingredients",
+  "wrong": [
+   "A camera",
+   "A yoga mat",
+   "A recipe book"
+  ],
+  "why": "ingredients included。",
+  "zh": "",
+  "passage": "Riverside Community Center — Autumn Classes\n\nPhotography: Mondays, 6-8 p.m., $90\nCooking: Wednesdays, 6-8 p.m., $120 (ingredients included)\nYoga: Saturdays, 9-10 a.m., $60\n\nResidents receive a 10 percent discount. Classes with fewer than eight participants will be canceled and fees returned."
+ },
+ {
+  "id": "q274",
+  "cat": "Part 7 閱讀",
+  "level": 4,
+  "q": "Why might a class be canceled?",
+  "correct": "Too few people sign up",
+  "wrong": [
+   "The teacher is away",
+   "The center is repaired",
+   "Fees are too high"
+  ],
+  "why": "fewer than eight participants。",
+  "zh": "",
+  "passage": "Riverside Community Center — Autumn Classes\n\nPhotography: Mondays, 6-8 p.m., $90\nCooking: Wednesdays, 6-8 p.m., $120 (ingredients included)\nYoga: Saturdays, 9-10 a.m., $60\n\nResidents receive a 10 percent discount. Classes with fewer than eight participants will be canceled and fees returned."
+ },
+ {
+  "id": "q275",
+  "cat": "Part 7 閱讀",
+  "level": 4,
+  "q": "What is Kim's problem?",
+  "correct": "Kim forgot some samples.",
+  "wrong": [
+   "Kim is lost.",
+   "The client canceled.",
+   "Kim missed a train."
+  ],
+  "why": "left the samples on my desk。",
+  "zh": "",
+  "passage": "Text message chain\nKim (2:05 p.m.): I'm at the client's office, but I left the product samples on my desk. Could someone bring them?\nRaj (2:07 p.m.): I'm heading that way for a 3:00 appointment. I can drop them off.\nKim (2:08 p.m.): Perfect. Our meeting doesn't start until 2:45.\nRaj (2:09 p.m.): Leaving now. I'll be there in twenty minutes."
+ },
+ {
+  "id": "q276",
+  "cat": "Part 7 閱讀",
+  "level": 4,
+  "q": "About what time will Raj arrive?",
+  "correct": "2:30",
+  "wrong": [
+   "2:09",
+   "3:00",
+   "3:20"
+  ],
+  "why": "2:09 加二十分鐘約 2:29。",
+  "zh": "",
+  "passage": "Text message chain\nKim (2:05 p.m.): I'm at the client's office, but I left the product samples on my desk. Could someone bring them?\nRaj (2:07 p.m.): I'm heading that way for a 3:00 appointment. I can drop them off.\nKim (2:08 p.m.): Perfect. Our meeting doesn't start until 2:45.\nRaj (2:09 p.m.): Leaving now. I'll be there in twenty minutes."
+ },
+ {
+  "id": "q277",
+  "cat": "Part 7 閱讀",
+  "level": 4,
+  "q": "At 2:08, what does Kim most likely mean by 'Perfect'?",
+  "correct": "Raj will arrive before the meeting.",
+  "wrong": [
+   "The samples are flawless.",
+   "The meeting has ended.",
+   "Raj should come at 3:00."
+  ],
+  "why": "會議 2:45 才開始，來得及。",
+  "zh": "",
+  "passage": "Text message chain\nKim (2:05 p.m.): I'm at the client's office, but I left the product samples on my desk. Could someone bring them?\nRaj (2:07 p.m.): I'm heading that way for a 3:00 appointment. I can drop them off.\nKim (2:08 p.m.): Perfect. Our meeting doesn't start until 2:45.\nRaj (2:09 p.m.): Leaving now. I'll be there in twenty minutes."
+ },
+ {
+  "id": "q278",
+  "cat": "Part 7 閱讀",
+  "level": 4,
+  "q": "What is the reason for the closure?",
+  "correct": "The room will be painted.",
+  "wrong": [
+   "A refrigerator is broken.",
+   "The floor will be rented.",
+   "A party will be held."
+  ],
+  "why": "for painting。",
+  "zh": "",
+  "passage": "NOTICE\n\nThe third-floor break room will be closed from September 2 to September 6 for painting. During this period, employees may use the break room on the second floor. Please remove any food from the third-floor refrigerator by 5 p.m. on September 1. Items left behind will be thrown away."
+ },
+ {
+  "id": "q279",
+  "cat": "Part 7 閱讀",
+  "level": 4,
+  "q": "What are employees asked to do?",
+  "correct": "Take their food out of the refrigerator",
+  "wrong": [
+   "Eat at their desks",
+   "Help paint",
+   "Clean the second floor"
+  ],
+  "why": "remove any food。",
+  "zh": "",
+  "passage": "NOTICE\n\nThe third-floor break room will be closed from September 2 to September 6 for painting. During this period, employees may use the break room on the second floor. Please remove any food from the third-floor refrigerator by 5 p.m. on September 1. Items left behind will be thrown away."
+ },
+ {
+  "id": "q280",
+  "cat": "Part 7 閱讀",
+  "level": 4,
+  "q": "When is the deadline?",
+  "correct": "September 1",
+  "wrong": [
+   "September 2",
+   "September 5",
+   "September 6"
+  ],
+  "why": "by 5 p.m. on September 1。",
+  "zh": "",
+  "passage": "NOTICE\n\nThe third-floor break room will be closed from September 2 to September 6 for painting. During this period, employees may use the break room on the second floor. Please remove any food from the third-floor refrigerator by 5 p.m. on September 1. Items left behind will be thrown away."
+ },
+ {
+  "id": "q281",
+  "cat": "Part 7 閱讀",
+  "level": 4,
+  "q": "What did riders complain about most, according to the results?",
+  "correct": "Punctuality",
+  "wrong": [
+   "Driver behavior",
+   "Ticket prices",
+   "Cleanliness"
+  ],
+  "why": "只有 41% 認為準時。",
+  "zh": "",
+  "passage": "Customer Survey Results — Northline Buses\n\nOf 800 riders surveyed in May, 72 percent said drivers were courteous, but only 41 percent said buses arrived on time. Beginning in July, Northline will add two buses to Route 5, its busiest line, and publish real-time arrival information on its mobile application."
+ },
+ {
+  "id": "q282",
+  "cat": "Part 7 閱讀",
+  "level": 4,
+  "q": "What will happen to Route 5?",
+  "correct": "More buses will be added.",
+  "wrong": [
+   "It will be canceled.",
+   "Fares will rise.",
+   "It will get new drivers."
+  ],
+  "why": "add two buses。",
+  "zh": "",
+  "passage": "Customer Survey Results — Northline Buses\n\nOf 800 riders surveyed in May, 72 percent said drivers were courteous, but only 41 percent said buses arrived on time. Beginning in July, Northline will add two buses to Route 5, its busiest line, and publish real-time arrival information on its mobile application."
+ },
+ {
+  "id": "q283",
+  "cat": "Part 7 閱讀",
+  "level": 4,
+  "q": "What will the mobile application provide?",
+  "correct": "Real-time arrival information",
+  "wrong": [
+   "Free tickets",
+   "Driver ratings",
+   "A new survey"
+  ],
+  "why": "real-time arrival information。",
+  "zh": "",
+  "passage": "Customer Survey Results — Northline Buses\n\nOf 800 riders surveyed in May, 72 percent said drivers were courteous, but only 41 percent said buses arrived on time. Beginning in July, Northline will add two buses to Route 5, its busiest line, and publish real-time arrival information on its mobile application."
+ },
+ {
+  "id": "q284",
+  "cat": "Part 7 閱讀",
+  "level": 4,
+  "q": "What is the problem?",
+  "correct": "An item is temporarily unavailable.",
+  "wrong": [
+   "A payment failed.",
+   "A desk was damaged.",
+   "An address is wrong."
+  ],
+  "why": "out of stock until October 20。",
+  "zh": "",
+  "passage": "From: Delta Furniture\nTo: Ms. Alvarez\nSubject: Your order\n\nWe regret to inform you that the oak desk you ordered is out of stock until October 20. You may wait for it, choose the walnut version, which can ship this week, or cancel for a full refund. Please let us know your choice by September 30. As an apology, we will waive the delivery fee."
+ },
+ {
+  "id": "q285",
+  "cat": "Part 7 閱讀",
+  "level": 4,
+  "q": "Which option would get Ms. Alvarez a desk soonest?",
+  "correct": "Choosing the walnut version",
+  "wrong": [
+   "Waiting for the oak desk",
+   "Canceling the order",
+   "Visiting on October 20"
+  ],
+  "why": "can ship this week。",
+  "zh": "",
+  "passage": "From: Delta Furniture\nTo: Ms. Alvarez\nSubject: Your order\n\nWe regret to inform you that the oak desk you ordered is out of stock until October 20. You may wait for it, choose the walnut version, which can ship this week, or cancel for a full refund. Please let us know your choice by September 30. As an apology, we will waive the delivery fee."
+ },
+ {
+  "id": "q286",
+  "cat": "Part 7 閱讀",
+  "level": 4,
+  "q": "What does the company offer as an apology?",
+  "correct": "Free delivery",
+  "wrong": [
+   "A free chair",
+   "A 20 percent discount",
+   "A longer warranty"
+  ],
+  "why": "waive the delivery fee。",
+  "zh": "",
+  "passage": "From: Delta Furniture\nTo: Ms. Alvarez\nSubject: Your order\n\nWe regret to inform you that the oak desk you ordered is out of stock until October 20. You may wait for it, choose the walnut version, which can ship this week, or cancel for a full refund. Please let us know your choice by September 30. As an apology, we will waive the delivery fee."
+ },
+ {
+  "id": "q287",
+  "cat": "Part 7 閱讀",
+  "level": 4,
+  "q": "What is included with membership?",
+  "correct": "Free coffee",
+  "wrong": [
+   "Free parking",
+   "Free lunch",
+   "Unlimited meeting rooms"
+  ],
+  "why": "free coffee。",
+  "zh": "",
+  "passage": "[Advertisement]\nGreenDesk Coworking: private desks from $150 a month. All members get high-speed Internet, free coffee, and eight hours of meeting room use monthly. Extra hours cost $12 each. Sign a six-month contract and get the first month free.\n\n[E-mail]\nFrom: Jo Reyes\nTo: GreenDesk\nI run a small design business and will need a meeting room about ten hours a month. I plan to sign for six months. Can I visit on Thursday?"
+ },
+ {
+  "id": "q288",
+  "cat": "Part 7 閱讀",
+  "level": 4,
+  "q": "How much will Ms. or Mr. Reyes likely pay each month for extra meeting room time?",
+  "correct": "$24",
+  "wrong": [
+   "$12",
+   "$120",
+   "$150"
+  ],
+  "why": "雙篇整合：超出 2 小時 × $12。",
+  "zh": "",
+  "passage": "[Advertisement]\nGreenDesk Coworking: private desks from $150 a month. All members get high-speed Internet, free coffee, and eight hours of meeting room use monthly. Extra hours cost $12 each. Sign a six-month contract and get the first month free.\n\n[E-mail]\nFrom: Jo Reyes\nTo: GreenDesk\nI run a small design business and will need a meeting room about ten hours a month. I plan to sign for six months. Can I visit on Thursday?"
+ },
+ {
+  "id": "q289",
+  "cat": "Part 7 閱讀",
+  "level": 4,
+  "q": "What benefit will Reyes likely receive?",
+  "correct": "One month free",
+  "wrong": [
+   "A free desk upgrade",
+   "Ten free hours",
+   "A lower Internet fee"
+  ],
+  "why": "簽六個月首月免費。",
+  "zh": "",
+  "passage": "[Advertisement]\nGreenDesk Coworking: private desks from $150 a month. All members get high-speed Internet, free coffee, and eight hours of meeting room use monthly. Extra hours cost $12 each. Sign a six-month contract and get the first month free.\n\n[E-mail]\nFrom: Jo Reyes\nTo: GreenDesk\nI run a small design business and will need a meeting room about ten hours a month. I plan to sign for six months. Can I visit on Thursday?"
+ },
+ {
+  "id": "q290",
+  "cat": "Part 7 閱讀",
+  "level": 4,
+  "q": "What do volunteers do?",
+  "correct": "Lead tours",
+  "wrong": [
+   "Repair exhibits",
+   "Sell tickets",
+   "Teach on Saturdays"
+  ],
+  "why": "lead tours for school groups。",
+  "zh": "",
+  "passage": "Hartwell Museum Volunteer Guide Program\n\nVolunteers lead tours for school groups on weekday mornings. No background in history is required, but all volunteers must complete four training sessions held on Saturdays in March. Guides who serve at least 40 hours a year receive a free family membership."
+ },
+ {
+  "id": "q291",
+  "cat": "Part 7 閱讀",
+  "level": 4,
+  "q": "What is required of all volunteers?",
+  "correct": "Attending training",
+  "wrong": [
+   "A history degree",
+   "A paid membership",
+   "Working weekends all year"
+  ],
+  "why": "complete four training sessions。",
+  "zh": "",
+  "passage": "Hartwell Museum Volunteer Guide Program\n\nVolunteers lead tours for school groups on weekday mornings. No background in history is required, but all volunteers must complete four training sessions held on Saturdays in March. Guides who serve at least 40 hours a year receive a free family membership."
+ },
+ {
+  "id": "q292",
+  "cat": "Part 7 閱讀",
+  "level": 4,
+  "q": "How can a guide earn a free membership?",
+  "correct": "By serving 40 hours or more in a year",
+  "wrong": [
+   "By leading four tours",
+   "By joining in March",
+   "By bringing a school group"
+  ],
+  "why": "at least 40 hours。",
+  "zh": "",
+  "passage": "Hartwell Museum Volunteer Guide Program\n\nVolunteers lead tours for school groups on weekday mornings. No background in history is required, but all volunteers must complete four training sessions held on Saturdays in March. Guides who serve at least 40 hours a year receive a free family membership."
  }
 ]
