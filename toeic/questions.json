@@ -2276,5 +2276,431 @@
   "why": "use thicker packing material。",
   "zh": "",
   "passage": "Online Review — Torres Office Supply\n\nI have ordered from Torres for three years and usually have no complaints. My latest order, however, arrived with two of the five desk lamps cracked. I phoned customer service the same afternoon, and the representative, Kevin, arranged for new lamps to be sent without asking me to return the broken ones. They arrived two days later.\n\nMy only suggestion is that the company use thicker packing material. The box my lamps came in had almost no padding.\n— R. Mbeki"
+ },
+ {
+  "id": "q163",
+  "cat": "詞彙辨義",
+  "level": 4,
+  "q": "The maintenance crew will work after hours to minimize ___ to daily operations.",
+  "correct": "disruption",
+  "wrong": [
+   "interruption of",
+   "disturbance on",
+   "breakage"
+  ],
+  "why": "minimize disruption to（減少干擾）。",
+  "zh": "維修人員將在下班後施工，以減少對日常營運的干擾。"
+ },
+ {
+  "id": "q164",
+  "cat": "詞性",
+  "level": 4,
+  "q": "Ms. Delgado's presentation was so ___ that the client signed the contract the same day.",
+  "correct": "persuasive",
+  "wrong": [
+   "persuade",
+   "persuasion",
+   "persuasively"
+  ],
+  "why": "so + 形容詞 + that。",
+  "zh": "Delgado 女士的簡報很有說服力，客戶當天就簽約。"
+ },
+ {
+  "id": "q165",
+  "cat": "介系詞",
+  "level": 4,
+  "q": "Employees may not remove company laptops from the premises ___ written permission.",
+  "correct": "without",
+  "wrong": [
+   "except",
+   "unless",
+   "besides"
+  ],
+  "why": "without + 名詞；unless 後面通常接子句。",
+  "zh": "未經書面許可不得將公司筆電帶離。"
+ },
+ {
+  "id": "q166",
+  "cat": "連接詞",
+  "level": 4,
+  "q": "___ ticket sales have been slow, the organizers remain confident that the event will be well attended.",
+  "correct": "Although",
+  "wrong": [
+   "Despite",
+   "Nevertheless",
+   "Because of"
+  ],
+  "why": "後接子句且語意轉折。",
+  "zh": "雖然售票緩慢，主辦單位仍相信出席會很踴躍。"
+ },
+ {
+  "id": "q167",
+  "cat": "時態",
+  "level": 4,
+  "q": "The research division ___ its findings at next week's board meeting.",
+  "correct": "will present",
+  "wrong": [
+   "presented",
+   "has presented",
+   "was presenting"
+  ],
+  "why": "next week 為未來。",
+  "zh": "研究部門將在下週董事會發表結果。"
+ },
+ {
+  "id": "q168",
+  "cat": "詞性",
+  "level": 4,
+  "q": "The bakery has built a loyal customer base by ___ using locally grown ingredients.",
+  "correct": "consistently",
+  "wrong": [
+   "consistent",
+   "consistency",
+   "consisting"
+  ],
+  "why": "副詞修飾動名詞 using。",
+  "zh": "這家麵包店持續使用在地食材，累積了忠實顧客。"
+ },
+ {
+  "id": "q169",
+  "cat": "詞彙辨義",
+  "level": 4,
+  "q": "The job posting states that fluency in a second language is ___ but not required.",
+  "correct": "preferred",
+  "wrong": [
+   "preferable to",
+   "preference",
+   "preferring"
+  ],
+  "why": "preferred but not required（佳但非必要）。",
+  "zh": "徵才啟事寫明會第二語言佳，但非必要。"
+ },
+ {
+  "id": "q170",
+  "cat": "代名詞",
+  "level": 4,
+  "q": "Of the two proposals submitted, the board found ___ fully satisfactory.",
+  "correct": "neither",
+  "wrong": [
+   "none of",
+   "no",
+   "nothing"
+  ],
+  "why": "兩者皆不用 neither。",
+  "zh": "兩份提案中，董事會認為沒有一份完全令人滿意。"
+ },
+ {
+  "id": "q171",
+  "cat": "被動語態",
+  "level": 4,
+  "q": "Reimbursement requests must be ___ within thirty days of the date of purchase.",
+  "correct": "submitted",
+  "wrong": [
+   "submitting",
+   "submit",
+   "submission"
+  ],
+  "why": "must be + p.p.。",
+  "zh": "報銷申請須在購買日起三十天內提出。"
+ },
+ {
+  "id": "q172",
+  "cat": "詞彙辨義",
+  "level": 4,
+  "q": "The airport shuttle runs at twenty-minute ___ throughout the day.",
+  "correct": "intervals",
+  "wrong": [
+   "periods of",
+   "durations",
+   "breaks up"
+  ],
+  "why": "at ... intervals（每隔…）。",
+  "zh": "機場接駁車全天每二十分鐘一班。"
+ },
+ {
+  "id": "q173",
+  "cat": "詞性",
+  "level": 4,
+  "q": "The new packaging is not only attractive but also ___ friendly.",
+  "correct": "environmentally",
+  "wrong": [
+   "environment",
+   "environmental",
+   "environments"
+  ],
+  "why": "副詞修飾形容詞 friendly。",
+  "zh": "新包裝不僅好看，也很環保。"
+ },
+ {
+  "id": "q174",
+  "cat": "關係代名詞",
+  "level": 4,
+  "q": "The workshop is intended for supervisors ___ responsibilities include staff scheduling.",
+  "correct": "whose",
+  "wrong": [
+   "who",
+   "whom",
+   "which"
+  ],
+  "why": "所有格。",
+  "zh": "研習對象是職責包含排班的主管。"
+ },
+ {
+  "id": "q175",
+  "cat": "常考搭配",
+  "level": 4,
+  "q": "The two firms have been working in close ___ on the design of the new terminal.",
+  "correct": "collaboration",
+  "wrong": [
+   "collaborate",
+   "collaborative",
+   "collaborator"
+  ],
+  "why": "in close collaboration（密切合作）。",
+  "zh": "兩家公司密切合作設計新航廈。"
+ },
+ {
+  "id": "q176",
+  "cat": "詞彙辨義",
+  "level": 4,
+  "q": "Customers are advised to ___ the assembly instructions before discarding the packaging.",
+  "correct": "review",
+  "wrong": [
+   "look",
+   "glance",
+   "notice"
+  ],
+  "why": "review 可直接接受詞；look、glance 要加介系詞。",
+  "zh": "建議顧客丟棄包裝前先看過組裝說明。"
+ },
+ {
+  "id": "q177",
+  "cat": "動名詞與不定詞",
+  "level": 4,
+  "q": "The committee has postponed ___ a venue until the budget is finalized.",
+  "correct": "selecting",
+  "wrong": [
+   "to select",
+   "select",
+   "selected"
+  ],
+  "why": "postpone 後接 V-ing。",
+  "zh": "委員會延後選場地，待預算定案。"
+ },
+ {
+  "id": "q178",
+  "cat": "主詞動詞一致",
+  "level": 4,
+  "q": "Each of the regional managers ___ required to submit a monthly summary.",
+  "correct": "is",
+  "wrong": [
+   "are",
+   "were",
+   "have been"
+  ],
+  "why": "each of 用單數。",
+  "zh": "每位區經理都須交月摘要。"
+ },
+ {
+  "id": "q179",
+  "cat": "介系詞",
+  "level": 4,
+  "q": "Profits have risen steadily ___ the past three quarters.",
+  "correct": "over",
+  "wrong": [
+   "since",
+   "from",
+   "at"
+  ],
+  "why": "over the past ...（在過去…期間）。",
+  "zh": "過去三季獲利穩定成長。"
+ },
+ {
+  "id": "q180",
+  "cat": "詞性",
+  "level": 4,
+  "q": "Please read the safety guidelines ___ before operating any machinery.",
+  "correct": "thoroughly",
+  "wrong": [
+   "thorough",
+   "thoroughness",
+   "more thorough"
+  ],
+  "why": "副詞修飾 read。",
+  "zh": "操作機器前請詳讀安全守則。"
+ },
+ {
+  "id": "q181",
+  "cat": "詞彙辨義",
+  "level": 4,
+  "q": "The hotel's central location makes it ___ to most of the city's major attractions.",
+  "correct": "convenient",
+  "wrong": [
+   "available",
+   "capable",
+   "suitable for"
+  ],
+  "why": "convenient to（到…很方便）。",
+  "zh": "飯店位置居中，前往主要景點很方便。"
+ },
+ {
+  "id": "q182",
+  "cat": "連接詞",
+  "level": 4,
+  "q": "Please update your contact details ___ we can notify you of any schedule changes.",
+  "correct": "so that",
+  "wrong": [
+   "in order",
+   "as if",
+   "such as"
+  ],
+  "why": "so that + 子句（以便）。",
+  "zh": "請更新聯絡資料，以便通知您時間異動。"
+ },
+ {
+  "id": "q183",
+  "cat": "詞性",
+  "level": 4,
+  "q": "The success of the campaign was largely ___ to the creativity of the design team.",
+  "correct": "attributable",
+  "wrong": [
+   "attribute",
+   "attribution",
+   "attributively"
+  ],
+  "why": "be attributable to（歸因於）。",
+  "zh": "活動成功主要歸功於設計團隊的創意。"
+ },
+ {
+  "id": "q184",
+  "cat": "比較級",
+  "level": 4,
+  "q": "Of all the applicants, Mr. Oyelaran has the ___ relevant experience.",
+  "correct": "most",
+  "wrong": [
+   "more",
+   "best of",
+   "mostly"
+  ],
+  "why": "of all 用最高級。",
+  "zh": "所有應徵者中，Oyelaran 先生的相關經驗最多。"
+ },
+ {
+  "id": "q185",
+  "cat": "詞彙辨義",
+  "level": 4,
+  "q": "The supplier has agreed to ___ the late fee as a gesture of goodwill.",
+  "correct": "waive",
+  "wrong": [
+   "quit",
+   "avoid",
+   "miss"
+  ],
+  "why": "waive a fee（免收費用）。",
+  "zh": "供應商同意免收逾期費以示善意。"
+ },
+ {
+  "id": "q186",
+  "cat": "常考搭配",
+  "level": 4,
+  "q": "Interns will be assigned tasks that are ___ with their level of training.",
+  "correct": "consistent",
+  "wrong": [
+   "according",
+   "similar",
+   "relative"
+  ],
+  "why": "be consistent with（與…相符）。",
+  "zh": "實習生會分派到與其訓練程度相符的工作。"
+ },
+ {
+  "id": "q187",
+  "cat": "Part 7 閱讀",
+  "level": 4,
+  "q": "What is being advertised?",
+  "correct": "A part-time job",
+  "wrong": [
+   "A reading contest",
+   "A computer course",
+   "A library opening"
+  ],
+  "why": "seeking a part-time Program Assistant。",
+  "zh": "",
+  "passage": "JOB ANNOUNCEMENT — Larkfield Public Library\n\nLarkfield Public Library is seeking a part-time Program Assistant to help run children's reading activities and adult evening classes. The position requires 20 hours per week, including two evenings and every other Saturday.\n\nApplicants should be comfortable speaking to groups and have basic computer skills. Experience working in a library is helpful but not necessary, as training will be provided during the first two weeks.\n\nTo apply, send a résumé and a brief cover letter to Ms. Helen Park at the front desk or by e-mail by January 15. Interviews will take place in the last week of January."
+ },
+ {
+  "id": "q188",
+  "cat": "Part 7 閱讀",
+  "level": 4,
+  "q": "What is NOT required of applicants?",
+  "correct": "Previous library experience",
+  "wrong": [
+   "Basic computer skills",
+   "Comfort in speaking to groups",
+   "Availability on some evenings"
+  ],
+  "why": "helpful but not necessary。",
+  "zh": "",
+  "passage": "JOB ANNOUNCEMENT — Larkfield Public Library\n\nLarkfield Public Library is seeking a part-time Program Assistant to help run children's reading activities and adult evening classes. The position requires 20 hours per week, including two evenings and every other Saturday.\n\nApplicants should be comfortable speaking to groups and have basic computer skills. Experience working in a library is helpful but not necessary, as training will be provided during the first two weeks.\n\nTo apply, send a résumé and a brief cover letter to Ms. Helen Park at the front desk or by e-mail by January 15. Interviews will take place in the last week of January."
+ },
+ {
+  "id": "q189",
+  "cat": "Part 7 閱讀",
+  "level": 4,
+  "q": "How often will the assistant work on Saturdays?",
+  "correct": "Every two weeks",
+  "wrong": [
+   "Every week",
+   "Once a month",
+   "Never"
+  ],
+  "why": "every other Saturday = 隔週六。",
+  "zh": "",
+  "passage": "JOB ANNOUNCEMENT — Larkfield Public Library\n\nLarkfield Public Library is seeking a part-time Program Assistant to help run children's reading activities and adult evening classes. The position requires 20 hours per week, including two evenings and every other Saturday.\n\nApplicants should be comfortable speaking to groups and have basic computer skills. Experience working in a library is helpful but not necessary, as training will be provided during the first two weeks.\n\nTo apply, send a résumé and a brief cover letter to Ms. Helen Park at the front desk or by e-mail by January 15. Interviews will take place in the last week of January."
+ },
+ {
+  "id": "q190",
+  "cat": "Part 7 閱讀",
+  "level": 4,
+  "q": "Why did Mr. Grant write to the print shop?",
+  "correct": "To correct an error",
+  "wrong": [
+   "To cancel an order",
+   "To order more copies",
+   "To ask for a discount"
+  ],
+  "why": "booth number 錯了。",
+  "zh": "",
+  "passage": "[E-mail 1]\nFrom: Leo Grant\nTo: Bright Print Shop\nSubject: Order 4417\n\nHello, I ordered 500 brochures to be delivered on Wednesday, May 6, for our trade show on May 8. I have just noticed that the booth number on page 2 is wrong. It should be 36, not 63. Is it still possible to make the change?\n\n[E-mail 2]\nFrom: Bright Print Shop\nTo: Leo Grant\nSubject: Re: Order 4417\n\nDear Mr. Grant, you contacted us just in time, as printing was scheduled to begin this afternoon. We have corrected the booth number. Because the file had to be prepared again, delivery will be one day later than planned. There is no extra charge for this change. Please check the attached proof and approve it by 3 p.m. today."
+ },
+ {
+  "id": "q191",
+  "cat": "Part 7 閱讀",
+  "level": 4,
+  "q": "When will the brochures most likely be delivered?",
+  "correct": "May 7",
+  "wrong": [
+   "May 5",
+   "May 6",
+   "May 8"
+  ],
+  "why": "雙篇整合：原訂 5/6，晚一天。",
+  "zh": "",
+  "passage": "[E-mail 1]\nFrom: Leo Grant\nTo: Bright Print Shop\nSubject: Order 4417\n\nHello, I ordered 500 brochures to be delivered on Wednesday, May 6, for our trade show on May 8. I have just noticed that the booth number on page 2 is wrong. It should be 36, not 63. Is it still possible to make the change?\n\n[E-mail 2]\nFrom: Bright Print Shop\nTo: Leo Grant\nSubject: Re: Order 4417\n\nDear Mr. Grant, you contacted us just in time, as printing was scheduled to begin this afternoon. We have corrected the booth number. Because the file had to be prepared again, delivery will be one day later than planned. There is no extra charge for this change. Please check the attached proof and approve it by 3 p.m. today."
+ },
+ {
+  "id": "q192",
+  "cat": "Part 7 閱讀",
+  "level": 4,
+  "q": "What is Mr. Grant asked to do?",
+  "correct": "Approve a proof",
+  "wrong": [
+   "Pay an extra fee",
+   "Pick up the order",
+   "Send a new file"
+  ],
+  "why": "check the attached proof and approve it。",
+  "zh": "",
+  "passage": "[E-mail 1]\nFrom: Leo Grant\nTo: Bright Print Shop\nSubject: Order 4417\n\nHello, I ordered 500 brochures to be delivered on Wednesday, May 6, for our trade show on May 8. I have just noticed that the booth number on page 2 is wrong. It should be 36, not 63. Is it still possible to make the change?\n\n[E-mail 2]\nFrom: Bright Print Shop\nTo: Leo Grant\nSubject: Re: Order 4417\n\nDear Mr. Grant, you contacted us just in time, as printing was scheduled to begin this afternoon. We have corrected the booth number. Because the file had to be prepared again, delivery will be one day later than planned. There is no extra charge for this change. Please check the attached proof and approve it by 3 p.m. today."
  }
 ]
