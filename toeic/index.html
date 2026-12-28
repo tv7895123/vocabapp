@@ -51,7 +51,7 @@ function go(t){clearInterval(timer);stopAudio();tab=t;$('#nav').replaceChildren(
 function select(opts){return el('select',{},...opts.map(([v,t])=>el('option',{value:v,textContent:t})))}
 function setup(){
   const cat=select([['','Part 5 全部考點'],...[...new Set(Q.map(q=>q.cat))].map(c=>[c,c])]);
-  const lv=select([['','全部難度'],[1,'基礎'],[2,'中級'],[3,'進階'],[4,'實戰']]);
+  const lv=select([['','全部難度'],[1,'基礎'],[2,'中級'],[3,'進階'],[4,'實戰'],[5,'挑戰']]);
   const n=select([[10,'10 題'],[20,'20 題'],[999,'全部']]);
   view.replaceChildren(el('div',{className:'card'},el('h2',{textContent:'Part 5 填空／Part 7 閱讀'}),
     el('p',{className:'mut',textContent:`題庫 ${Q.length} 題。「實戰」最接近考試難度；閱讀題請在考點選 Part 7。累計作答 ${S.done} 題，答對率 ${S.done?Math.round(S.right/S.done*100):0}%。`}),
@@ -154,23 +154,25 @@ function mockResult(ans){
       el('p',{textContent:q.say||q.q}),el('div',{textContent:`你的答案：${ans[k]??'未作答'}`}),el('div',{textContent:`正確答案：${q.correct}`}),el('div',{className:'mut',textContent:q.why}))));
   scrollTo(0,0);
 }
-let L={p2:[],sets:[]},rate=.9;
+let L={p2:[],sets:[]},rate=1,hard=true;
 const stopAudio=()=>{window.speechSynthesis&&speechSynthesis.cancel()};
 function play(lines){
   if(!window.speechSynthesis)return false;stopAudio();
   const v=speechSynthesis.getVoices().filter(x=>/^en[-_]/i.test(x.lang));
-  lines.forEach(([who,text])=>{const u=new SpeechSynthesisUtterance(text),man=who==='M';u.lang='en-US';u.rate=rate;u.pitch=man?.8:1.15;if(v.length)u.voice=v[man&&v.length>1?1:0];speechSynthesis.speak(u)});
+  lines.forEach(([who,text])=>{const u=new SpeechSynthesisUtterance(text),man=who[0]==='M';u.lang='en-US';u.rate=rate;u.pitch=who==='M2'?.6:man?.9:1.15;if(v.length)u.voice=v[man&&v.length>1?1:0];speechSynthesis.speak(u)});
   return true;
 }
 function playButton(lines){const b=el('button',{className:'pri',textContent:'🔊 播放',onclick:()=>{if(play(lines))b.textContent='🔊 再聽一次';else b.textContent='這個瀏覽器無法播放語音，請改用 Chrome 或 Safari'}});return b}
 function listenPage(){
   const speed=select([[.75,'慢速'],[.9,'稍慢'],[1,'正常']]);speed.value=rate;speed.onchange=()=>rate=+speed.value;
   const start=(t,d,fn)=>el('div',{className:'card'},el('h2',{textContent:t}),el('p',{className:'mut',textContent:d}),el('button',{className:'pri',textContent:'開始',onclick:fn}));
-  const sets=p=>()=>listenRun(shuffle(L.sets.filter(x=>x.part===p)).slice(0,2));
-  view.replaceChildren(el('div',{className:'card row'},el('span',{textContent:'播放速度'}),speed),
-    start('Part 2 應答問題',`聽問句和三個回應，選最適合的。題庫 ${L.p2.length} 題，每回 10 題。`,()=>listenRun(shuffle(L.p2).slice(0,10).map(x=>({part:2,qs:[x]})))),
-    start('Part 3 簡短對話',`兩人對話，每段 3 題。題庫 ${L.sets.filter(x=>x.part===3).length} 段，每回 2 段。`,sets(3)),
-    start('Part 4 簡短獨白',`廣播、留言、公告，每段 3 題。題庫 ${L.sets.filter(x=>x.part===4).length} 段，每回 2 段。`,sets(4)));
+  const level=select([[1,'挑戰'],[0,'一般']]);level.value=hard?1:0;level.onchange=()=>{hard=level.value==='1';listenPage()};
+  const pool=a=>a.filter(x=>!!x.hard===hard);
+  const sets=p=>()=>listenRun(shuffle(pool(L.sets).filter(x=>x.part===p)).slice(0,2));
+  view.replaceChildren(el('div',{className:'card row'},el('span',{textContent:'難度'}),level,el('span',{textContent:'播放速度'}),speed),
+    start('Part 2 應答問題',`聽問句和三個回應，選最適合的。題庫 ${pool(L.p2).length} 題，每回 10 題。`,()=>listenRun(shuffle(pool(L.p2)).slice(0,10).map(x=>({part:2,qs:[x]})))),
+    start('Part 3 簡短對話',`兩人對話，每段 3 題。題庫 ${pool(L.sets).filter(x=>x.part===3).length} 段，每回 2 段。`,sets(3)),
+    start('Part 4 簡短獨白',`廣播、留言、公告，每段 3 題。題庫 ${pool(L.sets).filter(x=>x.part===4).length} 段，每回 2 段。`,sets(4)));
 }
 function listenRun(list){
   let i=0,score=0;const total=list.reduce((n,x)=>n+x.qs.length,0);
@@ -186,7 +188,7 @@ function listenRun(list){
         if(o===qs[k].correct){b.className='ok';b.append(' ✓')}else if(j===picked[k]){b.className='no';b.append(' ✗')}}));
       qs.forEach((q,k)=>{if(q.options[picked[k]]===q.correct)right++});
       score+=right;S.done+=qs.length;S.right+=right;save();
-      const script=two?[qs[0].q]:it.script.map(([w,t])=>`${w==='M'?'男':'女'}：${t}`);
+      const script=two?[qs[0].q]:it.script.map(([w,t])=>`${{M:'男',M2:'男二',W:'女'}[w]}：${t}`);
       card.append(el('div',{className:'why'},el('b',{textContent:`答對 ${right} / ${qs.length}`}),el('p',{className:'mut',textContent:'聽力原文'}),...script.map(t=>el('div',{textContent:t})),
         el('p',{},el('button',{className:'pri',textContent:i+1<list.length?'下一題':'看結果',onclick:()=>{i++;show();scrollTo(0,0)}}))));
     };
