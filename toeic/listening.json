@@ -207,6 +207,168 @@
     "It's a formal event.",
     "By next week."
    ]
+  },
+  {
+   "q": "Do you know who's covering the front desk this afternoon?",
+   "correct": "Didn't Carla send out the schedule?",
+   "wrong": [
+    "The desk is made of oak.",
+    "It's covered with a cloth."
+   ],
+   "hard": true
+  },
+  {
+   "q": "Should we order more brochures before the fair?",
+   "correct": "We still have two full boxes.",
+   "wrong": [
+    "The fair weather should last.",
+    "In alphabetical order."
+   ],
+   "hard": true
+  },
+  {
+   "q": "When are you going to finish the budget?",
+   "correct": "I'm still waiting on figures from sales.",
+   "wrong": [
+    "It finished at number one.",
+    "About the budget hotel."
+   ],
+   "hard": true
+  },
+  {
+   "q": "Why don't you ask Martin to drive us?",
+   "correct": "His car is in the shop this week.",
+   "wrong": [
+    "Because I asked him why.",
+    "The drive is on my computer."
+   ],
+   "hard": true
+  },
+  {
+   "q": "The new software is rather confusing, isn't it?",
+   "correct": "There's a training video you might try.",
+   "wrong": [
+    "No, I didn't confuse them.",
+    "It was new last year's model car."
+   ],
+   "hard": true
+  },
+  {
+   "q": "Could we push the meeting back an hour?",
+   "correct": "I have to leave by four, unfortunately.",
+   "wrong": [
+    "Please push the door.",
+    "It's an hour's drive back."
+   ],
+   "hard": true
+  },
+  {
+   "q": "Who's responsible for ordering lunch?",
+   "correct": "We usually take turns.",
+   "wrong": [
+    "I'd like the chicken, please.",
+    "The order hasn't been shipped."
+   ],
+   "hard": true
+  },
+  {
+   "q": "Have the contracts been signed yet?",
+   "correct": "Legal wants to make one more change.",
+   "wrong": [
+    "The sign is above the door.",
+    "I contacted him by phone."
+   ],
+   "hard": true
+  },
+  {
+   "q": "Where should I put these sample products?",
+   "correct": "Is there any room left in the storage closet?",
+   "wrong": [
+    "They're simple to produce.",
+    "I put it on last week."
+   ],
+   "hard": true
+  },
+  {
+   "q": "How did the inspection go?",
+   "correct": "We have a few things to fix.",
+   "wrong": [
+    "By taxi, I think.",
+    "He's the new inspector."
+   ],
+   "hard": true
+  },
+  {
+   "q": "Aren't you supposed to be at the conference?",
+   "correct": "It was called off at the last minute.",
+   "wrong": [
+    "I suppose it's a conference room.",
+    "He called me at the last stop."
+   ],
+   "hard": true
+  },
+  {
+   "q": "Would you rather present first or last?",
+   "correct": "It makes no difference to me.",
+   "wrong": [
+    "Yes, I'd rather.",
+    "The present was lovely."
+   ],
+   "hard": true
+  },
+  {
+   "q": "I can't seem to open this file.",
+   "correct": "Which program are you using?",
+   "wrong": [
+    "The store opens at ten.",
+    "Please file it under B."
+   ],
+   "hard": true
+  },
+  {
+   "q": "When does the new policy take effect?",
+   "correct": "Check the memo that went out Monday.",
+   "wrong": [
+    "It's very effective.",
+    "Take it with you."
+   ],
+   "hard": true
+  },
+  {
+   "q": "Didn't we already pay this invoice?",
+   "correct": "Let me look at our records.",
+   "wrong": [
+    "The pay is quite good.",
+    "He's already in his office."
+   ],
+   "hard": true
+  },
+  {
+   "q": "Who did you give the spare key to?",
+   "correct": "I thought you had it.",
+   "wrong": [
+    "It's a key account.",
+    "To open the spare room."
+   ],
+   "hard": true
+  },
+  {
+   "q": "Is the manager in today, or should I come back tomorrow?",
+   "correct": "She'll be out until Thursday.",
+   "wrong": [
+    "Yes, you should.",
+    "I came back by train."
+   ],
+   "hard": true
+  },
+  {
+   "q": "We're running low on printer toner.",
+   "correct": "I put in an order this morning.",
+   "wrong": [
+    "I run every evening.",
+    "The printer is on the lower floor."
+   ],
+   "hard": true
   }
  ],
  "sets": [
@@ -810,6 +972,450 @@
       "To hear the hours again",
       "To cancel a membership",
       "To leave the building"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "hard": true,
+   "script": [
+    [
+     "W",
+     "Marcus, I've just heard from the printer. The catalogs won't be ready until Friday afternoon."
+    ],
+    [
+     "M",
+     "Friday? But the trade show in Denver opens Friday morning. I was going to pack them with the display stands on Wednesday."
+    ],
+    [
+     "W",
+     "I know. They offered to ship them straight to the convention center, but they'd only arrive on Saturday."
+    ],
+    [
+     "M",
+     "That's the second day. What if they print a small batch early, say two hundred copies, and I carry those on the plane?"
+    ],
+    [
+     "W",
+     "I'll call them back and ask. If there's a rush fee, I'll need to clear it with Ms. Ono first."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What problem are the speakers discussing?",
+     "correct": "Printed materials will be late for an event.",
+     "wrong": [
+      "A flight has been canceled.",
+      "Display stands were damaged.",
+      "The convention has been postponed."
+     ]
+    },
+    {
+     "q": "What does the man mean when he says, 'That's the second day'?",
+     "correct": "The proposed delivery is not early enough.",
+     "wrong": [
+      "He plans to attend only one day.",
+      "The show has been extended.",
+      "He has already made two requests."
+     ]
+    },
+    {
+     "q": "What might the woman need to do?",
+     "correct": "Get approval for an extra charge",
+     "wrong": [
+      "Book another flight",
+      "Pack the display stands",
+      "Cancel the catalog order"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "hard": true,
+   "script": [
+    [
+     "M",
+     "So that's the revised floor plan. The reception area moves to where the storage room is now."
+    ],
+    [
+     "W",
+     "I like the extra natural light. My concern is where all the files are going to go."
+    ],
+    [
+     "M",
+     "Accounting has agreed to scan anything older than three years, which frees up about half of the cabinets."
+    ],
+    [
+     "W",
+     "Half won't quite do it. And who's doing the scanning? My team can't take that on during tax season."
+    ],
+    [
+     "M",
+     "We've budgeted for a temporary employee from mid-February. I'll show you the job description once it's drafted."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What are the speakers mainly discussing?",
+     "correct": "A plan to rearrange an office",
+     "wrong": [
+      "A tax audit",
+      "A new accounting system",
+      "A hiring interview"
+     ]
+    },
+    {
+     "q": "What concern does the woman express?",
+     "correct": "There may not be enough space for documents.",
+     "wrong": [
+      "The reception area will be too dark.",
+      "The budget has been rejected.",
+      "The files may contain errors."
+     ]
+    },
+    {
+     "q": "Who will most likely scan the files?",
+     "correct": "A temporary worker",
+     "wrong": [
+      "The woman's team",
+      "The man",
+      "An outside accounting firm"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "hard": true,
+   "script": [
+    [
+     "W",
+     "Thanks for joining me, both of you. Ken, how did the pilot of the self-service kiosks go?"
+    ],
+    [
+     "M",
+     "Better than expected at the downtown branch. Average waiting time fell from nine minutes to four."
+    ],
+    [
+     "M2",
+     "Though the airport branch is a different story. Travelers with luggage found the screens awkward, and many just went to the counter."
+    ],
+    [
+     "W",
+     "So would you hold off on a full rollout, Luis?"
+    ],
+    [
+     "M2",
+     "Not entirely. I'd install them downtown-style at other city branches now and rethink the airport layout separately."
+    ],
+    [
+     "W",
+     "All right. Ken, could you put that into a proposal by next Tuesday?"
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What was tested?",
+     "correct": "Self-service machines",
+     "wrong": [
+      "A luggage service",
+      "A new uniform",
+      "A reservation website"
+     ]
+    },
+    {
+     "q": "What does the second man recommend?",
+     "correct": "Expanding to city branches while redesigning for the airport",
+     "wrong": [
+      "Canceling the project entirely",
+      "Installing kiosks at all branches immediately",
+      "Hiring more counter staff downtown"
+     ]
+    },
+    {
+     "q": "What is Ken asked to do?",
+     "correct": "Prepare a proposal",
+     "wrong": [
+      "Visit the airport",
+      "Measure waiting times again",
+      "Train travelers"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "hard": true,
+   "script": [
+    [
+     "M",
+     "Hi, this is Raymond Cole. I'm booked on your 6:40 flight to Boston tomorrow, and I wondered whether there's still space on the 2:15 today."
+    ],
+    [
+     "W",
+     "Let me check. There is, but your ticket is a saver fare, so a change would normally cost ninety dollars."
+    ],
+    [
+     "M",
+     "Normally?"
+    ],
+    [
+     "W",
+     "Your 6:40 flight has just been retimed to 9:30. Because of that, you can switch at no charge."
+    ],
+    [
+     "M",
+     "The 9:30 would have made me miss my presentation anyway. Please move me to today's flight."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Why does the man call?",
+     "correct": "To ask about an earlier flight",
+     "wrong": [
+      "To cancel a presentation",
+      "To report lost luggage",
+      "To buy a second ticket"
+     ]
+    },
+    {
+     "q": "Why is the fee waived?",
+     "correct": "The airline changed the departure time of his flight.",
+     "wrong": [
+      "He is a frequent traveler.",
+      "He bought a flexible fare.",
+      "The 2:15 flight is nearly empty."
+     ]
+    },
+    {
+     "q": "What does the man imply about the 9:30 flight?",
+     "correct": "It would arrive too late for him.",
+     "wrong": [
+      "It is cheaper than the 6:40.",
+      "It is fully booked.",
+      "He had originally chosen it."
+     ]
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "hard": true,
+   "script": [
+    [
+     "W",
+     "Before you head out to the floor, a word about this weekend."
+    ],
+    [
+     "W",
+     "Our supplier delivered the spring jackets without price tags, so we'll be attaching them ourselves before opening on Saturday."
+    ],
+    [
+     "W",
+     "I'm not going to ask anyone to stay late tonight. Instead, those of you on the Saturday schedule, please come in at eight rather than nine."
+    ],
+    [
+     "W",
+     "You'll be paid for the extra hour, of course, and there will be coffee and pastries."
+    ],
+    [
+     "W",
+     "If eight doesn't work for you, let me know by the end of your shift today so I can ask someone else."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Who most likely are the listeners?",
+     "correct": "Store employees",
+     "wrong": [
+      "Delivery drivers",
+      "Customers",
+      "Clothing designers"
+     ]
+    },
+    {
+     "q": "Why does the speaker want people to arrive early?",
+     "correct": "To put tags on merchandise",
+     "wrong": [
+      "To receive a delivery",
+      "To attend a training course",
+      "To rearrange the floor"
+     ]
+    },
+    {
+     "q": "What should listeners who cannot come early do?",
+     "correct": "Tell the speaker today",
+     "wrong": [
+      "Stay late tonight",
+      "Find their own replacement on Saturday",
+      "Send an e-mail next week"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "hard": true,
+   "script": [
+    [
+     "M",
+     "Hello, Ms. Dhillon, it's Aaron from Bellweather Interiors."
+    ],
+    [
+     "M",
+     "I'm calling about the fabric you chose for the lobby chairs. The manufacturer tells me that shade has been discontinued."
+    ],
+    [
+     "M",
+     "They have enough left for six chairs, but you ordered ten."
+    ],
+    [
+     "M",
+     "We could use the remaining stock on the six chairs by the windows and a matching solid color on the other four, or pick a new fabric for all ten, which would add about two weeks."
+    ],
+    [
+     "M",
+     "I've left samples of both with your receptionist. Honestly, I think the two-tone option would look deliberate, not like a compromise."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Why is the speaker calling?",
+     "correct": "A material is no longer being produced.",
+     "wrong": [
+      "A payment is overdue.",
+      "Some chairs arrived damaged.",
+      "A meeting must be moved."
+     ]
+    },
+    {
+     "q": "What does the speaker mean when he says the two-tone option would look deliberate?",
+     "correct": "He believes it would be an attractive design choice.",
+     "wrong": [
+      "He thinks the manufacturer planned the change.",
+      "He wants the listener to take more time.",
+      "He is worried it will look like a mistake."
+     ]
+    },
+    {
+     "q": "What has the speaker left at the listener's office?",
+     "correct": "Fabric samples",
+     "wrong": [
+      "A revised invoice",
+      "Two chairs",
+      "A floor plan"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "hard": true,
+   "script": [
+    [
+     "W",
+     "In business news, Harlow Foods announced this morning that it will not close its Easton plant after all."
+    ],
+    [
+     "W",
+     "In January the company had said production would move overseas by summer, affecting some three hundred jobs."
+    ],
+    [
+     "W",
+     "Since then, a sharp rise in shipping costs has changed the calculation, and the county has agreed to fund part of an equipment upgrade."
+    ],
+    [
+     "W",
+     "The upgrade will be carried out in stages so that production can continue."
+    ],
+    [
+     "W",
+     "A company spokesperson cautioned that the plant's workforce may still shrink through retirements, though no layoffs are planned."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What is the report mainly about?",
+     "correct": "A company reversing a decision",
+     "wrong": [
+      "A new food product",
+      "A county election",
+      "A shipping company merger"
+     ]
+    },
+    {
+     "q": "What is one reason for the change?",
+     "correct": "Transportation has become more expensive.",
+     "wrong": [
+      "Sales overseas have doubled.",
+      "Workers agreed to lower pay.",
+      "The county lowered food prices."
+     ]
+    },
+    {
+     "q": "What is suggested about employment at the plant?",
+     "correct": "It may gradually decline.",
+     "wrong": [
+      "It will increase by three hundred.",
+      "Layoffs will begin in summer.",
+      "All older workers must retire now."
+     ]
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "hard": true,
+   "script": [
+    [
+     "M",
+     "Welcome, everyone, to the afternoon session. There's been a small change."
+    ],
+    [
+     "M",
+     "Dr. Ferrand's train is running late, so rather than sit waiting, we'll swap the order and begin with the panel on supply chains."
+    ],
+    [
+     "M",
+     "That panel was to be held in Room 12, but since you're all here already, we'll stay in the main hall."
+    ],
+    [
+     "M",
+     "One request: the panelists have asked for written questions this time. You'll find cards at the end of each row."
+    ],
+    [
+     "M",
+     "Ushers will collect them at about a quarter past three."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Why has the schedule changed?",
+     "correct": "A speaker has been delayed.",
+     "wrong": [
+      "A room is being repaired.",
+      "A panelist canceled.",
+      "The session started early."
+     ]
+    },
+    {
+     "q": "Where will the panel take place?",
+     "correct": "In the main hall",
+     "wrong": [
+      "In Room 12",
+      "At the train station",
+      "In a smaller meeting room"
+     ]
+    },
+    {
+     "q": "What are listeners asked to do?",
+     "correct": "Write down their questions",
+     "wrong": [
+      "Move to another room",
+      "Collect cards at three",
+      "Introduce themselves to the panelists"
      ]
     }
    ]

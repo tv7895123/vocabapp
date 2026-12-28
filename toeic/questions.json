@@ -4132,5 +4132,799 @@
   "why": "at least 40 hours。",
   "zh": "",
   "passage": "Hartwell Museum Volunteer Guide Program\n\nVolunteers lead tours for school groups on weekday mornings. No background in history is required, but all volunteers must complete four training sessions held on Saturdays in March. Guides who serve at least 40 hours a year receive a free family membership."
+ },
+ {
+  "id": "q293",
+  "cat": "詞彙辨義",
+  "level": 5,
+  "q": "The auditors found the discrepancy to be ___ and recommended no further action.",
+  "correct": "negligible",
+  "wrong": [
+   "negligent",
+   "neglected",
+   "neglectful"
+  ],
+  "why": "negligible 微不足道的；negligent 是「疏忽的」，形容人或行為。",
+  "zh": ""
+ },
+ {
+  "id": "q294",
+  "cat": "詞彙辨義",
+  "level": 5,
+  "q": "Ms. Haddad's ___ knowledge of import regulations proved invaluable during the negotiations.",
+  "correct": "extensive",
+  "wrong": [
+   "extended",
+   "extensible",
+   "extent"
+  ],
+  "why": "extensive knowledge（淵博知識）；extended 是「延長的」。",
+  "zh": ""
+ },
+ {
+  "id": "q295",
+  "cat": "詞彙辨義",
+  "level": 5,
+  "q": "The company reserves the right to ___ the terms of the loyalty program at any time.",
+  "correct": "amend",
+  "wrong": [
+   "mend",
+   "emend to",
+   "adjust on"
+  ],
+  "why": "amend terms（修訂條款）。",
+  "zh": ""
+ },
+ {
+  "id": "q296",
+  "cat": "詞彙辨義",
+  "level": 5,
+  "q": "Demand for the service is expected to ___ once the holiday season is over.",
+  "correct": "subside",
+  "wrong": [
+   "subsidize",
+   "submit",
+   "substitute"
+  ],
+  "why": "subside 減退；subsidize 是補助。",
+  "zh": ""
+ },
+ {
+  "id": "q297",
+  "cat": "詞彙辨義",
+  "level": 5,
+  "q": "Before signing, the tenant should be fully aware of the ___ outlined in the lease.",
+  "correct": "obligations",
+  "wrong": [
+   "obligatory",
+   "obliges",
+   "obligingly"
+  ],
+  "why": "the + 名詞：義務。",
+  "zh": ""
+ },
+ {
+  "id": "q298",
+  "cat": "詞彙辨義",
+  "level": 5,
+  "q": "The vice president declined to ___ on rumors of an impending acquisition.",
+  "correct": "comment",
+  "wrong": [
+   "mention",
+   "remark about of",
+   "state"
+  ],
+  "why": "comment on；mention、state 不接 on。",
+  "zh": ""
+ },
+ {
+  "id": "q299",
+  "cat": "詞彙辨義",
+  "level": 5,
+  "q": "Because the two software platforms are not ___, data must be transferred manually.",
+  "correct": "compatible",
+  "wrong": [
+   "comparable",
+   "competent",
+   "compliant"
+  ],
+  "why": "compatible 相容的。",
+  "zh": ""
+ },
+ {
+  "id": "q300",
+  "cat": "詞彙辨義",
+  "level": 5,
+  "q": "The grant will ___ the institute to hire three additional researchers.",
+  "correct": "allow",
+  "wrong": [
+   "let",
+   "make",
+   "provide"
+  ],
+  "why": "allow + 人 + to V；let、make 後不接 to。",
+  "zh": ""
+ },
+ {
+  "id": "q301",
+  "cat": "詞彙辨義",
+  "level": 5,
+  "q": "Attendance at the trade show exceeded the most ___ projections.",
+  "correct": "optimistic",
+  "wrong": [
+   "optional",
+   "optimal",
+   "optimized"
+  ],
+  "why": "optimistic projections（樂觀預測）。",
+  "zh": ""
+ },
+ {
+  "id": "q302",
+  "cat": "詞彙辨義",
+  "level": 5,
+  "q": "The board's approval is ___ upon a satisfactory environmental review.",
+  "correct": "contingent",
+  "wrong": [
+   "dependable",
+   "relying",
+   "subjective"
+  ],
+  "why": "contingent upon（取決於）。",
+  "zh": ""
+ },
+ {
+  "id": "q303",
+  "cat": "詞彙辨義",
+  "level": 5,
+  "q": "Mr. Abara was asked to ___ the findings into a two-page summary.",
+  "correct": "condense",
+  "wrong": [
+   "compress on",
+   "reduce from",
+   "shorten of"
+  ],
+  "why": "condense A into B（濃縮成）。",
+  "zh": ""
+ },
+ {
+  "id": "q304",
+  "cat": "詞彙辨義",
+  "level": 5,
+  "q": "The manufacturer issued a recall as a ___ measure, although no injuries had been reported.",
+  "correct": "precautionary",
+  "wrong": [
+   "cautious of",
+   "preliminary to",
+   "previous"
+  ],
+  "why": "precautionary measure（預防措施）。",
+  "zh": ""
+ },
+ {
+  "id": "q305",
+  "cat": "詞彙辨義",
+  "level": 5,
+  "q": "Despite initial ___, most employees have come to favor the flexible schedule.",
+  "correct": "reservations",
+  "wrong": [
+   "reserves",
+   "reservoirs",
+   "preservations"
+  ],
+  "why": "have reservations（有疑慮）。",
+  "zh": ""
+ },
+ {
+  "id": "q306",
+  "cat": "詞彙辨義",
+  "level": 5,
+  "q": "The caterer can ___ most dietary requests if notified in advance.",
+  "correct": "accommodate",
+  "wrong": [
+   "accompany",
+   "accumulate",
+   "accomplish"
+  ],
+  "why": "accommodate requests（配合需求）。",
+  "zh": ""
+ },
+ {
+  "id": "q307",
+  "cat": "詞彙辨義",
+  "level": 5,
+  "q": "Travel expenses will be reimbursed only if they are ___ with original receipts.",
+  "correct": "substantiated",
+  "wrong": [
+   "substituted",
+   "subscribed",
+   "sustained"
+  ],
+  "why": "substantiate（證明、佐證）。",
+  "zh": ""
+ },
+ {
+  "id": "q308",
+  "cat": "詞彙辨義",
+  "level": 5,
+  "q": "The new regulation will take effect ___ of whether local offices are prepared.",
+  "correct": "regardless",
+  "wrong": [
+   "despite",
+   "in spite",
+   "no matter"
+  ],
+  "why": "regardless of；despite 不接 of。",
+  "zh": ""
+ },
+ {
+  "id": "q309",
+  "cat": "詞性",
+  "level": 5,
+  "q": "The consultant's report was ___ critical of the firm's inventory practices.",
+  "correct": "sharply",
+  "wrong": [
+   "sharp",
+   "sharpness",
+   "sharpen"
+  ],
+  "why": "副詞修飾形容詞 critical。",
+  "zh": ""
+ },
+ {
+  "id": "q310",
+  "cat": "詞性",
+  "level": 5,
+  "q": "The committee was impressed by the ___ of Ms. Lau's market analysis.",
+  "correct": "thoroughness",
+  "wrong": [
+   "thorough",
+   "thoroughly",
+   "more thorough"
+  ],
+  "why": "the ___ of，需名詞。",
+  "zh": ""
+ },
+ {
+  "id": "q311",
+  "cat": "詞性",
+  "level": 5,
+  "q": "Sales representatives are expected to respond to inquiries in a ___ manner.",
+  "correct": "timely",
+  "wrong": [
+   "time",
+   "timing",
+   "timeliness"
+  ],
+  "why": "timely 是形容詞（及時的）。",
+  "zh": ""
+ },
+ {
+  "id": "q312",
+  "cat": "詞性",
+  "level": 5,
+  "q": "The renovated theater now seats ___ twice as many patrons as before.",
+  "correct": "nearly",
+  "wrong": [
+   "near",
+   "nearby",
+   "nearness"
+  ],
+  "why": "nearly 將近。",
+  "zh": ""
+ },
+ {
+  "id": "q313",
+  "cat": "詞性",
+  "level": 5,
+  "q": "Of the designs submitted, Mr. Ferreira's was by far the most ___.",
+  "correct": "imaginative",
+  "wrong": [
+   "imaginary",
+   "imaginable",
+   "imagination"
+  ],
+  "why": "imaginative 富想像力的；imaginary 虛構的。",
+  "zh": ""
+ },
+ {
+  "id": "q314",
+  "cat": "詞性",
+  "level": 5,
+  "q": "The firm has grown ___ dependent on overseas suppliers.",
+  "correct": "increasingly",
+  "wrong": [
+   "increasing",
+   "increased",
+   "increase"
+  ],
+  "why": "副詞修飾 dependent。",
+  "zh": ""
+ },
+ {
+  "id": "q315",
+  "cat": "詞性",
+  "level": 5,
+  "q": "All proposals will be evaluated ___, regardless of the size of the bidder.",
+  "correct": "impartially",
+  "wrong": [
+   "impartial",
+   "impartiality",
+   "partial"
+  ],
+  "why": "副詞修飾 evaluated。",
+  "zh": ""
+ },
+ {
+  "id": "q316",
+  "cat": "詞性",
+  "level": 5,
+  "q": "The warranty does not cover damage resulting from ___ installation.",
+  "correct": "improper",
+  "wrong": [
+   "improperly",
+   "impropriety of",
+   "improperness to"
+  ],
+  "why": "名詞前用形容詞。",
+  "zh": ""
+ },
+ {
+  "id": "q317",
+  "cat": "介系詞",
+  "level": 5,
+  "q": "___ the exception of the Osaka branch, every office met its quarterly target.",
+  "correct": "With",
+  "wrong": [
+   "By",
+   "For",
+   "On"
+  ],
+  "why": "with the exception of。",
+  "zh": ""
+ },
+ {
+  "id": "q318",
+  "cat": "介系詞",
+  "level": 5,
+  "q": "The invoice must be paid in full ___ receipt of the goods.",
+  "correct": "upon",
+  "wrong": [
+   "while",
+   "into",
+   "toward"
+  ],
+  "why": "upon receipt of（一收到）。",
+  "zh": ""
+ },
+ {
+  "id": "q319",
+  "cat": "介系詞",
+  "level": 5,
+  "q": "The figures in the appendix are ___ par with industry averages.",
+  "correct": "on",
+  "wrong": [
+   "in",
+   "at",
+   "by"
+  ],
+  "why": "on par with（與…同水準）。",
+  "zh": ""
+ },
+ {
+  "id": "q320",
+  "cat": "介系詞",
+  "level": 5,
+  "q": "___ light of recent complaints, the hotel is reviewing its booking procedure.",
+  "correct": "In",
+  "wrong": [
+   "On",
+   "At",
+   "By"
+  ],
+  "why": "in light of（鑑於）。",
+  "zh": ""
+ },
+ {
+  "id": "q321",
+  "cat": "介系詞",
+  "level": 5,
+  "q": "Ms. Novak will serve as acting director ___ a replacement is found.",
+  "correct": "until",
+  "wrong": [
+   "by",
+   "within",
+   "upon"
+  ],
+  "why": "until + 子句。",
+  "zh": ""
+ },
+ {
+  "id": "q322",
+  "cat": "連接詞",
+  "level": 5,
+  "q": "___ the client approve the draft, printing can begin on Monday.",
+  "correct": "Should",
+  "wrong": [
+   "If",
+   "Unless",
+   "Would"
+  ],
+  "why": "倒裝假設：Should the client approve = If the client should approve。",
+  "zh": ""
+ },
+ {
+  "id": "q323",
+  "cat": "連接詞",
+  "level": 5,
+  "q": "The position requires frequent travel, ___ may not suit every applicant.",
+  "correct": "which",
+  "wrong": [
+   "what",
+   "that",
+   "it"
+  ],
+  "why": "非限定 which 指前面整件事。",
+  "zh": ""
+ },
+ {
+  "id": "q324",
+  "cat": "連接詞",
+  "level": 5,
+  "q": "___ impressive the prototype may be, it is too costly to mass-produce.",
+  "correct": "However",
+  "wrong": [
+   "Although",
+   "Despite",
+   "Whatever"
+  ],
+  "why": "However + 形容詞 + 主詞 + may be（無論多麼）。",
+  "zh": ""
+ },
+ {
+  "id": "q325",
+  "cat": "連接詞",
+  "level": 5,
+  "q": "We will proceed with the order ___ the price remains unchanged.",
+  "correct": "as long as",
+  "wrong": [
+   "as well as",
+   "as far as",
+   "as soon"
+  ],
+  "why": "as long as（只要）。",
+  "zh": ""
+ },
+ {
+  "id": "q326",
+  "cat": "連接詞",
+  "level": 5,
+  "q": "Staff may work remotely, ___ they attend the weekly meeting in person.",
+  "correct": "provided",
+  "wrong": [
+   "providing for",
+   "except",
+   "unless"
+  ],
+  "why": "provided (that)（條件是）。",
+  "zh": ""
+ },
+ {
+  "id": "q327",
+  "cat": "時態",
+  "level": 5,
+  "q": "No sooner ___ the doors opened than customers began lining up at the counter.",
+  "correct": "had",
+  "wrong": [
+   "have",
+   "were",
+   "did"
+  ],
+  "why": "No sooner had + S + p.p. than。",
+  "zh": ""
+ },
+ {
+  "id": "q328",
+  "cat": "時態",
+  "level": 5,
+  "q": "The contractor assured us that the work ___ by the end of the month.",
+  "correct": "would be finished",
+  "wrong": [
+   "will finish",
+   "has finished",
+   "is finishing"
+  ],
+  "why": "過去間接引述且被動。",
+  "zh": ""
+ },
+ {
+  "id": "q329",
+  "cat": "時態",
+  "level": 5,
+  "q": "Had the shipment been insured, the company ___ the loss now.",
+  "correct": "would not be absorbing",
+  "wrong": [
+   "will not absorb",
+   "had not absorbed",
+   "does not absorb"
+  ],
+  "why": "混合假設：過去條件、現在結果。",
+  "zh": ""
+ },
+ {
+  "id": "q330",
+  "cat": "假設語氣",
+  "level": 5,
+  "q": "It is essential that each volunteer ___ the orientation before the event.",
+  "correct": "attend",
+  "wrong": [
+   "attends",
+   "attended",
+   "will attend"
+  ],
+  "why": "It is essential that + 原形。",
+  "zh": ""
+ },
+ {
+  "id": "q331",
+  "cat": "倒裝",
+  "level": 5,
+  "q": "Only after reviewing the contract carefully ___ the error.",
+  "correct": "did she notice",
+  "wrong": [
+   "she noticed",
+   "she did notice",
+   "noticed she"
+  ],
+  "why": "Only after 置句首要倒裝。",
+  "zh": ""
+ },
+ {
+  "id": "q332",
+  "cat": "倒裝",
+  "level": 5,
+  "q": "Rarely ___ such a rapid turnaround in the retail sector.",
+  "correct": "have we seen",
+  "wrong": [
+   "we have seen",
+   "we saw",
+   "seen we have"
+  ],
+  "why": "否定副詞置首倒裝。",
+  "zh": ""
+ },
+ {
+  "id": "q333",
+  "cat": "分詞",
+  "level": 5,
+  "q": "___ by the positive response, the company plans to open two more locations.",
+  "correct": "Encouraged",
+  "wrong": [
+   "Encouraging",
+   "Encourage",
+   "Having encouraged"
+  ],
+  "why": "公司「受到鼓舞」，用過去分詞。",
+  "zh": ""
+ },
+ {
+  "id": "q334",
+  "cat": "分詞",
+  "level": 5,
+  "q": "___ completed the certification course, Mr. Oduya is now eligible for promotion.",
+  "correct": "Having",
+  "wrong": [
+   "Being",
+   "Have",
+   "Had"
+  ],
+  "why": "Having + p.p. 表先完成。",
+  "zh": ""
+ },
+ {
+  "id": "q335",
+  "cat": "關係代名詞",
+  "level": 5,
+  "q": "The consultants, most of ___ have worked in banking, will arrive Tuesday.",
+  "correct": "whom",
+  "wrong": [
+   "who",
+   "them",
+   "which"
+  ],
+  "why": "most of whom。",
+  "zh": ""
+ },
+ {
+  "id": "q336",
+  "cat": "常考搭配",
+  "level": 5,
+  "q": "The committee will take your suggestions into ___.",
+  "correct": "account",
+  "wrong": [
+   "regard of",
+   "notice for",
+   "attention"
+  ],
+  "why": "take into account（納入考量）。",
+  "zh": ""
+ },
+ {
+  "id": "q337",
+  "cat": "常考搭配",
+  "level": 5,
+  "q": "The new hires were brought up to ___ on company procedures.",
+  "correct": "speed",
+  "wrong": [
+   "pace of",
+   "rate",
+   "level with"
+  ],
+  "why": "bring up to speed（讓人進入狀況）。",
+  "zh": ""
+ },
+ {
+  "id": "q338",
+  "cat": "常考搭配",
+  "level": 5,
+  "q": "The deadline has been moved up, ___ it necessary to work this weekend.",
+  "correct": "making",
+  "wrong": [
+   "made",
+   "makes",
+   "to be made"
+  ],
+  "why": "分詞構句：making it + 形容詞 + to V。",
+  "zh": ""
+ },
+ {
+  "id": "q339",
+  "cat": "Part 7 閱讀",
+  "level": 5,
+  "q": "What is the main reason for the reconfiguration?",
+  "correct": "Employees from another site need space.",
+  "wrong": [
+   "The third floor was damaged.",
+   "The company is hiring 34 people.",
+   "Staff asked for shared desks."
+  ],
+  "why": "annex 租約不續，員工要搬回主樓。",
+  "zh": "",
+  "passage": "From: Priya Raman, Facilities Director\nTo: Department Managers\nSubject: Third-floor reconfiguration\n\nAs you know, the lease on our annex across the street will not be renewed when it expires in September. The 34 employees now based there will therefore relocate to the main building. Rather than lease space elsewhere, which would cost roughly twice what we currently pay for the annex, we intend to reconfigure the third floor.\n\nThe plan replaces most private offices with shared workstations. I recognize that some of you have reservations. To address them, we will add four small rooms that may be booked for confidential calls. Staff who work remotely three or more days a week will not be assigned a permanent desk.\n\nConstruction is to begin on July 6 and should take six weeks. During that period, third-floor staff will work from the second-floor training center, which means that no training sessions can be held on site. Please reschedule any that you had planned, or arrange for them to take place online."
+ },
+ {
+  "id": "q340",
+  "cat": "Part 7 閱讀",
+  "level": 5,
+  "q": "What is suggested about leasing other space?",
+  "correct": "It would be considerably more expensive.",
+  "wrong": [
+   "It is not available until September.",
+   "It was approved by managers.",
+   "It would take six weeks to arrange."
+  ],
+  "why": "約兩倍費用。",
+  "zh": "",
+  "passage": "From: Priya Raman, Facilities Director\nTo: Department Managers\nSubject: Third-floor reconfiguration\n\nAs you know, the lease on our annex across the street will not be renewed when it expires in September. The 34 employees now based there will therefore relocate to the main building. Rather than lease space elsewhere, which would cost roughly twice what we currently pay for the annex, we intend to reconfigure the third floor.\n\nThe plan replaces most private offices with shared workstations. I recognize that some of you have reservations. To address them, we will add four small rooms that may be booked for confidential calls. Staff who work remotely three or more days a week will not be assigned a permanent desk.\n\nConstruction is to begin on July 6 and should take six weeks. During that period, third-floor staff will work from the second-floor training center, which means that no training sessions can be held on site. Please reschedule any that you had planned, or arrange for them to take place online."
+ },
+ {
+  "id": "q341",
+  "cat": "Part 7 閱讀",
+  "level": 5,
+  "q": "How will concerns about privacy be addressed?",
+  "correct": "By providing bookable rooms",
+  "wrong": [
+   "By keeping all private offices",
+   "By allowing more remote work",
+   "By moving some staff back to the annex"
+  ],
+  "why": "add four small rooms。",
+  "zh": "",
+  "passage": "From: Priya Raman, Facilities Director\nTo: Department Managers\nSubject: Third-floor reconfiguration\n\nAs you know, the lease on our annex across the street will not be renewed when it expires in September. The 34 employees now based there will therefore relocate to the main building. Rather than lease space elsewhere, which would cost roughly twice what we currently pay for the annex, we intend to reconfigure the third floor.\n\nThe plan replaces most private offices with shared workstations. I recognize that some of you have reservations. To address them, we will add four small rooms that may be booked for confidential calls. Staff who work remotely three or more days a week will not be assigned a permanent desk.\n\nConstruction is to begin on July 6 and should take six weeks. During that period, third-floor staff will work from the second-floor training center, which means that no training sessions can be held on site. Please reschedule any that you had planned, or arrange for them to take place online."
+ },
+ {
+  "id": "q342",
+  "cat": "Part 7 閱讀",
+  "level": 5,
+  "q": "What will happen between early July and mid-August?",
+  "correct": "The training center will be unavailable for training.",
+  "wrong": [
+   "The annex lease will expire.",
+   "Third-floor staff will work from home.",
+   "New hires will be trained on site."
+  ],
+  "why": "推論：7/6 起六週，訓練中心被借用。",
+  "zh": "",
+  "passage": "From: Priya Raman, Facilities Director\nTo: Department Managers\nSubject: Third-floor reconfiguration\n\nAs you know, the lease on our annex across the street will not be renewed when it expires in September. The 34 employees now based there will therefore relocate to the main building. Rather than lease space elsewhere, which would cost roughly twice what we currently pay for the annex, we intend to reconfigure the third floor.\n\nThe plan replaces most private offices with shared workstations. I recognize that some of you have reservations. To address them, we will add four small rooms that may be booked for confidential calls. Staff who work remotely three or more days a week will not be assigned a permanent desk.\n\nConstruction is to begin on July 6 and should take six weeks. During that period, third-floor staff will work from the second-floor training center, which means that no training sessions can be held on site. Please reschedule any that you had planned, or arrange for them to take place online."
+ },
+ {
+  "id": "q343",
+  "cat": "Part 7 閱讀",
+  "level": 5,
+  "q": "The word 'reservations' in paragraph 2 is closest in meaning to",
+  "correct": "doubts",
+  "wrong": [
+   "bookings",
+   "savings",
+   "conditions"
+  ],
+  "why": "此處指疑慮，不是預約。",
+  "zh": "",
+  "passage": "From: Priya Raman, Facilities Director\nTo: Department Managers\nSubject: Third-floor reconfiguration\n\nAs you know, the lease on our annex across the street will not be renewed when it expires in September. The 34 employees now based there will therefore relocate to the main building. Rather than lease space elsewhere, which would cost roughly twice what we currently pay for the annex, we intend to reconfigure the third floor.\n\nThe plan replaces most private offices with shared workstations. I recognize that some of you have reservations. To address them, we will add four small rooms that may be booked for confidential calls. Staff who work remotely three or more days a week will not be assigned a permanent desk.\n\nConstruction is to begin on July 6 and should take six weeks. During that period, third-floor staff will work from the second-floor training center, which means that no training sessions can be held on site. Please reschedule any that you had planned, or arrange for them to take place online."
+ },
+ {
+  "id": "q344",
+  "cat": "Part 7 閱讀",
+  "level": 5,
+  "q": "Which room will Greenway Trust most likely rent?",
+  "correct": "Cedar Room",
+  "wrong": [
+   "Maple Room",
+   "Oak Hall",
+   "Two Maple Rooms"
+  ],
+  "why": "45 人超過 20，需 Cedar（60 人）。",
+  "zh": "",
+  "passage": "[Web page]\nCalder Conference Center — Room Rates (per day)\nMaple Room: up to 20 people, $200\nCedar Room: up to 60 people, $450\nOak Hall: up to 200 people, $1,100\nAll rentals include a projector and Internet access. Catering is billed separately at $18 per person. Organizations registered as nonprofits receive 20 percent off room rates (not catering). Cancellations made fewer than 14 days before the event forfeit the $100 deposit.\n\n[E-mail]\nFrom: Owen Brandt, Greenway Trust\nTo: Calder Conference Center\nDate: April 2\nWe are a registered nonprofit planning a volunteer workshop on April 30. We expect about 45 participants and would like lunch provided for everyone. Could you also tell me whether we need to bring our own projector?\n\n[E-mail]\nFrom: Calder Conference Center\nTo: Owen Brandt\nDate: April 3\nThank you, Mr. Brandt. The room suited to your group is free on April 30, and you will not need to bring a projector. I should mention that our kitchen requires a final head count one week before the event."
+ },
+ {
+  "id": "q345",
+  "cat": "Part 7 閱讀",
+  "level": 5,
+  "q": "How much will the room cost Greenway Trust?",
+  "correct": "$360",
+  "wrong": [
+   "$450",
+   "$160",
+   "$880"
+  ],
+  "why": "450 打八折 = 360。",
+  "zh": "",
+  "passage": "[Web page]\nCalder Conference Center — Room Rates (per day)\nMaple Room: up to 20 people, $200\nCedar Room: up to 60 people, $450\nOak Hall: up to 200 people, $1,100\nAll rentals include a projector and Internet access. Catering is billed separately at $18 per person. Organizations registered as nonprofits receive 20 percent off room rates (not catering). Cancellations made fewer than 14 days before the event forfeit the $100 deposit.\n\n[E-mail]\nFrom: Owen Brandt, Greenway Trust\nTo: Calder Conference Center\nDate: April 2\nWe are a registered nonprofit planning a volunteer workshop on April 30. We expect about 45 participants and would like lunch provided for everyone. Could you also tell me whether we need to bring our own projector?\n\n[E-mail]\nFrom: Calder Conference Center\nTo: Owen Brandt\nDate: April 3\nThank you, Mr. Brandt. The room suited to your group is free on April 30, and you will not need to bring a projector. I should mention that our kitchen requires a final head count one week before the event."
+ },
+ {
+  "id": "q346",
+  "cat": "Part 7 閱讀",
+  "level": 5,
+  "q": "Why does Mr. Brandt not need to bring a projector?",
+  "correct": "One is included in the rental.",
+  "wrong": [
+   "The workshop will be online.",
+   "He can rent one for $18.",
+   "Nonprofits receive one as a gift."
+  ],
+  "why": "All rentals include a projector。",
+  "zh": "",
+  "passage": "[Web page]\nCalder Conference Center — Room Rates (per day)\nMaple Room: up to 20 people, $200\nCedar Room: up to 60 people, $450\nOak Hall: up to 200 people, $1,100\nAll rentals include a projector and Internet access. Catering is billed separately at $18 per person. Organizations registered as nonprofits receive 20 percent off room rates (not catering). Cancellations made fewer than 14 days before the event forfeit the $100 deposit.\n\n[E-mail]\nFrom: Owen Brandt, Greenway Trust\nTo: Calder Conference Center\nDate: April 2\nWe are a registered nonprofit planning a volunteer workshop on April 30. We expect about 45 participants and would like lunch provided for everyone. Could you also tell me whether we need to bring our own projector?\n\n[E-mail]\nFrom: Calder Conference Center\nTo: Owen Brandt\nDate: April 3\nThank you, Mr. Brandt. The room suited to your group is free on April 30, and you will not need to bring a projector. I should mention that our kitchen requires a final head count one week before the event."
+ },
+ {
+  "id": "q347",
+  "cat": "Part 7 閱讀",
+  "level": 5,
+  "q": "By what date should Mr. Brandt give the final number of participants?",
+  "correct": "April 23",
+  "wrong": [
+   "April 16",
+   "April 3",
+   "April 30"
+  ],
+  "why": "活動前一週。",
+  "zh": "",
+  "passage": "[Web page]\nCalder Conference Center — Room Rates (per day)\nMaple Room: up to 20 people, $200\nCedar Room: up to 60 people, $450\nOak Hall: up to 200 people, $1,100\nAll rentals include a projector and Internet access. Catering is billed separately at $18 per person. Organizations registered as nonprofits receive 20 percent off room rates (not catering). Cancellations made fewer than 14 days before the event forfeit the $100 deposit.\n\n[E-mail]\nFrom: Owen Brandt, Greenway Trust\nTo: Calder Conference Center\nDate: April 2\nWe are a registered nonprofit planning a volunteer workshop on April 30. We expect about 45 participants and would like lunch provided for everyone. Could you also tell me whether we need to bring our own projector?\n\n[E-mail]\nFrom: Calder Conference Center\nTo: Owen Brandt\nDate: April 3\nThank you, Mr. Brandt. The room suited to your group is free on April 30, and you will not need to bring a projector. I should mention that our kitchen requires a final head count one week before the event."
+ },
+ {
+  "id": "q348",
+  "cat": "Part 7 閱讀",
+  "level": 5,
+  "q": "If Greenway Trust canceled on April 20, what would happen?",
+  "correct": "It would lose its deposit.",
+  "wrong": [
+   "It would pay the full room rate.",
+   "It would receive a 20 percent refund.",
+   "It would pay only for catering."
+  ],
+  "why": "距活動 10 天，少於 14 天。",
+  "zh": "",
+  "passage": "[Web page]\nCalder Conference Center — Room Rates (per day)\nMaple Room: up to 20 people, $200\nCedar Room: up to 60 people, $450\nOak Hall: up to 200 people, $1,100\nAll rentals include a projector and Internet access. Catering is billed separately at $18 per person. Organizations registered as nonprofits receive 20 percent off room rates (not catering). Cancellations made fewer than 14 days before the event forfeit the $100 deposit.\n\n[E-mail]\nFrom: Owen Brandt, Greenway Trust\nTo: Calder Conference Center\nDate: April 2\nWe are a registered nonprofit planning a volunteer workshop on April 30. We expect about 45 participants and would like lunch provided for everyone. Could you also tell me whether we need to bring our own projector?\n\n[E-mail]\nFrom: Calder Conference Center\nTo: Owen Brandt\nDate: April 3\nThank you, Mr. Brandt. The room suited to your group is free on April 30, and you will not need to bring a projector. I should mention that our kitchen requires a final head count one week before the event."
  }
 ]
