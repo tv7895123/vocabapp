@@ -16,7 +16,7 @@
 body{background:var(--bg);color:var(--fg);font:16px/1.7 system-ui,"Noto Sans TC",sans-serif}
 main{max-width:40rem;margin:auto;padding-block:16px 40px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 h1{font-size:1.4rem;margin:0 0 12px}h2{font-size:1.05rem;margin:0 0 6px}
-nav{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-bottom:14px}
+nav{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:14px}
 button,select{font:inherit;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:9px 6px;cursor:pointer}
 button:focus-visible,select:focus-visible{outline:3px solid var(--acc)}
 button.pri,nav button[aria-current="true"]{background:var(--acc);color:var(--onacc);border-color:var(--acc)}
@@ -44,9 +44,9 @@ const save=()=>{try{localStorage.setItem('toeic',JSON.stringify(S))}catch(e){}};
 const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
 const el=(t,props={},...kids)=>{const e=Object.assign(document.createElement(t),props);e.append(...kids);return e};
 const speak=t=>{if(!window.speechSynthesis)return;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=.9;speechSynthesis.speak(u)};
-const TABS={mock:'模擬考',grammar:'文法題',words:'單字',wrong:'錯題本',tips:'考點'};
-function go(t){clearInterval(timer);tab=t;$('#nav').replaceChildren(...Object.entries(TABS).map(([k,v])=>{const b=el('button',{textContent:v+(k==='wrong'?` ${Object.keys(S.wrong).length}`:''),onclick:()=>go(k)});b.setAttribute('aria-current',k===tab);return b}));
-({mock:mockPage,grammar:setup,words:wordSetup,wrong:wrongPage,tips})[t]()}
+const TABS={mock:'模擬考',listen:'聽力',grammar:'文法題',words:'單字',wrong:'錯題本',tips:'考點'};
+function go(t){clearInterval(timer);stopAudio();tab=t;$('#nav').replaceChildren(...Object.entries(TABS).map(([k,v])=>{const b=el('button',{textContent:v+(k==='wrong'?` ${Object.keys(S.wrong).length}`:''),onclick:()=>go(k)});b.setAttribute('aria-current',k===tab);return b}));
+({listen:listenPage,mock:mockPage,grammar:setup,words:wordSetup,wrong:wrongPage,tips})[t]()}
 
 function select(opts){return el('select',{},...opts.map(([v,t])=>el('option',{value:v,textContent:t})))}
 function setup(){
@@ -154,6 +154,52 @@ function mockResult(ans){
       el('p',{textContent:q.say||q.q}),el('div',{textContent:`你的答案：${ans[k]??'未作答'}`}),el('div',{textContent:`正確答案：${q.correct}`}),el('div',{className:'mut',textContent:q.why}))));
   scrollTo(0,0);
 }
+let L={p2:[],sets:[]},rate=.9;
+const stopAudio=()=>{window.speechSynthesis&&speechSynthesis.cancel()};
+function play(lines){
+  if(!window.speechSynthesis)return false;stopAudio();
+  const v=speechSynthesis.getVoices().filter(x=>/^en[-_]/i.test(x.lang));
+  lines.forEach(([who,text])=>{const u=new SpeechSynthesisUtterance(text),man=who==='M';u.lang='en-US';u.rate=rate;u.pitch=man?.8:1.15;if(v.length)u.voice=v[man&&v.length>1?1:0];speechSynthesis.speak(u)});
+  return true;
+}
+function playButton(lines){const b=el('button',{className:'pri',textContent:'🔊 播放',onclick:()=>{if(play(lines))b.textContent='🔊 再聽一次';else b.textContent='這個瀏覽器無法播放語音，請改用 Chrome 或 Safari'}});return b}
+function listenPage(){
+  const speed=select([[.75,'慢速'],[.9,'稍慢'],[1,'正常']]);speed.value=rate;speed.onchange=()=>rate=+speed.value;
+  const start=(t,d,fn)=>el('div',{className:'card'},el('h2',{textContent:t}),el('p',{className:'mut',textContent:d}),el('button',{className:'pri',textContent:'開始',onclick:fn}));
+  const sets=p=>()=>listenRun(shuffle(L.sets.filter(x=>x.part===p)).slice(0,2));
+  view.replaceChildren(el('div',{className:'card row'},el('span',{textContent:'播放速度'}),speed),
+    start('Part 2 應答問題',`聽問句和三個回應，選最適合的。題庫 ${L.p2.length} 題，每回 10 題。`,()=>listenRun(shuffle(L.p2).slice(0,10).map(x=>({part:2,qs:[x]})))),
+    start('Part 3 簡短對話',`兩人對話，每段 3 題。題庫 ${L.sets.filter(x=>x.part===3).length} 段，每回 2 段。`,sets(3)),
+    start('Part 4 簡短獨白',`廣播、留言、公告，每段 3 題。題庫 ${L.sets.filter(x=>x.part===4).length} 段，每回 2 段。`,sets(4)));
+}
+function listenRun(list){
+  let i=0,score=0;const total=list.reduce((n,x)=>n+x.qs.length,0);
+  const show=()=>{
+    stopAudio();
+    if(i>=list.length){view.replaceChildren(el('div',{className:'card'},el('h2',{textContent:`完成！答對 ${score} / ${total}`}),el('button',{className:'pri',textContent:'回聽力首頁',onclick:listenPage})));return}
+    const it=list[i],two=it.part===2,qs=it.qs.map(q=>({...q,options:shuffle([q.correct,...q.wrong])})),picked=[];
+    const lines=two?[['W',qs[0].q],...qs[0].options.map((o,k)=>['M','ABC'[k]+'. '+o])]:it.script;
+    const card=el('div',{className:'card'},el('div',{className:'mut',textContent:`Part ${it.part}　第 ${i+1} / ${list.length} ${two?'題':'段'}`}),el('p',{},playButton(lines)));
+    const reveal=()=>{
+      let right=0;
+      boxes.forEach((box,k)=>[...box.children].forEach((b,j)=>{const o=qs[k].options[j];b.disabled=true;if(two)b.textContent=`${'ABC'[j]}. ${o}`;
+        if(o===qs[k].correct){b.className='ok';b.append(' ✓')}else if(j===picked[k]){b.className='no';b.append(' ✗')}}));
+      qs.forEach((q,k)=>{if(q.options[picked[k]]===q.correct)right++});
+      score+=right;S.done+=qs.length;S.right+=right;save();
+      const script=two?[qs[0].q]:it.script.map(([w,t])=>`${w==='M'?'男':'女'}：${t}`);
+      card.append(el('div',{className:'why'},el('b',{textContent:`答對 ${right} / ${qs.length}`}),el('p',{className:'mut',textContent:'聽力原文'}),...script.map(t=>el('div',{textContent:t})),
+        el('p',{},el('button',{className:'pri',textContent:i+1<list.length?'下一題':'看結果',onclick:()=>{i++;show();scrollTo(0,0)}}))));
+    };
+    const boxes=qs.map((q,k)=>{
+      const box=el('div',{className:'opts'});
+      q.options.forEach((o,j)=>box.append(el('button',{textContent:two?'ABC'[j]:o,onclick:()=>{picked[k]=j;[...box.children].forEach((b,n)=>b.className=n===j?'sel':'');if(qs.every((_,n)=>picked[n]!==undefined))reveal()}})));
+      card.append(el('p',{className:'q',textContent:two?'選出最適合的回應':`${k+1}. ${q.q}`}),box);
+      return box;
+    });
+    view.replaceChildren(card,el('button',{textContent:'結束本回',onclick:()=>{stopAudio();listenPage()}}));
+  };
+  show();
+}
 const TIPS=[
 ['先看空格前後，再看選項','四個選項是同一字根（success / succeed / successful）就是詞性題，通常不用讀完整句。'],
 ['詞性位置','冠詞或所有格後接名詞；名詞前接形容詞；修飾動詞、形容詞用副詞。'],
@@ -163,8 +209,8 @@ const TIPS=[
 ['備考順序（300–400 到 650）','先穩住基礎文法和高頻單字，再練 Part 2、5，接著 Part 3、4、7。聽力占一半分數，建議每天聽一點英文。']];
 function tips(){view.replaceChildren(...TIPS.map(([h,p])=>el('div',{className:'card'},el('h2',{textContent:h}),el('div',{textContent:p}))))}
 
-Promise.all(['questions.json','words.json','mock.json'].map(f=>fetch(f,{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()})))
- .then(([q,w,m])=>{Q=q;W=w;M=m;go('mock')}).catch(()=>view.textContent='題庫載入失敗，請重新整理頁面。');
+Promise.all(['questions.json','words.json','mock.json','listening.json'].map(f=>fetch(f,{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()})))
+ .then(([q,w,m,l])=>{Q=q;W=w;M=m;L=l;go('mock')}).catch(()=>view.textContent='題庫載入失敗，請重新整理頁面。');
 </script>
 </body>
 </html>

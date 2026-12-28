@@ -1,0 +1,818 @@
+{
+ "p2": [
+  {
+   "q": "When is the report due?",
+   "correct": "By Friday afternoon.",
+   "wrong": [
+    "In the blue folder.",
+    "Yes, I reported it."
+   ]
+  },
+  {
+   "q": "Where can I park my car?",
+   "correct": "There's a lot behind the building.",
+   "wrong": [
+    "It's a new car.",
+    "For two hours."
+   ]
+  },
+  {
+   "q": "Who approved the budget?",
+   "correct": "I think Ms. Grant did.",
+   "wrong": [
+    "About ten thousand dollars.",
+    "Yes, it was improved."
+   ]
+  },
+  {
+   "q": "Why is the store closed today?",
+   "correct": "They're taking inventory.",
+   "wrong": [
+    "It's close to the station.",
+    "At nine o'clock."
+   ]
+  },
+  {
+   "q": "What time does the bank open?",
+   "correct": "At nine, I believe.",
+   "wrong": [
+    "On Main Street.",
+    "I opened an account."
+   ]
+  },
+  {
+   "q": "How much is the monthly fee?",
+   "correct": "Thirty dollars.",
+   "wrong": [
+    "Once a month.",
+    "I feel fine, thanks."
+   ]
+  },
+  {
+   "q": "How do I get to the airport?",
+   "correct": "Take the number 5 bus.",
+   "wrong": [
+    "At gate eight.",
+    "I got it yesterday."
+   ]
+  },
+  {
+   "q": "Which printer should I use?",
+   "correct": "The one near the window.",
+   "wrong": [
+    "I printed it already.",
+    "It's in color, isn't he?"
+   ]
+  },
+  {
+   "q": "Can you help me move these boxes?",
+   "correct": "Sure, just a moment.",
+   "wrong": [
+    "I moved last year.",
+    "They're made of paper."
+   ]
+  },
+  {
+   "q": "Would you like to join us for lunch?",
+   "correct": "I'd love to, thank you.",
+   "wrong": [
+    "The lunch was on Monday.",
+    "He joined in May."
+   ]
+  },
+  {
+   "q": "Did you call the supplier?",
+   "correct": "Not yet, I'll do it now.",
+   "wrong": [
+    "The supplies are cheap.",
+    "My name is Paul."
+   ]
+  },
+  {
+   "q": "Are you going to the seminar?",
+   "correct": "No, I have a client meeting.",
+   "wrong": [
+    "The seminar was long, isn't it?",
+    "I'm going to be fine tomorrow, sir."
+   ]
+  },
+  {
+   "q": "Hasn't the package arrived?",
+   "correct": "It's coming this afternoon.",
+   "wrong": [
+    "I packed it myself.",
+    "At the post office counter, please."
+   ]
+  },
+  {
+   "q": "You've met the new director, haven't you?",
+   "correct": "Yes, we had coffee yesterday.",
+   "wrong": [
+    "The directions were clear.",
+    "It's a new meter."
+   ]
+  },
+  {
+   "q": "Should I send this by e-mail or by fax?",
+   "correct": "E-mail would be better.",
+   "wrong": [
+    "Yes, you should.",
+    "I sent him home."
+   ]
+  },
+  {
+   "q": "Do you want the window seat or the aisle seat?",
+   "correct": "Either one is fine.",
+   "wrong": [
+    "Yes, I do.",
+    "The window is broken."
+   ]
+  },
+  {
+   "q": "Where did you put the contracts?",
+   "correct": "They're on your desk.",
+   "wrong": [
+    "We signed in March.",
+    "For two years."
+   ]
+  },
+  {
+   "q": "Who's going to train the new employees?",
+   "correct": "Mr. Ito volunteered.",
+   "wrong": [
+    "The train leaves at six.",
+    "Three new people."
+   ]
+  },
+  {
+   "q": "When will the elevator be repaired?",
+   "correct": "The technician is coming tomorrow.",
+   "wrong": [
+    "On the third floor.",
+    "Yes, I took the stairs."
+   ]
+  },
+  {
+   "q": "Why don't we take a short break?",
+   "correct": "Good idea. I could use one.",
+   "wrong": [
+    "Because it's broken.",
+    "I took the photo."
+   ]
+  },
+  {
+   "q": "How was your business trip?",
+   "correct": "It went very well.",
+   "wrong": [
+    "By airplane.",
+    "Next Tuesday."
+   ]
+  },
+  {
+   "q": "Isn't the meeting in Room B?",
+   "correct": "No, it was moved to Room D.",
+   "wrong": [
+    "I met her there once, didn't he?",
+    "Ten people."
+   ]
+  },
+  {
+   "q": "Could you tell me where the restroom is?",
+   "correct": "Down the hall on your left.",
+   "wrong": [
+    "I'll take a rest.",
+    "Yes, I told him."
+   ]
+  },
+  {
+   "q": "What did you think of the presentation?",
+   "correct": "It was very informative.",
+   "wrong": [
+    "At the conference center.",
+    "I think it's Friday."
+   ]
+  },
+  {
+   "q": "The air conditioner isn't working.",
+   "correct": "I'll call maintenance.",
+   "wrong": [
+    "I'm working late.",
+    "It's in good condition, thank her."
+   ]
+  },
+  {
+   "q": "Who should I give this form to?",
+   "correct": "The receptionist will take it.",
+   "wrong": [
+    "It's a formal event.",
+    "By next week."
+   ]
+  }
+ ],
+ "sets": [
+  {
+   "part": 3,
+   "script": [
+    [
+     "W",
+     "Hi, Tom. Did you book the room for Thursday's training?"
+    ],
+    [
+     "M",
+     "I tried, but the large conference room is already taken until noon."
+    ],
+    [
+     "W",
+     "Then let's hold the session at two o'clock instead."
+    ],
+    [
+     "M",
+     "Fine. I'll send everyone an e-mail with the new time."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What are the speakers discussing?",
+     "correct": "A training session",
+     "wrong": [
+      "A job interview",
+      "A sales trip",
+      "A new computer"
+     ]
+    },
+    {
+     "q": "What is the problem?",
+     "correct": "A room is not available.",
+     "wrong": [
+      "A trainer is sick.",
+      "An e-mail was lost.",
+      "A computer is broken."
+     ]
+    },
+    {
+     "q": "What will the man do next?",
+     "correct": "Send an e-mail",
+     "wrong": [
+      "Buy lunch",
+      "Cancel the session",
+      "Call a hotel"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "script": [
+    [
+     "M",
+     "Excuse me, I bought this blender here last week, but it doesn't turn on."
+    ],
+    [
+     "W",
+     "I'm sorry about that. Do you have your receipt?"
+    ],
+    [
+     "M",
+     "Yes, here it is. Could I get a refund?"
+    ],
+    [
+     "W",
+     "Certainly. Or we can exchange it for a new one right now."
+    ],
+    [
+     "M",
+     "I'd prefer a new one, please."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Where most likely are the speakers?",
+     "correct": "In a store",
+     "wrong": [
+      "In a restaurant",
+      "In a factory",
+      "At a bank"
+     ]
+    },
+    {
+     "q": "What is wrong with the item?",
+     "correct": "It does not work.",
+     "wrong": [
+      "It is the wrong color.",
+      "It is too large.",
+      "A part is missing."
+     ]
+    },
+    {
+     "q": "What does the man choose to do?",
+     "correct": "Exchange the item",
+     "wrong": [
+      "Get his money back",
+      "Repair it himself",
+      "Come back next week"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "script": [
+    [
+     "W",
+     "Daniel, the client from Osaka will arrive at eleven instead of nine."
+    ],
+    [
+     "M",
+     "Oh, good. That gives me time to finish the sales charts."
+    ],
+    [
+     "W",
+     "Could you also reserve a table for lunch? There will be four of us."
+    ],
+    [
+     "M",
+     "Sure. I'll try the Italian place across the street."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What has changed?",
+     "correct": "A client's arrival time",
+     "wrong": [
+      "A lunch menu",
+      "A sales target",
+      "An office address"
+     ]
+    },
+    {
+     "q": "What is the man working on?",
+     "correct": "Some charts",
+     "wrong": [
+      "A contract",
+      "A travel request",
+      "A product sample"
+     ]
+    },
+    {
+     "q": "What is the man asked to do?",
+     "correct": "Make a lunch reservation",
+     "wrong": [
+      "Meet a train",
+      "Print tickets",
+      "Order office supplies"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "script": [
+    [
+     "M",
+     "Have you seen the schedule for the office renovation?"
+    ],
+    [
+     "W",
+     "Yes. Our floor will be painted this weekend."
+    ],
+    [
+     "M",
+     "Do we need to do anything before then?"
+    ],
+    [
+     "W",
+     "We're supposed to cover our computers and clear off our desks by five on Friday."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What are the speakers talking about?",
+     "correct": "Renovation work",
+     "wrong": [
+      "A weekend trip",
+      "A new hire",
+      "A software update"
+     ]
+    },
+    {
+     "q": "When will their floor be painted?",
+     "correct": "This weekend",
+     "wrong": [
+      "On Friday morning",
+      "Next month",
+      "Tonight"
+     ]
+    },
+    {
+     "q": "What must employees do by Friday at five?",
+     "correct": "Clear their desks",
+     "wrong": [
+      "Submit a report",
+      "Move to another city",
+      "Return their computers"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "script": [
+    [
+     "W",
+     "Hello, I'm calling about the apartment you advertised on Green Street."
+    ],
+    [
+     "M",
+     "Yes, it's still available. It has two bedrooms and is close to the subway."
+    ],
+    [
+     "W",
+     "Does the rent include utilities?"
+    ],
+    [
+     "M",
+     "Water is included, but electricity is not."
+    ],
+    [
+     "W",
+     "I see. Could I look at it on Saturday morning?"
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Why is the woman calling?",
+     "correct": "To ask about an apartment",
+     "wrong": [
+      "To report a broken light",
+      "To order water",
+      "To buy a subway pass"
+     ]
+    },
+    {
+     "q": "What is included in the rent?",
+     "correct": "Water",
+     "wrong": [
+      "Electricity",
+      "Furniture",
+      "Parking"
+     ]
+    },
+    {
+     "q": "What does the woman want to do on Saturday?",
+     "correct": "View the property",
+     "wrong": [
+      "Sign the lease",
+      "Move in",
+      "Pay the rent"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "script": [
+    [
+     "M",
+     "Lisa, the projector in the meeting room won't connect to my laptop."
+    ],
+    [
+     "W",
+     "Did you try a different cable?"
+    ],
+    [
+     "M",
+     "I did, but nothing changed. My presentation starts in twenty minutes."
+    ],
+    [
+     "W",
+     "Use mine, then. It worked with that projector this morning."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What is the man's problem?",
+     "correct": "He cannot use a projector with his computer.",
+     "wrong": [
+      "He lost his presentation.",
+      "He is late for a train.",
+      "He forgot a meeting."
+     ]
+    },
+    {
+     "q": "What has the man already tried?",
+     "correct": "Changing a cable",
+     "wrong": [
+      "Restarting the office",
+      "Calling a client",
+      "Printing handouts"
+     ]
+    },
+    {
+     "q": "What does the woman offer?",
+     "correct": "To lend her laptop",
+     "wrong": [
+      "To give the presentation",
+      "To buy a projector",
+      "To delay the meeting"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "script": [
+    [
+     "W",
+     "Attention, shoppers. Our store will be closing in fifteen minutes."
+    ],
+    [
+     "W",
+     "Please take your final purchases to the registers at the front."
+    ],
+    [
+     "W",
+     "Don't forget that tomorrow all kitchen items will be twenty percent off."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Where is the announcement being made?",
+     "correct": "At a store",
+     "wrong": [
+      "At an airport",
+      "At a library",
+      "At a theater"
+     ]
+    },
+    {
+     "q": "What are listeners asked to do?",
+     "correct": "Go to the registers",
+     "wrong": [
+      "Leave their bags",
+      "Wait outside",
+      "Fill out a form"
+     ]
+    },
+    {
+     "q": "What will happen tomorrow?",
+     "correct": "Some items will be discounted.",
+     "wrong": [
+      "The store will be closed.",
+      "A new branch will open.",
+      "Free food will be served."
+     ]
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "script": [
+    [
+     "M",
+     "Good morning. This is a message for Ms. Rivera."
+    ],
+    [
+     "M",
+     "This is Dr. Lee's dental office. The doctor has to attend a conference on Wednesday,"
+    ],
+    [
+     "M",
+     "so we need to move your appointment. We have openings on Thursday at ten or Friday at three."
+    ],
+    [
+     "M",
+     "Please call us back before five today."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Who most likely is the speaker?",
+     "correct": "An employee at a dental office",
+     "wrong": [
+      "A conference organizer",
+      "A travel agent",
+      "A delivery driver"
+     ]
+    },
+    {
+     "q": "Why must the appointment be changed?",
+     "correct": "The doctor will be away.",
+     "wrong": [
+      "The office is being painted.",
+      "The patient is ill.",
+      "Equipment is broken."
+     ]
+    },
+    {
+     "q": "What is the listener asked to do?",
+     "correct": "Return the call today",
+     "wrong": [
+      "Visit on Wednesday",
+      "Send a payment",
+      "Bring an old record"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "script": [
+    [
+     "W",
+     "Welcome aboard Flight 208 to Singapore."
+    ],
+    [
+     "W",
+     "Our departure will be delayed by about thirty minutes because of heavy rain."
+    ],
+    [
+     "W",
+     "While we wait, the crew will serve water and juice."
+    ],
+    [
+     "W",
+     "Please remain seated with your seat belts fastened."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Where are the listeners?",
+     "correct": "On an airplane",
+     "wrong": [
+      "On a tour bus",
+      "In a hotel",
+      "On a ferry"
+     ]
+    },
+    {
+     "q": "What has caused the delay?",
+     "correct": "Bad weather",
+     "wrong": [
+      "A late crew",
+      "A mechanical problem",
+      "Heavy traffic"
+     ]
+    },
+    {
+     "q": "What will the crew do?",
+     "correct": "Serve drinks",
+     "wrong": [
+      "Check tickets",
+      "Show a movie",
+      "Collect luggage"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "script": [
+    [
+     "M",
+     "Before we begin today's staff meeting, I have some good news."
+    ],
+    [
+     "M",
+     "Our online sales rose eighteen percent last quarter."
+    ],
+    [
+     "M",
+     "To handle the extra orders, we will hire five more warehouse workers next month."
+    ],
+    [
+     "M",
+     "If you know someone who might be interested, please tell the personnel office."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What is the good news?",
+     "correct": "Online sales have increased.",
+     "wrong": [
+      "Salaries will double.",
+      "A warehouse was sold.",
+      "The meeting is canceled."
+     ]
+    },
+    {
+     "q": "What will the company do next month?",
+     "correct": "Hire more workers",
+     "wrong": [
+      "Close a website",
+      "Move its office",
+      "Lower its prices"
+     ]
+    },
+    {
+     "q": "What are listeners asked to do?",
+     "correct": "Recommend possible applicants",
+     "wrong": [
+      "Work on weekends",
+      "Pack orders today",
+      "Complete a survey"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "script": [
+    [
+     "W",
+     "You're listening to City Radio traffic news."
+    ],
+    [
+     "W",
+     "The Harbor Bridge is closed this morning for emergency repairs."
+    ],
+    [
+     "W",
+     "Drivers should use the North Tunnel instead, and expect delays of up to twenty minutes."
+    ],
+    [
+     "W",
+     "We'll have another update at nine o'clock."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What is closed?",
+     "correct": "A bridge",
+     "wrong": [
+      "A tunnel",
+      "An airport",
+      "A train station"
+     ]
+    },
+    {
+     "q": "What are drivers advised to do?",
+     "correct": "Take a different route",
+     "wrong": [
+      "Leave their cars at home",
+      "Drive after noon",
+      "Call the radio station"
+     ]
+    },
+    {
+     "q": "When will there be another update?",
+     "correct": "At nine o'clock",
+     "wrong": [
+      "In twenty minutes",
+      "At noon",
+      "Tomorrow morning"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "script": [
+    [
+     "M",
+     "Thank you for calling Parkside Fitness."
+    ],
+    [
+     "M",
+     "Our hours are six a.m. to ten p.m. on weekdays and eight to six on weekends."
+    ],
+    [
+     "M",
+     "This month, new members pay no joining fee."
+    ],
+    [
+     "M",
+     "To speak with a staff member, please press one."
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What kind of business is this?",
+     "correct": "A fitness center",
+     "wrong": [
+      "A car park",
+      "A hotel",
+      "A medical clinic"
+     ]
+    },
+    {
+     "q": "What is offered this month?",
+     "correct": "No joining fee",
+     "wrong": [
+      "A free uniform",
+      "Longer weekend hours",
+      "A second membership"
+     ]
+    },
+    {
+     "q": "Why would a caller press one?",
+     "correct": "To talk to an employee",
+     "wrong": [
+      "To hear the hours again",
+      "To cancel a membership",
+      "To leave the building"
+     ]
+    }
+   ]
+  }
+ ]
+}
