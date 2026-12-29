@@ -51,7 +51,7 @@ function go(t){clearInterval(timer);stopAudio();tab=t;$('#nav').replaceChildren(
 function select(opts){return el('select',{},...opts.map(([v,t])=>el('option',{value:v,textContent:t})))}
 function setup(){
   const cat=select([['','Part 5 全部考點'],...[...new Set(Q.map(q=>q.cat))].map(c=>[c,c])]);
-  const lv=select([['','全部難度'],[1,'基礎'],[2,'中級'],[3,'進階'],[4,'實戰'],[5,'挑戰']]);
+  const lv=select([['','全部難度'],[2,'中級'],[3,'進階'],[4,'實戰'],[5,'挑戰']]);
   const n=select([[10,'10 題'],[20,'20 題'],[999,'全部']]);
   view.replaceChildren(el('div',{className:'card'},el('h2',{textContent:'閱讀 Part 5、6、7'}),
     el('p',{className:'mut',textContent:`題庫 ${Q.length} 題。「實戰」最接近考試難度；Part 6、7 請在考點選擇，會以整篇文章為單位隨機出題。累計作答 ${S.done} 題，答對率 ${S.done?Math.round(S.right/S.done*100):0}%。`}),
