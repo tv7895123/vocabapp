@@ -4926,5 +4926,1040 @@
   "why": "距活動 10 天，少於 14 天。",
   "zh": "",
   "passage": "[Web page]\nCalder Conference Center — Room Rates (per day)\nMaple Room: up to 20 people, $200\nCedar Room: up to 60 people, $450\nOak Hall: up to 200 people, $1,100\nAll rentals include a projector and Internet access. Catering is billed separately at $18 per person. Organizations registered as nonprofits receive 20 percent off room rates (not catering). Cancellations made fewer than 14 days before the event forfeit the $100 deposit.\n\n[E-mail]\nFrom: Owen Brandt, Greenway Trust\nTo: Calder Conference Center\nDate: April 2\nWe are a registered nonprofit planning a volunteer workshop on April 30. We expect about 45 participants and would like lunch provided for everyone. Could you also tell me whether we need to bring our own projector?\n\n[E-mail]\nFrom: Calder Conference Center\nTo: Owen Brandt\nDate: April 3\nThank you, Mr. Brandt. The room suited to your group is free on April 30, and you will not need to bring a projector. I should mention that our kitchen requires a final head count one week before the event."
+ },
+ {
+  "id": "q349",
+  "cat": "詞彙辨義",
+  "level": 5,
+  "q": "Although the two candidates have comparable credentials, Ms. Varga's experience in overseas markets gives her a ___ advantage over her competitor.",
+  "correct": "distinct",
+  "wrong": [
+   "distinctive",
+   "distinguished",
+   "distant"
+  ],
+  "why": "a distinct advantage（明顯優勢）；distinctive 是「有特色的」。",
+  "zh": ""
+ },
+ {
+  "id": "q350",
+  "cat": "詞彙辨義",
+  "level": 5,
+  "q": "The revised guidelines are intended to ___, rather than replace, the procedures already described in the employee handbook.",
+  "correct": "supplement",
+  "wrong": [
+   "substitute",
+   "suppress",
+   "surpass"
+  ],
+  "why": "supplement 補充，與 replace 對比。",
+  "zh": ""
+ },
+ {
+  "id": "q351",
+  "cat": "詞彙辨義",
+  "level": 5,
+  "q": "Because the figures released this morning are only ___, they may be adjusted once the final audit is complete.",
+  "correct": "preliminary",
+  "wrong": [
+   "preventive",
+   "preferential",
+   "prospective"
+  ],
+  "why": "preliminary figures（初步數字）。",
+  "zh": ""
+ },
+ {
+  "id": "q352",
+  "cat": "詞彙辨義",
+  "level": 5,
+  "q": "Tenants who fail to give sixty days' notice before vacating the premises may ___ part of their security deposit.",
+  "correct": "forfeit",
+  "wrong": [
+   "forgo of",
+   "forbid",
+   "forecast"
+  ],
+  "why": "forfeit（被沒收）。",
+  "zh": ""
+ },
+ {
+  "id": "q353",
+  "cat": "詞彙辨義",
+  "level": 5,
+  "q": "The engineers have yet to determine what caused the assembly line to malfunction, but they have ruled ___ operator error.",
+  "correct": "out",
+  "wrong": [
+   "off",
+   "over",
+   "away"
+  ],
+  "why": "rule out（排除）。",
+  "zh": ""
+ },
+ {
+  "id": "q354",
+  "cat": "詞彙辨義",
+  "level": 5,
+  "q": "Given the ___ of the matter, the director asked that every department head respond before the close of business today.",
+  "correct": "urgency",
+  "wrong": [
+   "emergency of",
+   "agency",
+   "insurgency"
+  ],
+  "why": "the urgency of the matter（事情的急迫性）。",
+  "zh": ""
+ },
+ {
+  "id": "q355",
+  "cat": "詞彙辨義",
+  "level": 5,
+  "q": "Participants are reminded that any information shared during the focus group must be kept in strict ___.",
+  "correct": "confidence",
+  "wrong": [
+   "confidant",
+   "confident",
+   "confidently"
+  ],
+  "why": "in strict confidence（嚴格保密）。",
+  "zh": ""
+ },
+ {
+  "id": "q356",
+  "cat": "詞彙辨義",
+  "level": 5,
+  "q": "The firm's decision to ___ its least profitable division freed up capital for research.",
+  "correct": "divest itself of",
+  "wrong": [
+   "dispose",
+   "discharge from",
+   "disclose"
+  ],
+  "why": "divest oneself of（出脫、剝離）。",
+  "zh": ""
+ },
+ {
+  "id": "q357",
+  "cat": "詞彙辨義",
+  "level": 5,
+  "q": "Ms. Reinholt's proposal was well received, ___ a few members questioned whether the timeline was realistic.",
+  "correct": "although",
+  "wrong": [
+   "despite",
+   "during",
+   "nevertheless"
+  ],
+  "why": "後接子句表讓步。",
+  "zh": ""
+ },
+ {
+  "id": "q358",
+  "cat": "詞彙辨義",
+  "level": 5,
+  "q": "The museum will close its east wing for six months to ___ the installation of a new climate-control system.",
+  "correct": "facilitate",
+  "wrong": [
+   "enable to",
+   "let",
+   "assist with to"
+  ],
+  "why": "facilitate + 名詞（使便利）。",
+  "zh": ""
+ },
+ {
+  "id": "q359",
+  "cat": "詞彙辨義",
+  "level": 5,
+  "q": "Customers have responded so ___ to the trial program that management plans to make it permanent.",
+  "correct": "favorably",
+  "wrong": [
+   "favorite",
+   "favorable",
+   "favor"
+  ],
+  "why": "respond favorably to。",
+  "zh": ""
+ },
+ {
+  "id": "q360",
+  "cat": "詞彙辨義",
+  "level": 5,
+  "q": "The contract stipulates that the vendor be held ___ for any damage that occurs in transit.",
+  "correct": "liable",
+  "wrong": [
+   "likely",
+   "reliable",
+   "viable"
+  ],
+  "why": "be held liable for（須負賠償責任）。",
+  "zh": ""
+ },
+ {
+  "id": "q361",
+  "cat": "詞彙辨義",
+  "level": 5,
+  "q": "Production has been halted ___ the receipt of replacement parts from the supplier.",
+  "correct": "pending",
+  "wrong": [
+   "awaiting for",
+   "until",
+   "while"
+  ],
+  "why": "pending 當介系詞（等待…期間）；until 後接時間或事件子句，與 halted pending receipt 慣用不同。",
+  "zh": ""
+ },
+ {
+  "id": "q362",
+  "cat": "詞彙辨義",
+  "level": 5,
+  "q": "The report attributes the decline in enrollment to a ___ of factors, including higher tuition and increased competition.",
+  "correct": "combination",
+  "wrong": [
+   "compilation",
+   "composition",
+   "commission"
+  ],
+  "why": "a combination of factors。",
+  "zh": ""
+ },
+ {
+  "id": "q363",
+  "cat": "詞彙辨義",
+  "level": 5,
+  "q": "Before the merger can proceed, it must receive the ___ of both companies' shareholders.",
+  "correct": "consent",
+  "wrong": [
+   "content",
+   "consensus of opinion about",
+   "concern"
+  ],
+  "why": "receive the consent of。",
+  "zh": ""
+ },
+ {
+  "id": "q364",
+  "cat": "詞性",
+  "level": 5,
+  "q": "The keynote speaker's remarks on automation were far more ___ than the audience had expected.",
+  "correct": "provocative",
+  "wrong": [
+   "provoke",
+   "provocation",
+   "provocatively"
+  ],
+  "why": "more + 形容詞 + than。",
+  "zh": ""
+ },
+ {
+  "id": "q365",
+  "cat": "詞性",
+  "level": 5,
+  "q": "Had the figures been verified more ___, the error would not have appeared in the published report.",
+  "correct": "rigorously",
+  "wrong": [
+   "rigorous",
+   "rigor",
+   "rigorousness"
+  ],
+  "why": "副詞修飾 verified。",
+  "zh": ""
+ },
+ {
+  "id": "q366",
+  "cat": "詞性",
+  "level": 5,
+  "q": "The success of the initiative will depend largely on how ___ it is implemented.",
+  "correct": "effectively",
+  "wrong": [
+   "effective",
+   "effectiveness",
+   "effect"
+  ],
+  "why": "how + 副詞 + 主詞 + 被動動詞。",
+  "zh": ""
+ },
+ {
+  "id": "q367",
+  "cat": "詞性",
+  "level": 5,
+  "q": "Applicants must demonstrate ___ in at least two programming languages.",
+  "correct": "proficiency",
+  "wrong": [
+   "proficient",
+   "proficiently",
+   "more proficient"
+  ],
+  "why": "demonstrate + 名詞。",
+  "zh": ""
+ },
+ {
+  "id": "q368",
+  "cat": "詞性",
+  "level": 5,
+  "q": "The council rejected the plan on the grounds that its environmental impact had not been ___ assessed.",
+  "correct": "adequately",
+  "wrong": [
+   "adequate",
+   "adequacy",
+   "adequateness"
+  ],
+  "why": "副詞插在 been 與 p.p. 之間。",
+  "zh": ""
+ },
+ {
+  "id": "q369",
+  "cat": "詞性",
+  "level": 5,
+  "q": "Ms. Ferraro is regarded as one of the most ___ negotiators in the industry.",
+  "correct": "formidable",
+  "wrong": [
+   "formidably",
+   "formidability",
+   "form"
+  ],
+  "why": "最高級後接形容詞修飾 negotiators。",
+  "zh": ""
+ },
+ {
+  "id": "q370",
+  "cat": "詞性",
+  "level": 5,
+  "q": "The new scheduling tool has proved ___ in reducing overtime costs.",
+  "correct": "instrumental",
+  "wrong": [
+   "instrument",
+   "instrumentally",
+   "instruments"
+  ],
+  "why": "prove instrumental in（起重要作用）。",
+  "zh": ""
+ },
+ {
+  "id": "q371",
+  "cat": "介系詞",
+  "level": 5,
+  "q": "Sales of the appliance have held steady ___ a sharp rise in its retail price.",
+  "correct": "notwithstanding",
+  "wrong": [
+   "regardless",
+   "whereas",
+   "even though"
+  ],
+  "why": "後接名詞片語；regardless 需加 of。",
+  "zh": ""
+ },
+ {
+  "id": "q372",
+  "cat": "介系詞",
+  "level": 5,
+  "q": "The committee voted ___ favor of extending the pilot program for another year.",
+  "correct": "in",
+  "wrong": [
+   "on",
+   "for",
+   "by"
+  ],
+  "why": "vote in favor of。",
+  "zh": ""
+ },
+ {
+  "id": "q373",
+  "cat": "介系詞",
+  "level": 5,
+  "q": "All expenditures ___ excess of $10,000 require the signature of a vice president.",
+  "correct": "in",
+  "wrong": [
+   "on",
+   "with",
+   "over"
+  ],
+  "why": "in excess of（超過）。",
+  "zh": ""
+ },
+ {
+  "id": "q374",
+  "cat": "介系詞",
+  "level": 5,
+  "q": "The hotel is situated ___ walking distance of the convention center.",
+  "correct": "within",
+  "wrong": [
+   "among",
+   "inside of to",
+   "along"
+  ],
+  "why": "within walking distance of。",
+  "zh": ""
+ },
+ {
+  "id": "q375",
+  "cat": "介系詞",
+  "level": 5,
+  "q": "___ to popular belief, the warehouse fire did not disrupt any scheduled deliveries.",
+  "correct": "Contrary",
+  "wrong": [
+   "Opposite",
+   "Against",
+   "Unlike"
+  ],
+  "why": "contrary to popular belief。",
+  "zh": ""
+ },
+ {
+  "id": "q376",
+  "cat": "連接詞",
+  "level": 5,
+  "q": "The vendor will refund the full amount ___ the goods fail to meet the agreed specifications.",
+  "correct": "in the event that",
+  "wrong": [
+   "in spite of",
+   "on behalf of",
+   "with regard to"
+  ],
+  "why": "in the event that + 子句（若）。",
+  "zh": ""
+ },
+ {
+  "id": "q377",
+  "cat": "連接詞",
+  "level": 5,
+  "q": "___ the number of applications has doubled, the review process is expected to take longer than usual.",
+  "correct": "Now that",
+  "wrong": [
+   "So that",
+   "Even if",
+   "As though"
+  ],
+  "why": "now that（既然）。",
+  "zh": ""
+ },
+ {
+  "id": "q378",
+  "cat": "連接詞",
+  "level": 5,
+  "q": "The design was approved ___ that the dimensions of the entrance be altered.",
+  "correct": "on the condition",
+  "wrong": [
+   "in order",
+   "so long",
+   "for the reason of"
+  ],
+  "why": "on the condition that + 原形。",
+  "zh": ""
+ },
+ {
+  "id": "q379",
+  "cat": "連接詞",
+  "level": 5,
+  "q": "Mr. Osei accepted the transfer, ___ it meant leaving a team he had built from the ground up.",
+  "correct": "even though",
+  "wrong": [
+   "as if",
+   "in case",
+   "so that"
+  ],
+  "why": "讓步。",
+  "zh": ""
+ },
+ {
+  "id": "q380",
+  "cat": "假設語氣",
+  "level": 5,
+  "q": "The board insisted that the spending cap ___ until the next fiscal review.",
+  "correct": "remain",
+  "wrong": [
+   "remains",
+   "remained",
+   "will remain"
+  ],
+  "why": "insist that（要求）+ 原形。",
+  "zh": ""
+ },
+ {
+  "id": "q381",
+  "cat": "假設語氣",
+  "level": 5,
+  "q": "___ it not been for the volunteers' efforts, the festival could not have taken place.",
+  "correct": "Had",
+  "wrong": [
+   "Were",
+   "If",
+   "Should"
+  ],
+  "why": "Had it not been for（要不是）。",
+  "zh": ""
+ },
+ {
+  "id": "q382",
+  "cat": "倒裝",
+  "level": 5,
+  "q": "Not only ___ the deadline, but the team also came in under budget.",
+  "correct": "did they meet",
+  "wrong": [
+   "they met",
+   "they did meet",
+   "met they"
+  ],
+  "why": "Not only 置首倒裝。",
+  "zh": ""
+ },
+ {
+  "id": "q383",
+  "cat": "倒裝",
+  "level": 5,
+  "q": "Enclosed with this letter ___ two copies of the revised agreement.",
+  "correct": "are",
+  "wrong": [
+   "is",
+   "be",
+   "being"
+  ],
+  "why": "倒裝句，主詞是 two copies。",
+  "zh": ""
+ },
+ {
+  "id": "q384",
+  "cat": "倒裝",
+  "level": 5,
+  "q": "So popular ___ the workshop that a second session had to be added.",
+  "correct": "was",
+  "wrong": [
+   "were",
+   "did",
+   "had"
+  ],
+  "why": "So + 形容詞 + be + 主詞 倒裝。",
+  "zh": ""
+ },
+ {
+  "id": "q385",
+  "cat": "分詞",
+  "level": 5,
+  "q": "___ all things into consideration, the Lisbon site is the most suitable choice.",
+  "correct": "Taking",
+  "wrong": [
+   "Taken",
+   "Take",
+   "To be taken"
+  ],
+  "why": "慣用獨立分詞 taking ... into consideration。",
+  "zh": ""
+ },
+ {
+  "id": "q386",
+  "cat": "分詞",
+  "level": 5,
+  "q": "The survey results, ___ in detail on page 12, point to a growing demand for flexible hours.",
+  "correct": "discussed",
+  "wrong": [
+   "discussing",
+   "discuss",
+   "which discussing"
+  ],
+  "why": "分詞片語：被討論。",
+  "zh": ""
+ },
+ {
+  "id": "q387",
+  "cat": "分詞",
+  "level": 5,
+  "q": "___ otherwise stated, all prices include delivery.",
+  "correct": "Unless",
+  "wrong": [
+   "Except",
+   "Without",
+   "Excluding"
+  ],
+  "why": "Unless otherwise stated（除非另有說明）。",
+  "zh": ""
+ },
+ {
+  "id": "q388",
+  "cat": "代名詞",
+  "level": 5,
+  "q": "The two agencies agreed to share data with ___ to speed up the investigation.",
+  "correct": "each other",
+  "wrong": [
+   "themselves of",
+   "one",
+   "another"
+  ],
+  "why": "each other（互相）。",
+  "zh": ""
+ },
+ {
+  "id": "q389",
+  "cat": "代名詞",
+  "level": 5,
+  "q": "Our latest model consumes far less power than ___ it replaces.",
+  "correct": "the one",
+  "wrong": [
+   "that of",
+   "those",
+   "which"
+  ],
+  "why": "the one (that) it replaces。",
+  "zh": ""
+ },
+ {
+  "id": "q390",
+  "cat": "關係代名詞",
+  "level": 5,
+  "q": "The company has opened a training facility ___ new technicians can practice on actual equipment.",
+  "correct": "where",
+  "wrong": [
+   "which",
+   "that",
+   "whose"
+  ],
+  "why": "地點 + 完整子句。",
+  "zh": ""
+ },
+ {
+  "id": "q391",
+  "cat": "關係代名詞",
+  "level": 5,
+  "q": "___ is selected for the position will be expected to relocate to Dublin.",
+  "correct": "Whoever",
+  "wrong": [
+   "Anyone",
+   "Who",
+   "Whomever"
+  ],
+  "why": "whoever = anyone who，當主詞。",
+  "zh": ""
+ },
+ {
+  "id": "q392",
+  "cat": "常考搭配",
+  "level": 5,
+  "q": "The manufacturer has come ___ criticism for the delay in issuing a recall.",
+  "correct": "under",
+  "wrong": [
+   "into",
+   "to",
+   "across"
+  ],
+  "why": "come under criticism（受批評）。",
+  "zh": ""
+ },
+ {
+  "id": "q393",
+  "cat": "常考搭配",
+  "level": 5,
+  "q": "The new policy is in keeping ___ the company's commitment to sustainability.",
+  "correct": "with",
+  "wrong": [
+   "to",
+   "for",
+   "on"
+  ],
+  "why": "in keeping with（符合）。",
+  "zh": ""
+ },
+ {
+  "id": "q394",
+  "cat": "Part 6 段落填空",
+  "level": 5,
+  "q": "空格 (1)",
+  "correct": "shorten",
+  "wrong": [
+   "lengthen",
+   "shortage",
+   "shortly"
+  ],
+  "why": "to + 原形，語意是縮短時間。",
+  "zh": "",
+  "passage": "To: All sales staff\nFrom: Regional Office\nSubject: Expense reporting\n\nStarting next month, expense claims will be processed through a new online system. The change is intended to (1) ___ the time between submission and payment, which currently averages three weeks. Employees will photograph their receipts and upload them directly. (2) ___ Claims submitted without an image will be (3) ___ to the sender. Training sessions will be held during the last week of this month; attendance is (4) ___ for anyone who files claims regularly."
+ },
+ {
+  "id": "q395",
+  "cat": "Part 6 段落填空",
+  "level": 5,
+  "q": "空格 (2)",
+  "correct": "Paper copies will therefore no longer be required.",
+  "wrong": [
+   "The regional office was founded ten years ago.",
+   "Sales figures will be announced on Friday.",
+   "Receipts have never been necessary for claims."
+  ],
+  "why": "承接上傳照片，故不再需要紙本。",
+  "zh": "",
+  "passage": "To: All sales staff\nFrom: Regional Office\nSubject: Expense reporting\n\nStarting next month, expense claims will be processed through a new online system. The change is intended to (1) ___ the time between submission and payment, which currently averages three weeks. Employees will photograph their receipts and upload them directly. (2) ___ Claims submitted without an image will be (3) ___ to the sender. Training sessions will be held during the last week of this month; attendance is (4) ___ for anyone who files claims regularly."
+ },
+ {
+  "id": "q396",
+  "cat": "Part 6 段落填空",
+  "level": 5,
+  "q": "空格 (3)",
+  "correct": "returned",
+  "wrong": [
+   "returning",
+   "return",
+   "returnable to"
+  ],
+  "why": "will be + p.p.。",
+  "zh": "",
+  "passage": "To: All sales staff\nFrom: Regional Office\nSubject: Expense reporting\n\nStarting next month, expense claims will be processed through a new online system. The change is intended to (1) ___ the time between submission and payment, which currently averages three weeks. Employees will photograph their receipts and upload them directly. (2) ___ Claims submitted without an image will be (3) ___ to the sender. Training sessions will be held during the last week of this month; attendance is (4) ___ for anyone who files claims regularly."
+ },
+ {
+  "id": "q397",
+  "cat": "Part 6 段落填空",
+  "level": 5,
+  "q": "空格 (4)",
+  "correct": "mandatory",
+  "wrong": [
+   "optionally",
+   "mandate",
+   "voluntarily"
+  ],
+  "why": "be 後接形容詞；經常報帳者必須參加。",
+  "zh": "",
+  "passage": "To: All sales staff\nFrom: Regional Office\nSubject: Expense reporting\n\nStarting next month, expense claims will be processed through a new online system. The change is intended to (1) ___ the time between submission and payment, which currently averages three weeks. Employees will photograph their receipts and upload them directly. (2) ___ Claims submitted without an image will be (3) ___ to the sender. Training sessions will be held during the last week of this month; attendance is (4) ___ for anyone who files claims regularly."
+ },
+ {
+  "id": "q398",
+  "cat": "Part 6 段落填空",
+  "level": 5,
+  "q": "空格 (1)",
+  "correct": "approved",
+  "wrong": [
+   "approving",
+   "approval",
+   "approves of to"
+  ],
+  "why": "現在完成式 has + p.p.。",
+  "zh": "",
+  "passage": "Dear Ms. Quintero,\n\nThank you for your interest in leasing the ground-floor unit at 48 Alder Street. I am pleased to report that the owner has (1) ___ your application. Before we can prepare the lease, (2) ___, we will need proof that your business carries liability insurance. (3) ___ Please note that the unit will be repainted during the first week of June, so the (4) ___ date you can move in is June 8.\n\nSincerely,\nPaolo Menti"
+ },
+ {
+  "id": "q399",
+  "cat": "Part 6 段落填空",
+  "level": 5,
+  "q": "空格 (2)",
+  "correct": "however",
+  "wrong": [
+   "therefore",
+   "for instance",
+   "in contrast to"
+  ],
+  "why": "好消息之後轉折。",
+  "zh": "",
+  "passage": "Dear Ms. Quintero,\n\nThank you for your interest in leasing the ground-floor unit at 48 Alder Street. I am pleased to report that the owner has (1) ___ your application. Before we can prepare the lease, (2) ___, we will need proof that your business carries liability insurance. (3) ___ Please note that the unit will be repainted during the first week of June, so the (4) ___ date you can move in is June 8.\n\nSincerely,\nPaolo Menti"
+ },
+ {
+  "id": "q400",
+  "cat": "Part 6 段落填空",
+  "level": 5,
+  "q": "空格 (3)",
+  "correct": "A copy of the policy may be sent to me by e-mail.",
+  "wrong": [
+   "The unit was sold last year.",
+   "We regret that your application was unsuccessful.",
+   "Paint is available at most hardware stores."
+  ],
+  "why": "接在要求保險證明之後。",
+  "zh": "",
+  "passage": "Dear Ms. Quintero,\n\nThank you for your interest in leasing the ground-floor unit at 48 Alder Street. I am pleased to report that the owner has (1) ___ your application. Before we can prepare the lease, (2) ___, we will need proof that your business carries liability insurance. (3) ___ Please note that the unit will be repainted during the first week of June, so the (4) ___ date you can move in is June 8.\n\nSincerely,\nPaolo Menti"
+ },
+ {
+  "id": "q401",
+  "cat": "Part 6 段落填空",
+  "level": 5,
+  "q": "空格 (4)",
+  "correct": "earliest",
+  "wrong": [
+   "early",
+   "earlier",
+   "earliness"
+  ],
+  "why": "the + 最高級：最早可入住日。",
+  "zh": "",
+  "passage": "Dear Ms. Quintero,\n\nThank you for your interest in leasing the ground-floor unit at 48 Alder Street. I am pleased to report that the owner has (1) ___ your application. Before we can prepare the lease, (2) ___, we will need proof that your business carries liability insurance. (3) ___ Please note that the unit will be repainted during the first week of June, so the (4) ___ date you can move in is June 8.\n\nSincerely,\nPaolo Menti"
+ },
+ {
+  "id": "q402",
+  "cat": "Part 6 段落填空",
+  "level": 5,
+  "q": "空格 (1)",
+  "correct": "in which",
+  "wrong": [
+   "which",
+   "what",
+   "whose"
+  ],
+  "why": "survey in which = 在該調查中。",
+  "zh": "",
+  "passage": "NOTICE TO LIBRARY PATRONS\n\nThe Fenwick Public Library will introduce extended evening hours on a trial basis this autumn. From September 4, the building will remain open until 9 p.m. on Tuesdays and Thursdays. The decision follows a survey (1) ___ many residents said that daytime hours made it difficult for them to visit. (2) ___ the trial, staff will record how many people use the library after 6 p.m. (3) ___ If attendance justifies the added cost, the schedule will be (4) ___ permanent."
+ },
+ {
+  "id": "q403",
+  "cat": "Part 6 段落填空",
+  "level": 5,
+  "q": "空格 (2)",
+  "correct": "Throughout",
+  "wrong": [
+   "While",
+   "Meanwhile",
+   "Since then"
+  ],
+  "why": "介系詞 + 名詞。",
+  "zh": "",
+  "passage": "NOTICE TO LIBRARY PATRONS\n\nThe Fenwick Public Library will introduce extended evening hours on a trial basis this autumn. From September 4, the building will remain open until 9 p.m. on Tuesdays and Thursdays. The decision follows a survey (1) ___ many residents said that daytime hours made it difficult for them to visit. (2) ___ the trial, staff will record how many people use the library after 6 p.m. (3) ___ If attendance justifies the added cost, the schedule will be (4) ___ permanent."
+ },
+ {
+  "id": "q404",
+  "cat": "Part 6 段落填空",
+  "level": 5,
+  "q": "空格 (3)",
+  "correct": "They will also ask evening visitors which services they need most.",
+  "wrong": [
+   "The library will close permanently in September.",
+   "Daytime visitors must pay a small fee.",
+   "Surveys are rarely completed by anyone."
+  ],
+  "why": "承接試辦期間的資料蒐集。",
+  "zh": "",
+  "passage": "NOTICE TO LIBRARY PATRONS\n\nThe Fenwick Public Library will introduce extended evening hours on a trial basis this autumn. From September 4, the building will remain open until 9 p.m. on Tuesdays and Thursdays. The decision follows a survey (1) ___ many residents said that daytime hours made it difficult for them to visit. (2) ___ the trial, staff will record how many people use the library after 6 p.m. (3) ___ If attendance justifies the added cost, the schedule will be (4) ___ permanent."
+ },
+ {
+  "id": "q405",
+  "cat": "Part 6 段落填空",
+  "level": 5,
+  "q": "空格 (4)",
+  "correct": "made",
+  "wrong": [
+   "making",
+   "make",
+   "done to be"
+  ],
+  "why": "be made permanent。",
+  "zh": "",
+  "passage": "NOTICE TO LIBRARY PATRONS\n\nThe Fenwick Public Library will introduce extended evening hours on a trial basis this autumn. From September 4, the building will remain open until 9 p.m. on Tuesdays and Thursdays. The decision follows a survey (1) ___ many residents said that daytime hours made it difficult for them to visit. (2) ___ the trial, staff will record how many people use the library after 6 p.m. (3) ___ If attendance justifies the added cost, the schedule will be (4) ___ permanent."
+ },
+ {
+  "id": "q406",
+  "cat": "Part 7 閱讀",
+  "level": 5,
+  "q": "What is the main purpose of the memo?",
+  "correct": "To describe a change in how returns are handled",
+  "wrong": [
+   "To report a decline in online sales",
+   "To announce new store openings",
+   "To explain a revised return deadline"
+  ],
+  "why": "11 月起週末設專用退貨櫃台。",
+  "zh": "",
+  "passage": "MEMO\nTo: Store Managers\nFrom: Helena Marsh, Operations\nDate: October 3\n\nOver the past quarter, returns of online purchases made at our physical stores rose by nearly a third. [1] While this brings customers through our doors, it has placed a strain on staff at service counters, particularly at weekends. [2]\n\nBeginning November 1, each store will set aside a separate counter for online returns from Friday to Sunday. Managers are not being given additional staff hours for this. [3] Instead, we ask that you move one employee from stockroom duty during those periods and schedule restocking for weekday mornings, when foot traffic is lightest.\n\nWe will review the arrangement in January. [4] If waiting times have not improved by then, we are prepared to reconsider the staffing budget."
+ },
+ {
+  "id": "q407",
+  "cat": "Part 7 閱讀",
+  "level": 5,
+  "q": "What can be inferred about restocking?",
+  "correct": "It is sometimes done on weekends now.",
+  "wrong": [
+   "It will be handled by an outside company.",
+   "It takes place only at night.",
+   "It will no longer be necessary."
+  ],
+  "why": "要把補貨改到平日早上，推論目前週末也做。",
+  "zh": "",
+  "passage": "MEMO\nTo: Store Managers\nFrom: Helena Marsh, Operations\nDate: October 3\n\nOver the past quarter, returns of online purchases made at our physical stores rose by nearly a third. [1] While this brings customers through our doors, it has placed a strain on staff at service counters, particularly at weekends. [2]\n\nBeginning November 1, each store will set aside a separate counter for online returns from Friday to Sunday. Managers are not being given additional staff hours for this. [3] Instead, we ask that you move one employee from stockroom duty during those periods and schedule restocking for weekday mornings, when foot traffic is lightest.\n\nWe will review the arrangement in January. [4] If waiting times have not improved by then, we are prepared to reconsider the staffing budget."
+ },
+ {
+  "id": "q408",
+  "cat": "Part 7 閱讀",
+  "level": 5,
+  "q": "What does Ms. Marsh indicate about staffing?",
+  "correct": "More hours may be considered later.",
+  "wrong": [
+   "Stores will hire temporary workers in November.",
+   "Service counter staff will be reduced.",
+   "Stockroom employees will lose hours."
+  ],
+  "why": "prepared to reconsider the staffing budget。",
+  "zh": "",
+  "passage": "MEMO\nTo: Store Managers\nFrom: Helena Marsh, Operations\nDate: October 3\n\nOver the past quarter, returns of online purchases made at our physical stores rose by nearly a third. [1] While this brings customers through our doors, it has placed a strain on staff at service counters, particularly at weekends. [2]\n\nBeginning November 1, each store will set aside a separate counter for online returns from Friday to Sunday. Managers are not being given additional staff hours for this. [3] Instead, we ask that you move one employee from stockroom duty during those periods and schedule restocking for weekday mornings, when foot traffic is lightest.\n\nWe will review the arrangement in January. [4] If waiting times have not improved by then, we are prepared to reconsider the staffing budget."
+ },
+ {
+  "id": "q409",
+  "cat": "Part 7 閱讀",
+  "level": 5,
+  "q": "The word 'strain' in paragraph 1 is closest in meaning to",
+  "correct": "pressure",
+  "wrong": [
+   "injury",
+   "effort to stretch",
+   "filter"
+  ],
+  "why": "造成壓力。",
+  "zh": "",
+  "passage": "MEMO\nTo: Store Managers\nFrom: Helena Marsh, Operations\nDate: October 3\n\nOver the past quarter, returns of online purchases made at our physical stores rose by nearly a third. [1] While this brings customers through our doors, it has placed a strain on staff at service counters, particularly at weekends. [2]\n\nBeginning November 1, each store will set aside a separate counter for online returns from Friday to Sunday. Managers are not being given additional staff hours for this. [3] Instead, we ask that you move one employee from stockroom duty during those periods and schedule restocking for weekday mornings, when foot traffic is lightest.\n\nWe will review the arrangement in January. [4] If waiting times have not improved by then, we are prepared to reconsider the staffing budget."
+ },
+ {
+  "id": "q410",
+  "cat": "Part 7 閱讀",
+  "level": 5,
+  "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? 'Several managers have reported waiting times of over twenty minutes.'",
+  "correct": "[2]",
+  "wrong": [
+   "[1]",
+   "[3]",
+   "[4]"
+  ],
+  "why": "接在服務櫃台人手吃緊之後，作為例證。",
+  "zh": "",
+  "passage": "MEMO\nTo: Store Managers\nFrom: Helena Marsh, Operations\nDate: October 3\n\nOver the past quarter, returns of online purchases made at our physical stores rose by nearly a third. [1] While this brings customers through our doors, it has placed a strain on staff at service counters, particularly at weekends. [2]\n\nBeginning November 1, each store will set aside a separate counter for online returns from Friday to Sunday. Managers are not being given additional staff hours for this. [3] Instead, we ask that you move one employee from stockroom duty during those periods and schedule restocking for weekday mornings, when foot traffic is lightest.\n\nWe will review the arrangement in January. [4] If waiting times have not improved by then, we are prepared to reconsider the staffing budget."
+ },
+ {
+  "id": "q411",
+  "cat": "Part 7 閱讀",
+  "level": 5,
+  "q": "Why is the standard service unsuitable for Ms. Cabral?",
+  "correct": "It might not be finished before her visitor arrives.",
+  "wrong": [
+   "It does not include engineering documents.",
+   "It is limited to short files.",
+   "It cannot be certified."
+  ],
+  "why": "五個工作天 = 5/11，超過 5/8。",
+  "zh": "",
+  "passage": "[Advertisement]\nVellum & Co. Translation Services\nStandard service: $0.12 per word, delivered within five business days.\nExpress service: $0.18 per word, delivered within two business days.\nDocuments over 10,000 words receive a 10 percent discount. Certification for legal use costs an additional $40 per document.\n\n[E-mail 1]\nFrom: Ines Cabral\nTo: Vellum & Co.\nDate: Monday, May 4\nI need a 4,000-word equipment manual translated from Portuguese into English. Our overseas buyer visits on Friday, May 8, and I would like to hand it to him then. Certification is not necessary. Please confirm the cost.\n\n[E-mail 2]\nFrom: Vellum & Co.\nTo: Ines Cabral\nDate: Monday, May 4\nDear Ms. Cabral, to meet your date we recommend our express service. Our translator with engineering experience, Mr. Duarte, is free to start tomorrow. He notes that your file contains several diagrams with labels inside the images. If you can send the original design files, he can translate the labels at no extra charge; otherwise we will list them in a separate table."
+ },
+ {
+  "id": "q412",
+  "cat": "Part 7 閱讀",
+  "level": 5,
+  "q": "How much will Ms. Cabral most likely pay?",
+  "correct": "$720",
+  "wrong": [
+   "$480",
+   "$648",
+   "$760"
+  ],
+  "why": "4,000 × 0.18 = 720。未達折扣、不需認證。",
+  "zh": "",
+  "passage": "[Advertisement]\nVellum & Co. Translation Services\nStandard service: $0.12 per word, delivered within five business days.\nExpress service: $0.18 per word, delivered within two business days.\nDocuments over 10,000 words receive a 10 percent discount. Certification for legal use costs an additional $40 per document.\n\n[E-mail 1]\nFrom: Ines Cabral\nTo: Vellum & Co.\nDate: Monday, May 4\nI need a 4,000-word equipment manual translated from Portuguese into English. Our overseas buyer visits on Friday, May 8, and I would like to hand it to him then. Certification is not necessary. Please confirm the cost.\n\n[E-mail 2]\nFrom: Vellum & Co.\nTo: Ines Cabral\nDate: Monday, May 4\nDear Ms. Cabral, to meet your date we recommend our express service. Our translator with engineering experience, Mr. Duarte, is free to start tomorrow. He notes that your file contains several diagrams with labels inside the images. If you can send the original design files, he can translate the labels at no extra charge; otherwise we will list them in a separate table."
+ },
+ {
+  "id": "q413",
+  "cat": "Part 7 閱讀",
+  "level": 5,
+  "q": "What is indicated about Mr. Duarte?",
+  "correct": "He has a background relevant to the manual.",
+  "wrong": [
+   "He will meet the buyer.",
+   "He designed the diagrams.",
+   "He is unavailable until Friday."
+  ],
+  "why": "engineering experience。",
+  "zh": "",
+  "passage": "[Advertisement]\nVellum & Co. Translation Services\nStandard service: $0.12 per word, delivered within five business days.\nExpress service: $0.18 per word, delivered within two business days.\nDocuments over 10,000 words receive a 10 percent discount. Certification for legal use costs an additional $40 per document.\n\n[E-mail 1]\nFrom: Ines Cabral\nTo: Vellum & Co.\nDate: Monday, May 4\nI need a 4,000-word equipment manual translated from Portuguese into English. Our overseas buyer visits on Friday, May 8, and I would like to hand it to him then. Certification is not necessary. Please confirm the cost.\n\n[E-mail 2]\nFrom: Vellum & Co.\nTo: Ines Cabral\nDate: Monday, May 4\nDear Ms. Cabral, to meet your date we recommend our express service. Our translator with engineering experience, Mr. Duarte, is free to start tomorrow. He notes that your file contains several diagrams with labels inside the images. If you can send the original design files, he can translate the labels at no extra charge; otherwise we will list them in a separate table."
+ },
+ {
+  "id": "q414",
+  "cat": "Part 7 閱讀",
+  "level": 5,
+  "q": "What is Ms. Cabral asked to provide, if possible?",
+  "correct": "Original design files",
+  "wrong": [
+   "A signed certificate",
+   "A list of labels",
+   "A Portuguese dictionary"
+  ],
+  "why": "send the original design files。",
+  "zh": "",
+  "passage": "[Advertisement]\nVellum & Co. Translation Services\nStandard service: $0.12 per word, delivered within five business days.\nExpress service: $0.18 per word, delivered within two business days.\nDocuments over 10,000 words receive a 10 percent discount. Certification for legal use costs an additional $40 per document.\n\n[E-mail 1]\nFrom: Ines Cabral\nTo: Vellum & Co.\nDate: Monday, May 4\nI need a 4,000-word equipment manual translated from Portuguese into English. Our overseas buyer visits on Friday, May 8, and I would like to hand it to him then. Certification is not necessary. Please confirm the cost.\n\n[E-mail 2]\nFrom: Vellum & Co.\nTo: Ines Cabral\nDate: Monday, May 4\nDear Ms. Cabral, to meet your date we recommend our express service. Our translator with engineering experience, Mr. Duarte, is free to start tomorrow. He notes that your file contains several diagrams with labels inside the images. If you can send the original design files, he can translate the labels at no extra charge; otherwise we will list them in a separate table."
+ },
+ {
+  "id": "q415",
+  "cat": "Part 7 閱讀",
+  "level": 5,
+  "q": "What is suggested about the separate table?",
+  "correct": "It would be used if the image files cannot be edited.",
+  "wrong": [
+   "It costs an extra $40.",
+   "It will replace the diagrams.",
+   "It is required for legal use."
+  ],
+  "why": "otherwise we will list them。",
+  "zh": "",
+  "passage": "[Advertisement]\nVellum & Co. Translation Services\nStandard service: $0.12 per word, delivered within five business days.\nExpress service: $0.18 per word, delivered within two business days.\nDocuments over 10,000 words receive a 10 percent discount. Certification for legal use costs an additional $40 per document.\n\n[E-mail 1]\nFrom: Ines Cabral\nTo: Vellum & Co.\nDate: Monday, May 4\nI need a 4,000-word equipment manual translated from Portuguese into English. Our overseas buyer visits on Friday, May 8, and I would like to hand it to him then. Certification is not necessary. Please confirm the cost.\n\n[E-mail 2]\nFrom: Vellum & Co.\nTo: Ines Cabral\nDate: Monday, May 4\nDear Ms. Cabral, to meet your date we recommend our express service. Our translator with engineering experience, Mr. Duarte, is free to start tomorrow. He notes that your file contains several diagrams with labels inside the images. If you can send the original design files, he can translate the labels at no extra charge; otherwise we will list them in a separate table."
+ },
+ {
+  "id": "q416",
+  "cat": "Part 7 閱讀",
+  "level": 5,
+  "q": "Why did Mr. Beaumont write to the organizers?",
+  "correct": "He cannot attend in the morning.",
+  "wrong": [
+   "He wants a larger room.",
+   "He needs to cancel his participation.",
+   "He would like to join the panel."
+  ],
+  "why": "family commitment on Saturday morning。",
+  "zh": "",
+  "passage": "[Schedule]\nNorthgate Business Forum, Saturday, June 13\n9:00 Opening address — Dr. A. Molina (Hall A)\n10:00 Financing a Small Firm — R. Chandra (Room 1)\n10:00 Hiring Your First Employee — T. Beaumont (Room 2)\n1:30 Selling Online — L. Ferreira (Room 1)\n3:00 Panel: Lessons from Founders (Hall A)\n\n[E-mail]\nFrom: Tomas Beaumont\nTo: Forum organizers\nDate: June 8\nI have a family commitment on Saturday morning that I cannot move, though I can be there by one o'clock. Could my session be rescheduled for the afternoon? If it helps, I am happy to trade places with another presenter.\n\n[E-mail]\nFrom: Forum organizers\nTo: All presenters\nDate: June 10\nPlease note one change. Ms. Ferreira has kindly agreed to exchange time slots with Mr. Beaumont. Each session stays in the room originally assigned to that time and place on the schedule, so presenters who have swapped will also swap rooms. Handouts should reach us by June 11 for printing."
+ },
+ {
+  "id": "q417",
+  "cat": "Part 7 閱讀",
+  "level": 5,
+  "q": "When will Mr. Beaumont most likely give his session?",
+  "correct": "1:30",
+  "wrong": [
+   "10:00",
+   "1:00",
+   "3:00"
+  ],
+  "why": "與 Ferreira 互換。",
+  "zh": "",
+  "passage": "[Schedule]\nNorthgate Business Forum, Saturday, June 13\n9:00 Opening address — Dr. A. Molina (Hall A)\n10:00 Financing a Small Firm — R. Chandra (Room 1)\n10:00 Hiring Your First Employee — T. Beaumont (Room 2)\n1:30 Selling Online — L. Ferreira (Room 1)\n3:00 Panel: Lessons from Founders (Hall A)\n\n[E-mail]\nFrom: Tomas Beaumont\nTo: Forum organizers\nDate: June 8\nI have a family commitment on Saturday morning that I cannot move, though I can be there by one o'clock. Could my session be rescheduled for the afternoon? If it helps, I am happy to trade places with another presenter.\n\n[E-mail]\nFrom: Forum organizers\nTo: All presenters\nDate: June 10\nPlease note one change. Ms. Ferreira has kindly agreed to exchange time slots with Mr. Beaumont. Each session stays in the room originally assigned to that time and place on the schedule, so presenters who have swapped will also swap rooms. Handouts should reach us by June 11 for printing."
+ },
+ {
+  "id": "q418",
+  "cat": "Part 7 閱讀",
+  "level": 5,
+  "q": "Where will Ms. Ferreira present?",
+  "correct": "Room 2",
+  "wrong": [
+   "Room 1",
+   "Hall A",
+   "The schedule does not allow her to present."
+  ],
+  "why": "換到 10:00 的 Room 2。",
+  "zh": "",
+  "passage": "[Schedule]\nNorthgate Business Forum, Saturday, June 13\n9:00 Opening address — Dr. A. Molina (Hall A)\n10:00 Financing a Small Firm — R. Chandra (Room 1)\n10:00 Hiring Your First Employee — T. Beaumont (Room 2)\n1:30 Selling Online — L. Ferreira (Room 1)\n3:00 Panel: Lessons from Founders (Hall A)\n\n[E-mail]\nFrom: Tomas Beaumont\nTo: Forum organizers\nDate: June 8\nI have a family commitment on Saturday morning that I cannot move, though I can be there by one o'clock. Could my session be rescheduled for the afternoon? If it helps, I am happy to trade places with another presenter.\n\n[E-mail]\nFrom: Forum organizers\nTo: All presenters\nDate: June 10\nPlease note one change. Ms. Ferreira has kindly agreed to exchange time slots with Mr. Beaumont. Each session stays in the room originally assigned to that time and place on the schedule, so presenters who have swapped will also swap rooms. Handouts should reach us by June 11 for printing."
+ },
+ {
+  "id": "q419",
+  "cat": "Part 7 閱讀",
+  "level": 5,
+  "q": "What is indicated about Ms. Ferreira?",
+  "correct": "She agreed to help resolve a conflict.",
+  "wrong": [
+   "She will give the opening address.",
+   "She organizes the forum.",
+   "She asked for the change first."
+  ],
+  "why": "kindly agreed to exchange。",
+  "zh": "",
+  "passage": "[Schedule]\nNorthgate Business Forum, Saturday, June 13\n9:00 Opening address — Dr. A. Molina (Hall A)\n10:00 Financing a Small Firm — R. Chandra (Room 1)\n10:00 Hiring Your First Employee — T. Beaumont (Room 2)\n1:30 Selling Online — L. Ferreira (Room 1)\n3:00 Panel: Lessons from Founders (Hall A)\n\n[E-mail]\nFrom: Tomas Beaumont\nTo: Forum organizers\nDate: June 8\nI have a family commitment on Saturday morning that I cannot move, though I can be there by one o'clock. Could my session be rescheduled for the afternoon? If it helps, I am happy to trade places with another presenter.\n\n[E-mail]\nFrom: Forum organizers\nTo: All presenters\nDate: June 10\nPlease note one change. Ms. Ferreira has kindly agreed to exchange time slots with Mr. Beaumont. Each session stays in the room originally assigned to that time and place on the schedule, so presenters who have swapped will also swap rooms. Handouts should reach us by June 11 for printing."
+ },
+ {
+  "id": "q420",
+  "cat": "Part 7 閱讀",
+  "level": 5,
+  "q": "What are presenters asked to do by June 11?",
+  "correct": "Send their handouts",
+  "wrong": [
+   "Confirm their rooms",
+   "Arrive at the venue",
+   "Choose a time slot"
+  ],
+  "why": "Handouts should reach us by June 11。",
+  "zh": "",
+  "passage": "[Schedule]\nNorthgate Business Forum, Saturday, June 13\n9:00 Opening address — Dr. A. Molina (Hall A)\n10:00 Financing a Small Firm — R. Chandra (Room 1)\n10:00 Hiring Your First Employee — T. Beaumont (Room 2)\n1:30 Selling Online — L. Ferreira (Room 1)\n3:00 Panel: Lessons from Founders (Hall A)\n\n[E-mail]\nFrom: Tomas Beaumont\nTo: Forum organizers\nDate: June 8\nI have a family commitment on Saturday morning that I cannot move, though I can be there by one o'clock. Could my session be rescheduled for the afternoon? If it helps, I am happy to trade places with another presenter.\n\n[E-mail]\nFrom: Forum organizers\nTo: All presenters\nDate: June 10\nPlease note one change. Ms. Ferreira has kindly agreed to exchange time slots with Mr. Beaumont. Each session stays in the room originally assigned to that time and place on the schedule, so presenters who have swapped will also swap rooms. Handouts should reach us by June 11 for printing."
  }
 ]

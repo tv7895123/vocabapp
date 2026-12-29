@@ -53,12 +53,15 @@ function setup(){
   const cat=select([['','Part 5 全部考點'],...[...new Set(Q.map(q=>q.cat))].map(c=>[c,c])]);
   const lv=select([['','全部難度'],[1,'基礎'],[2,'中級'],[3,'進階'],[4,'實戰'],[5,'挑戰']]);
   const n=select([[10,'10 題'],[20,'20 題'],[999,'全部']]);
-  view.replaceChildren(el('div',{className:'card'},el('h2',{textContent:'Part 5 填空／Part 7 閱讀'}),
-    el('p',{className:'mut',textContent:`題庫 ${Q.length} 題。「實戰」最接近考試難度；閱讀題請在考點選 Part 7。累計作答 ${S.done} 題，答對率 ${S.done?Math.round(S.right/S.done*100):0}%。`}),
+  view.replaceChildren(el('div',{className:'card'},el('h2',{textContent:'閱讀 Part 5、6、7'}),
+    el('p',{className:'mut',textContent:`題庫 ${Q.length} 題。「實戰」最接近考試難度；Part 6、7 請在考點選擇，會以整篇文章為單位隨機出題。累計作答 ${S.done} 題，答對率 ${S.done?Math.round(S.right/S.done*100):0}%。`}),
     el('div',{className:'row'},cat,lv,n,el('button',{className:'pri',textContent:'開始練習',onclick:()=>{
-      const list=(cat.value==='Part 7 閱讀'?a=>a:shuffle)(Q.filter(q=>(cat.value?q.cat===cat.value:!q.passage)&&(!lv.value||q.level==lv.value))).slice(0,cat.value==='Part 7 閱讀'?999:+n.value);
+      const pool=Q.filter(q=>(cat.value?q.cat===cat.value:!q.passage)&&(!lv.value||q.level==lv.value));
+      let list;
+      if(pool.some(q=>q.passage)){list=[];for(const t of shuffle([...new Set(pool.map(q=>q.passage))])){if(list.length>=+n.value)break;list.push(...pool.filter(q=>q.passage===t))}}
+      else list=shuffle(pool).slice(0,+n.value);
       if(!list.length){alertBox.textContent='這個組合目前沒有題目，請換一個考點或難度。';return}
-      if(cat.value==='Part 7 閱讀')list.sort((a,b)=>a.id.localeCompare(b.id,'en',{numeric:true}));run(list.map(grammarItem),setup)}}))),alertBox);
+      run(list.map(grammarItem),setup)}}))),alertBox);
   alertBox.textContent='';
 }
 const alertBox=el('p',{className:'mut'});
