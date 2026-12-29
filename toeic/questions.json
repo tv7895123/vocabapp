@@ -1,47 +1,5 @@
 [
  {
-  "id": "q001",
-  "cat": "詞性",
-  "level": 1,
-  "q": "The new manager is very ___ with customers.",
-  "correct": "patient",
-  "wrong": [
-   "patience",
-   "patiently",
-   "patients"
-  ],
-  "why": "be 動詞加 very 後面要接形容詞。patient（有耐心的）。patience 是名詞，patiently 是副詞。",
-  "zh": "新經理對客人很有耐心。"
- },
- {
-  "id": "q002",
-  "cat": "詞性",
-  "level": 1,
-  "q": "Please read the instructions ___ before using the machine.",
-  "correct": "carefully",
-  "wrong": [
-   "careful",
-   "care",
-   "caring"
-  ],
-  "why": "修飾動詞 read 要用副詞。",
-  "zh": "使用機器前請仔細閱讀說明。"
- },
- {
-  "id": "q003",
-  "cat": "詞性",
-  "level": 1,
-  "q": "We received your ___ for the sales position.",
-  "correct": "application",
-  "wrong": [
-   "apply",
-   "applicable",
-   "applied"
-  ],
-  "why": "所有格 your 後面接名詞。application（申請書）。",
-  "zh": "我們收到了你應徵業務職位的申請。"
- },
- {
   "id": "q004",
   "cat": "詞性",
   "level": 2,
@@ -82,34 +40,6 @@
   ],
   "why": "這裡缺主詞，和 Employee 組成複合名詞「員工滿意度」。",
   "zh": "員工滿意度對公司很重要。"
- },
- {
-  "id": "q007",
-  "cat": "時態",
-  "level": 1,
-  "q": "Ms. Lin ___ to Tokyo last week.",
-  "correct": "traveled",
-  "wrong": [
-   "travels",
-   "will travel",
-   "has traveled"
-  ],
-  "why": "last week 是明確的過去時間，用過去式。",
-  "zh": "林女士上週去了東京。"
- },
- {
-  "id": "q008",
-  "cat": "時態",
-  "level": 1,
-  "q": "The store ___ at 9 a.m. every day.",
-  "correct": "opens",
-  "wrong": [
-   "opening",
-   "open",
-   "opened"
-  ],
-  "why": "every day 表示習慣，用現在式；主詞 The store 是第三人稱單數，動詞加 s。",
-  "zh": "這家店每天早上九點開門。"
  },
  {
   "id": "q009",
@@ -154,20 +84,6 @@
   "zh": "主管到的時候，會議已經開始了。"
  },
  {
-  "id": "q012",
-  "cat": "主詞動詞一致",
-  "level": 1,
-  "q": "Each of the rooms ___ a window.",
-  "correct": "has",
-  "wrong": [
-   "have",
-   "having",
-   "to have"
-  ],
-  "why": "each of + 複數名詞，動詞用單數。",
-  "zh": "每個房間都有一扇窗。"
- },
- {
   "id": "q013",
   "cat": "主詞動詞一致",
   "level": 2,
@@ -196,34 +112,6 @@
   "zh": "許多客人對新政策提出抱怨。"
  },
  {
-  "id": "q015",
-  "cat": "介系詞",
-  "level": 1,
-  "q": "The meeting will be held ___ Monday.",
-  "correct": "on",
-  "wrong": [
-   "in",
-   "at",
-   "to"
-  ],
-  "why": "星期和日期前用 on。",
-  "zh": "會議將在星期一舉行。"
- },
- {
-  "id": "q016",
-  "cat": "介系詞",
-  "level": 1,
-  "q": "Please submit the report ___ Friday.",
-  "correct": "by",
-  "wrong": [
-   "at",
-   "in",
-   "until"
-  ],
-  "why": "by 表示「在期限之前完成」。until 是「持續到」，和一次性動作 submit 不合。",
-  "zh": "請在星期五前交報告。"
- },
- {
   "id": "q017",
   "cat": "介系詞",
   "level": 2,
@@ -250,20 +138,6 @@
   ],
   "why": "固定搭配 be responsible for（負責）。",
   "zh": "吳女士負責訓練新人。"
- },
- {
-  "id": "q019",
-  "cat": "連接詞",
-  "level": 1,
-  "q": "The flight was delayed ___ the weather was bad.",
-  "correct": "because",
-  "wrong": [
-   "because of",
-   "so",
-   "despite"
-  ],
-  "why": "後面是完整子句，用 because；because of 接名詞。",
-  "zh": "因為天氣不好，班機延誤了。"
  },
  {
   "id": "q020",
@@ -306,20 +180,6 @@
   ],
   "why": "分號後、逗號前要用轉折副詞 however。",
   "zh": "這產品很受歡迎，不過相當貴。"
- },
- {
-  "id": "q023",
-  "cat": "代名詞",
-  "level": 1,
-  "q": "Mr. Brown left ___ umbrella in the lobby.",
-  "correct": "his",
-  "wrong": [
-   "he",
-   "him",
-   "himself"
-  ],
-  "why": "名詞前用所有格。",
-  "zh": "布朗先生把雨傘忘在大廳。"
  },
  {
   "id": "q024",
@@ -420,48 +280,6 @@
   "zh": "公司決定在台中開新分店。"
  },
  {
-  "id": "q031",
-  "cat": "詞性",
-  "level": 1,
-  "q": "The staff members are very ___.",
-  "correct": "helpful",
-  "wrong": [
-   "help",
-   "helpfully",
-   "helps"
-  ],
-  "why": "be very 後接形容詞。",
-  "zh": "員工們很樂於幫忙。"
- },
- {
-  "id": "q032",
-  "cat": "詞性",
-  "level": 1,
-  "q": "She speaks English ___.",
-  "correct": "fluently",
-  "wrong": [
-   "fluent",
-   "fluency",
-   "more fluent"
-  ],
-  "why": "修飾動詞用副詞。",
-  "zh": "她英文說得很流利。"
- },
- {
-  "id": "q033",
-  "cat": "詞性",
-  "level": 1,
-  "q": "The ___ of the store is very nice.",
-  "correct": "design",
-  "wrong": [
-   "designed",
-   "designs to",
-   "designing to"
-  ],
-  "why": "The 和 of 中間放名詞。",
-  "zh": "這家店的設計很棒。"
- },
- {
   "id": "q034",
   "cat": "詞性",
   "level": 2,
@@ -518,34 +336,6 @@
   "zh": "請保留收據以便報帳。"
  },
  {
-  "id": "q038",
-  "cat": "時態",
-  "level": 1,
-  "q": "We ___ lunch when the phone rang.",
-  "correct": "were having",
-  "wrong": [
-   "have",
-   "will have",
-   "are having"
-  ],
-  "why": "過去某時正在進行，用過去進行式。",
-  "zh": "電話響時我們正在吃午餐。"
- },
- {
-  "id": "q039",
-  "cat": "時態",
-  "level": 1,
-  "q": "The new shop ___ next month.",
-  "correct": "will open",
-  "wrong": [
-   "opened",
-   "has opened",
-   "was opening"
-  ],
-  "why": "next month 用未來式。",
-  "zh": "新店下個月開幕。"
- },
- {
   "id": "q040",
   "cat": "時態",
   "level": 2,
@@ -588,20 +378,6 @@
   "zh": "到明年六月，何先生就在這裡工作滿十年了。"
  },
  {
-  "id": "q043",
-  "cat": "主詞動詞一致",
-  "level": 1,
-  "q": "Everyone in the office ___ a key.",
-  "correct": "has",
-  "wrong": [
-   "have",
-   "having",
-   "are having"
-  ],
-  "why": "everyone 是單數。",
-  "zh": "辦公室每個人都有鑰匙。"
- },
- {
   "id": "q044",
   "cat": "主詞動詞一致",
   "level": 2,
@@ -628,34 +404,6 @@
   ],
   "why": "the number of（數量）接單數。",
   "zh": "網路訂單數量增加了。"
- },
- {
-  "id": "q046",
-  "cat": "介系詞",
-  "level": 1,
-  "q": "The store opens ___ 10 a.m.",
-  "correct": "at",
-  "wrong": [
-   "on",
-   "in",
-   "by to"
-  ],
-  "why": "時刻用 at。",
-  "zh": "商店早上十點開門。"
- },
- {
-  "id": "q047",
-  "cat": "介系詞",
-  "level": 1,
-  "q": "He was born ___ 1990.",
-  "correct": "in",
-  "wrong": [
-   "on",
-   "at",
-   "for"
-  ],
-  "why": "年份用 in。",
-  "zh": "他 1990 年出生。"
  },
  {
   "id": "q048",
@@ -700,20 +448,6 @@
   "zh": "根據調查，多數顧客滿意。"
  },
  {
-  "id": "q051",
-  "cat": "連接詞",
-  "level": 1,
-  "q": "I was tired, ___ I went to bed early.",
-  "correct": "so",
-  "wrong": [
-   "because",
-   "but",
-   "or"
-  ],
-  "why": "前因後果用 so。",
-  "zh": "我累了，所以早睡。"
- },
- {
   "id": "q052",
   "cat": "連接詞",
   "level": 2,
@@ -754,20 +488,6 @@
   ],
   "why": "whether A or B（無論）。",
   "zh": "今天或明天報名，價格都一樣。"
- },
- {
-  "id": "q055",
-  "cat": "代名詞",
-  "level": 1,
-  "q": "The manager gave ___ a new task.",
-  "correct": "us",
-  "wrong": [
-   "we",
-   "our",
-   "ours"
-  ],
-  "why": "動詞受詞用受格。",
-  "zh": "經理給我們新任務。"
  },
  {
   "id": "q056",
@@ -868,20 +588,6 @@
   "zh": "提案正在審核中。"
  },
  {
-  "id": "q063",
-  "cat": "動名詞與不定詞",
-  "level": 1,
-  "q": "I would like ___ a table for two.",
-  "correct": "to reserve",
-  "wrong": [
-   "reserving",
-   "reserve",
-   "reserved"
-  ],
-  "why": "would like to V。",
-  "zh": "我想訂兩人桌。"
- },
- {
   "id": "q064",
   "cat": "動名詞與不定詞",
   "level": 2,
@@ -908,20 +614,6 @@
   ],
   "why": "suggest 後接 V-ing。",
   "zh": "她建議把會議延期。"
- },
- {
-  "id": "q066",
-  "cat": "比較級",
-  "level": 1,
-  "q": "This model is ___ than that one.",
-  "correct": "cheaper",
-  "wrong": [
-   "cheap",
-   "cheapest",
-   "the cheap"
-  ],
-  "why": "than 用比較級。",
-  "zh": "這個型號比那個便宜。"
  },
  {
   "id": "q067",
@@ -1008,34 +700,6 @@
   "zh": "門票先到先得。"
  },
  {
-  "id": "q073",
-  "cat": "詞性",
-  "level": 1,
-  "q": "The museum is a ___ place for families.",
-  "correct": "wonderful",
-  "wrong": [
-   "wonder",
-   "wonderfully",
-   "wonders"
-  ],
-  "why": "名詞 place 前用形容詞。",
-  "zh": "博物館是很棒的親子去處。"
- },
- {
-  "id": "q074",
-  "cat": "詞性",
-  "level": 1,
-  "q": "Thank you for your quick ___.",
-  "correct": "response",
-  "wrong": [
-   "respond",
-   "responsive",
-   "responded"
-  ],
-  "why": "quick 後接名詞。",
-  "zh": "感謝您迅速回覆。"
- },
- {
   "id": "q075",
   "cat": "詞性",
   "level": 2,
@@ -1092,34 +756,6 @@
   "zh": "工廠今年提高了生產力。"
  },
  {
-  "id": "q079",
-  "cat": "時態",
-  "level": 1,
-  "q": "He usually ___ to work by bus.",
-  "correct": "goes",
-  "wrong": [
-   "go",
-   "going",
-   "gone"
-  ],
-  "why": "usually 用現在式，第三人稱單數。",
-  "zh": "他通常搭公車上班。"
- },
- {
-  "id": "q080",
-  "cat": "時態",
-  "level": 1,
-  "q": "They ___ a new printer two days ago.",
-  "correct": "bought",
-  "wrong": [
-   "buy",
-   "have bought",
-   "will buy"
-  ],
-  "why": "ago 用過去式。",
-  "zh": "他們兩天前買了新印表機。"
- },
- {
   "id": "q081",
   "cat": "時態",
   "level": 2,
@@ -1148,20 +784,6 @@
   "zh": "我們到車站前火車已開走。"
  },
  {
-  "id": "q083",
-  "cat": "主詞動詞一致",
-  "level": 1,
-  "q": "The windows in this room ___ dirty.",
-  "correct": "are",
-  "wrong": [
-   "is",
-   "be",
-   "was"
-  ],
-  "why": "主詞 windows 是複數。",
-  "zh": "這房間的窗戶很髒。"
- },
- {
   "id": "q084",
   "cat": "主詞動詞一致",
   "level": 2,
@@ -1188,20 +810,6 @@
   ],
   "why": "equipment 不可數，用單數。",
   "zh": "實驗室設備每月檢查。"
- },
- {
-  "id": "q086",
-  "cat": "介系詞",
-  "level": 1,
-  "q": "The keys are ___ the table.",
-  "correct": "on",
-  "wrong": [
-   "in",
-   "at",
-   "to"
-  ],
-  "why": "在表面上用 on。",
-  "zh": "鑰匙在桌上。"
  },
  {
   "id": "q087",
@@ -1246,20 +854,6 @@
   "zh": "因為下雨，活動移到室內。"
  },
  {
-  "id": "q090",
-  "cat": "連接詞",
-  "level": 1,
-  "q": "Would you like tea ___ coffee?",
-  "correct": "or",
-  "wrong": [
-   "so",
-   "but",
-   "nor"
-  ],
-  "why": "二選一用 or。",
-  "zh": "要茶還是咖啡？"
- },
- {
   "id": "q091",
   "cat": "連接詞",
   "level": 2,
@@ -1286,20 +880,6 @@
   ],
   "why": "not only A but also B。",
   "zh": "這家店不只賣家具，也賣燈具。"
- },
- {
-  "id": "q093",
-  "cat": "代名詞",
-  "level": 1,
-  "q": "Is this ___ bag?",
-  "correct": "your",
-  "wrong": [
-   "you",
-   "yours",
-   "yourself"
-  ],
-  "why": "名詞前用所有格。",
-  "zh": "這是你的包包嗎？"
  },
  {
   "id": "q094",
@@ -1400,20 +980,6 @@
   "zh": "請款單已經寄出。"
  },
  {
-  "id": "q101",
-  "cat": "動名詞與不定詞",
-  "level": 1,
-  "q": "I enjoy ___ to music on the train.",
-  "correct": "listening",
-  "wrong": [
-   "listen",
-   "to listen",
-   "listened"
-  ],
-  "why": "enjoy 後接 V-ing。",
-  "zh": "我喜歡在火車上聽音樂。"
- },
- {
   "id": "q102",
   "cat": "動名詞與不定詞",
   "level": 2,
@@ -1440,20 +1006,6 @@
   ],
   "why": "使役動詞 have + 人 + 原形。",
   "zh": "經理請助理把報告印出來。"
- },
- {
-  "id": "q104",
-  "cat": "比較級",
-  "level": 1,
-  "q": "Today is ___ than yesterday.",
-  "correct": "hotter",
-  "wrong": [
-   "hot",
-   "hottest",
-   "more hot"
-  ],
-  "why": "hot 的比較級是 hotter。",
-  "zh": "今天比昨天熱。"
  },
  {
   "id": "q105",
